@@ -5,7 +5,7 @@
   </head>
   <body>
     <outline text="Energy News" title="Energy News">
-      <outline type="rss" text="00 Big Picture" title="00 Big Picture" xmlUrl="https://songkeelau.github.io/energy-feed/brief.xml" htmlUrl="https://songkeelau.github.io/energy-feed/brief.xml"/>
+      <outline type="rss" text="00 Energy Brief" title="00 Energy Brief" xmlUrl="https://songkeelau.github.io/energy-feed/brief.xml" htmlUrl="https://songkeelau.github.io/energy-feed/brief.xml"/>
       <outline type="rss" text="01 ALL (chronological)" title="01 ALL (chronological)" xmlUrl="https://songkeelau.github.io/energy-feed/energy.xml" htmlUrl="https://songkeelau.github.io/energy-feed/energy.xml"/>
       <outline type="rss" text="02 Crude" title="02 Crude" xmlUrl="https://songkeelau.github.io/energy-feed/p/crude.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/crude.xml"/>
       <outline type="rss" text="03 Diesel" title="03 Diesel" xmlUrl="https://songkeelau.github.io/energy-feed/p/diesel.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/diesel.xml"/>
