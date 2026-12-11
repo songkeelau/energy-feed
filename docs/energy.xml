@@ -6,20 +6,21 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/energy.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 07:26:13 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 07:34:14 +0000</lastBuildDate>
     <item>
-      <title>Big Picture — 11 Dec 15:26 SGT</title>
+      <title>Big Picture — 11 Dec 15:34 SGT</title>
       <link>https://songkeelau.github.io/energy-feed/</link>
-      <guid isPermaLink="false">brief-2026-12-11-1526</guid>
-      <pubDate>Fri, 11 Dec 2026 15:26:13 +0800</pubDate>
+      <guid isPermaLink="false">brief-2026-12-11-1534</guid>
+      <pubDate>Fri, 11 Dec 2026 15:34:13 +0800</pubDate>
       <category>Brief</category>
-      <description><![CDATA[<p><em>Big Picture unavailable this run (model call failed: Expecting value: line 1 column 1 (char 0)).</em></p>
-<p><small>Window 10 Dec 15:26 to 11 Dec 15:26 SGT &middot; 55 headlines</small></p><hr>
+      <description><![CDATA[<p><em>Big Picture unavailable this run (openai/gpt-4o-mini: HTTP 200, not JSON: &#x27;OK\r\n&#x27; | openai/gpt-4o: HTTP 200, not JSON: &#x27;OK\r\n&#x27; | meta/Llama-3.3-70B-Instruct: HTTP 200, not JSON: &#x27;OK\r\n&#x27; | mistral-ai/ministral-3b: HTTP 200, not JSON: &#x27;OK\r\n&#x27;).</em></p>
+<p><small>Window 10 Dec 15:34 to 11 Dec 15:34 SGT &middot; 55 headlines</small></p><hr>
 <h3>Asia</h3>
 <p><strong>Crude</strong></p><ul>
 <li>10 Dec 16:30: <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxObjJ6emRlRFlHZzkwTGpuQjhUY0hMNFFsV2dpWkZXaTNQMlNOc0tZZW5LOVF3eFlYa29YZ0pUQVlqM0xlRmd1UGk5ckVzXy1KWE85aXBleWM2NExUWGctWjRWZHlBMmo4Q0NWd3laNnJlQmZkSXRXcHE1ZTU0Q21WMlRJV2xaNW1kZXZGLWVaZVAtN0V5S3piT2xwZ0xoaC1VU0tlM1VIRWVmd9IBrwFBVV95cUxOajFMd05lSkxuMVVYQndyQmlOWU5ubVU4SkxHZEEwSUo4Z3dSR3B3UFFZZWMtaV9raXZVVDlPWGNPMWVzMEI3MWhXbXBobkpuUDNmSXpLWEQwVkt3dHc4NnJwUGk0dmxBMjFhRHQwS2ZWUkhkVjROSWdfTEdrdkFDb3JJSGVPYkRJOF8zWlZLUm1WVzdrMHBYdm40VmNDY2tSVzQ1bjYtWnZSM1kteDc0">China Faces Its Biggest Oil Demand Slump on Record</a> | OilPrice</li>
 <li>10 Dec 17:41: <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQSFg1alRwUmpfQ3h0a0hyNU1WTFFzWEpUR3pCQXZXb0xXM2pIU3hwUlBKQ2NGdVJBem9tREkydlMwMlRjM1dzSEstcGg2OWdJZGVCRXNQekhwdi1YZGc4aVFEckJFOFp2TGJJdVRuSzBrUFZwWDV5N2J6bi1YZ0ZoM244VTV2eDVTN3g2MVA3M3dpQmhDcTNSNUZRNURxdUJicE00am9POHpQZEtRRnNEZEZWcw">China Blames Tech Curbs and Oil Shock for Record Trade Surplus</a> | Bloomberg</li>
 <li>10 Dec 20:00: <a href="https://news.google.com/rss/articles/CBMiywFBVV95cUxNWnptWXB2SVRrM05XbWJZTlBWRjdnYTVKX05BR0k3dDNvamszODNWeXFZVGNST0Z1eVNFb0Jic1FwR054R2J6SXVLSmJOOHZmcXY3TUNqWEdqamh0OGpfbllvWnl4TW9qQVJmOVJDcTNWUUtPS1BCQ3J3eTdrYTNVZ3lTZXUydzY2a2xoTTBwWWcxSzVUUnFLVVNlYU91QlY4UnVTOVZUX1p6OHZETEJhN2Nna3dZd1R3U1pfSFVkOVF5RFFMNzBlSWZaNA">Battery Swapping Is Helping China’s Big Rigs Go Electric</a> | Bloomberg</li>
+<li>10 Dec 22:23: <a href="https://news.google.com/rss/articles/CBMizwFBVV95cUxOOGxkamNMZUtWMmlWRUJ6UlNkT202aXNkdW13Y2tKa1g2cVFPYUpBNG5jTzZHRU5tR3o2YVRYSVFkS0VqUHFtMXRMaHh3eFhqRXBPekNOMzYtNjc4bEN4YVRqVHhCaEp3b3hFM1FtRVR3TDdYNFBpUlBxSGxiaENGX2hfMWFlbWNLYVlsRzU0RzFSX2lySEtDcGZMWW5Qb3R5OFRmZlRMRjEyNElLUHN2M2RnTEtESkNESTBfM0hwZHJlNmZHakFybTRRc29wMVE">Repsol, Reliance, ONGC Close to Signing Joint Venezuela Oil Deal</a> | Bloomberg</li>
 <li>11 Dec 08:49: <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQaldNWUR2bGs1NFNsVE1xN2lBQ1pDS3VVak5odG9JbjZ3SGZmX3lGc2QyNjMza1d3Z1U3RGhYR2ROR0ROOWFhWmpGbDV5MTVROVptLU9COU8yaW5kcm5GNDNma3EzUFFGQjNxcTZRMnhLYUdtRVdOeWY3QThZR3Z3ME1VRE9mWkQ5QlhvdHVSeG1tUVNlZ2J4OEtvbTVHS3h1aW5UMG9fT2lvRlVMWDFNYmU5OUFRdDlrelE">SK Innovation considers stake sale in South Korean refinery to Vitol</a> | Reuters</li>
 <li>11 Dec 10:37: <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQWFc5NEFSRUp6a2ZBNFZzUlZyQmowTWVrSkxVZGFXcUdjUndvR3poN2lNSUF4SGc4d2hJWXdOQTRBeUcySUNwNDZtUEJCMlVER2FvSWlHQWNRNFFXbEF0U3lmZ1NGUkdCejBEODhUdWVMc3NwOUZFSDJlTlhvNk5tdUpucFpoR2dGbGUyTWozZXJJVUpPUXozWmsxb0xFRXpyX1pFdkFERlJtcGoyeTREVlRMdw">China Solar Chiefs Propose Energy Storage as Engine for Growth</a> | Bloomberg</li>
 <li>11 Dec 12:27: <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlhlendNbVYyTUR2TV9fOFNuanB2anVudXBtWDc4bERITEVXRXEwdTc2QXU0aTIzS25qOVdOb1FSRjI0THI3ODNjNUhHaDk4MWhXdVlvMUNtdHlDeV9YeE5DcE1QOWp6XzZPcFJzakhIRlpuNkEzTldBMkVjdzZoNHRqY3dMWHlESk9EWTRTdjBJa0ZNMTZLOWFncVJzOS1uTklEd3BEU2RxSXBhNE5EMThIaw">Repsol, Reliance, ONGC Close to Signing Venezuelan Oil Deal</a> | Bloomberg</li>
@@ -70,7 +71,6 @@
 </ul>
 <h3>Global</h3>
 <p><strong>Crude</strong></p><ul>
-<li>10 Dec 15:30: <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxQazd3aW5KTHZtYWh5RDlBM21hc2NPLWtPZ0gyOUE2ZzZYWFJFZXprSW45RFRhZWNfRlQ5Q0R6NVM4SWxXY092VXR2TkJxa1dxQjYxcFJhWlN0WTJBSmQ0THUtM1B4b3Z3M2xNMEVETHo4blJ1QUpHZTF2UFdUWXRYZVZlUl9Qa3VLbTZJRXZpYS1SMlhKNTMzUU9ZZnh1MVI5RkZKa0NkYlpTZ9IBrwFBVV95cUxQLVpKVEhNRE1kN29sV2xZUGVzVVZqMzd0RWNsTEJORUx1STFTcUZuVk5Ba25ZX2Q0X1Q3c0J1TUFxZFNCekZ3dXhWWGhuTmswRDFIWG9TNXFHbEJmVTE3QlBXVnVnN05SNDRDMkxfWGo5b2FtTVpIVUI0TDdZd3l1S2VoSGpDZ01GQVFScVlTZjBQUVRmcHpsejBocklGdkhrSDN3dy1NWWZjRkpDdVhv">Shell Eyes Revival of Idled Louisiana Oil Refinery</a> | OilPrice</li>
 <li>10 Dec 16:00: <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPdXNuRmUxckJjMUNhaW9PWVl0V09Vc2Z3ZVlQVzc1RlpFZDRVeG5SUGZGQVRaSnlSZVlsVy1lVVhhSnE4cXR6QUZLM2dJVTB6T3lKdjF2NFdJMVZ1SEdYMUZnWXBHMnFIaVpjTk5Dd0NBZVdoazE2eXF4Q2NxZm1wbTVfZjdDY0pSMEtBR01PVVpOc01ZaW9rN1NOM0NwbzVOcTdpbWJoeDJtVUktYzk5UGZR">Analysts Raise Rupee Forecasts After Rally Fueled by Oil Drop</a> | Bloomberg</li>
 <li>10 Dec 16:54: <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxNRkR6aUNUYTByTGRzWGJMczRmME80TjRwdEMwU3BVN0lnTzJZVUR1a0ctY1hEZnlKYkY4RnBETGxYTGJfNUc2TTVtZTR3TEdrbV91aUVscDJmODFiRmxZT25qcjI1U0J3YTVGM0Z1NUV1bXE2WFRzRHhwYTNVWTlfcXdfcTFhUWlMaUpEdjgyNE9rcUxsQ1puNmw5dDE3ZTJEZmhSQ2s5RExhQQ">Heat and drought threaten to cut Tunisia&#x27;s olive oil output by 40%</a> | Reuters</li>
 <li>10 Dec 16:58: <a href="https://news.google.com/rss/articles/CBMieEFVX3lxTE1TeU5LMl9JR1RDUnVIRjE1OW5ZaTlNd0dXMXYxbEk4WVBfSmYwUzMzaGM4YlVmY1Z1Q2VzZmQteVVhNXdZN29tODZ2cXp4S0JoQ3BjSlpKWEtScE5sVnhZNElZWkQwekhGcU5SNHlHSXkwcnZzYVA2LQ">The New Price of Energy - Bloomberg Media</a> | Bloomberg</li>
@@ -376,6 +376,14 @@
       <pubDate>Thu, 10 Dec 2026 14:30:00 +0000</pubDate>
       <category>Shipping</category>
       <description>Shipping · Middle East · OilPrice</description>
+    </item>
+    <item>
+      <title>Repsol, Reliance, ONGC Close to Signing Joint Venezuela Oil Deal</title>
+      <link>https://news.google.com/rss/articles/CBMizwFBVV95cUxOOGxkamNMZUtWMmlWRUJ6UlNkT202aXNkdW13Y2tKa1g2cVFPYUpBNG5jTzZHRU5tR3o2YVRYSVFkS0VqUHFtMXRMaHh3eFhqRXBPekNOMzYtNjc4bEN4YVRqVHhCaEp3b3hFM1FtRVR3TDdYNFBpUlBxSGxiaENGX2hfMWFlbWNLYVlsRzU0RzFSX2lySEtDcGZMWW5Qb3R5OFRmZlRMRjEyNElLUHN2M2RnTEtESkNESTBfM0hwZHJlNmZHakFybTRRc29wMVE</link>
+      <guid isPermaLink="false">repsol reliance ongc close to signing joint venezuela oil deal</guid>
+      <pubDate>Thu, 10 Dec 2026 14:23:22 +0000</pubDate>
+      <category>General oil</category>
+      <description>General oil · Asia · Bloomberg</description>
     </item>
     <item>
       <title>Russian government says it is considering port infrastructure expansion to handle more fuel imports</title>
