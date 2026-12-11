@@ -419,8 +419,8 @@ def rss(title: str, items, self_url: str) -> str:
 
 def opml(site_base: str, products) -> str:
     rows = [
-        '      <outline type="rss" text="00 Big Picture" '
-        f'title="00 Big Picture" xmlUrl="{site_base}/brief.xml" '
+        '      <outline type="rss" text="00 Energy Brief" '
+        f'title="00 Energy Brief" xmlUrl="{site_base}/brief.xml" '
         f'htmlUrl="{site_base}/brief.xml"/>',
         '      <outline type="rss" text="01 ALL (chronological)" '
         f'title="01 ALL (chronological)" xmlUrl="{site_base}/energy.xml" '
@@ -447,7 +447,7 @@ def slugify(name: str) -> str:
 
 
 # ----------------------------------------------------------------------------
-# the Big Picture brief
+# the Energy Brief
 # ----------------------------------------------------------------------------
 
 def summary_window(now_sgt):
@@ -694,7 +694,7 @@ def publish(state, site_base, archive_mode):
 
     brief = {
         "key": brief_key,
-        "title": f"Big Picture — {now_sgt:%d %b %H:%M} SGT",
+        "title": f"Energy Brief — {now_sgt:%d %b %H:%M} SGT",
         "link": f"{site_base}/",
         "pub": format_datetime(now_sgt),
         "dt": now_sgt.astimezone(timezone.utc),
@@ -706,7 +706,7 @@ def publish(state, site_base, archive_mode):
     }
 
     with open(os.path.join(DOCS, "brief.xml"), "w", encoding="utf-8") as f:
-        f.write(rss(f"{FEED_TITLE} - Big Picture", [brief],
+        f.write(rss(f"{FEED_TITLE} - Energy Brief", [brief],
                     f"{site_base}/brief.xml"))
 
     with open(os.path.join(DOCS, "energy.xml"), "w", encoding="utf-8") as f:
