@@ -3,9 +3,9 @@ name: energy feed
 on:
   schedule:
     # GitHub cron is UTC. Singapore is UTC+8.
-    - cron: '0 2 * * *'    # 10:00 SGT
-    - cron: '0 7 * * *'    # 15:00 SGT
-    - cron: '0 10 * * *'   # 18:00 SGT  <- this run also writes archive.csv
+    - cron: '0 1 * * *'    # 09:00 SGT
+    - cron: '0 8 * * *'    # 16:00 SGT
+    - cron: '30 11 * * *'  # 19:30 SGT  <- this run also writes archive.csv
   workflow_dispatch:
     inputs:
       archive:
@@ -33,7 +33,7 @@ jobs:
       - name: Run the robot
         env:
           # archive only on the 18:00 SGT run, or when run by hand with the box ticked
-          ARCHIVE: ${{ (github.event.schedule == '0 10 * * *' || inputs.archive) && '1' || '0' }}
+          ARCHIVE: ${{ (github.event.schedule == '30 11 * * *' || inputs.archive) && '1' || '0' }}
           SITE_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
           SHOW_LNG: '1'
           BRIEF_ID: day
