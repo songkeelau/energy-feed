@@ -6,14 +6,14 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/energy.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 13:01:19 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 13:13:44 +0000</lastBuildDate>
     <item>
-      <title>Big Picture — 11 Dec 21:01 SGT</title>
+      <title>Big Picture — 11 Dec 21:13 SGT</title>
       <link>https://songkeelau.github.io/energy-feed/</link>
-      <guid isPermaLink="false">brief-2026-12-11</guid>
-      <pubDate>Fri, 11 Dec 2026 21:01:19 +0800</pubDate>
+      <guid isPermaLink="false">brief-2026-12-11-2113</guid>
+      <pubDate>Fri, 11 Dec 2026 21:13:44 +0800</pubDate>
       <category>Brief</category>
-      <description><![CDATA[<p><small>Window 10 Dec 21:01 to 11 Dec 21:01 SGT &middot; 43 in window &middot; 43 listed</small></p><hr>
+      <description><![CDATA[<p><small>Window 10 Dec 21:13 to 11 Dec 21:13 SGT &middot; 44 in window &middot; 44 listed</small></p><hr>
 <h3>Asia</h3>
 <p><strong>Crude</strong></p><ul>
 <li>11 Dec 08:49: <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQaldNWUR2bGs1NFNsVE1xN2lBQ1pDS3VVak5odG9JbjZ3SGZmX3lGc2QyNjMza1d3Z1U3RGhYR2ROR0ROOWFhWmpGbDV5MTVROVptLU9COU8yaW5kcm5GNDNma3EzUFFGQjNxcTZRMnhLYUdtRVdOeWY3QThZR3Z3ME1VRE9mWkQ5QlhvdHVSeG1tUVNlZ2J4OEtvbTVHS3h1aW5UMG9fT2lvRlVMWDFNYmU5OUFRdDlrelE">SK Innovation considers stake sale in South Korean refinery to Vitol</a> | Reuters</li>
@@ -36,6 +36,7 @@
 </ul>
 <p><strong>Other</strong></p><ul>
 <li>11 Dec 17:00: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVB1MnJ6WXZMLU54bTR2bEJDR1E4ZTVMZ29ESGVldlk2SFk1Tk9FbGRaRS1ILTNXTVdHYUJ2S1N0b2F4N1Z4cW9nX0lqaWV6NkQxVnB4X2dMRnRvcklUb1NxRFVGNklpQmd3MmtyYXd5STM4cFVWQWNmYk5fbnJtTDM0QUQySFV0Z0xEZV9EU1I0Z2wxbnFFV2hBa0F0ZWtsMXhYNThzNlNWZkxsTmJHVzNXQ1U">IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars</a> | Bloomberg</li>
+<li>11 Dec 20:14: <a href="https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbUF0bUpGTVpCUVNwNFk4eUhUT283NjJPUmVobGZoTXFOZktMalhLSTVrS3RyUHpuU2JBWG9tUzNqT2xsVTNaOUl0bTFIWUhlNmR6NVVmdHlWeXNsNTNCcm5fbWhsZld2TFV5YUJya1ZYZnVDN2xfWWYyXzVXVVFZVXhOUUdGQUhUWHBuTnpidmp4MEZuYWdxR0lGYmlQek95UWZwMHk0emxIVnlOUDd3V1NEeTU1Ym1hWHBuak8tU3ZUTVBBcGRBUm54UlozQ1FEYjlJYURIcV9wSGhG">COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP</a> | Reuters</li>
 </ul>
 <h3>Russia</h3>
 <p><strong>Crude</strong></p><ul>
@@ -136,6 +137,14 @@
       <pubDate>Fri, 11 Dec 2026 12:30:00 +0000</pubDate>
       <category>LNG-Gas</category>
       <description>LNG-Gas · Europe · OilPrice</description>
+    </item>
+    <item>
+      <title>COMMENTARY: Weekend Reads: Iran oil sanctions buster, critical minerals gap, AI threat to GDP</title>
+      <link>https://news.google.com/rss/articles/CBMi3AFBVV95cUxNbUF0bUpGTVpCUVNwNFk4eUhUT283NjJPUmVobGZoTXFOZktMalhLSTVrS3RyUHpuU2JBWG9tUzNqT2xsVTNaOUl0bTFIWUhlNmR6NVVmdHlWeXNsNTNCcm5fbWhsZld2TFV5YUJya1ZYZnVDN2xfWWYyXzVXVVFZVXhOUUdGQUhUWHBuTnpidmp4MEZuYWdxR0lGYmlQek95UWZwMHk0emxIVnlOUDd3V1NEeTU1Ym1hWHBuak8tU3ZUTVBBcGRBUm54UlozQ1FEYjlJYURIcV9wSGhG</link>
+      <guid isPermaLink="false">commentary weekend reads iran oil sanctions buster critical minerals gap ai threat to gdp</guid>
+      <pubDate>Fri, 11 Dec 2026 12:14:57 +0000</pubDate>
+      <category>General oil</category>
+      <description>General oil · Middle East · Reuters</description>
     </item>
     <item>
       <title>Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes</title>
