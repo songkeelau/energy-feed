@@ -48,3 +48,4 @@ jobs:
             git commit -m "feed update $(date -u '+%Y-%m-%d %H:%M UTC')"
             git push
           fi
+
