@@ -79,28 +79,60 @@ def feed_urls():
 # filters
 # ----------------------------------------------------------------------------
 
-KEYWORDS = """
-oil crude brent wti dubai urals opec
-diesel gasoil distillate ulsd jet fuel kerosene
+# STRONG words are enough on their own: they only appear in energy stories.
+STRONG = """
+oil crude brent wti urals opec opec+ petroleum
+diesel gasoil distillate ulsd kerosene
 gasoline mogas rbob naphtha hsfo vlsfo bunker
-lpg propane butane lng natural gas condensate
-refiner refining refinery margin crack throughput turnaround
-tanker vlcc aframax freight vessel fixture cargo loadings terminal port canal strait
-pipeline flows hormuz bab el-mandeb yanbu
-upstream offshore shale drilling rig barrel bpd osp
-inventor stockpile storage supply export import
-sanction embargo price cap
-aramco adnoc petronas rosneft lukoil gazprom vitol trafigura exxon chevron shell
-totalenergies sinopec petrobras qatarenergy iea eia
+lpg propane butane lng condensate
+refiner refining refinery refineries
+tanker tankers vlcc aframax suezmax worldscale
+hormuz bab el-mandeb yanbu
+upstream offshore shale oilfield drilling bpd osp
+aramco adnoc petronas rosneft lukoil gazprom vitol trafigura
+exxon chevron totalenergies sinopec petrobras qatarenergy pemex
 """.split()
+
+# STRONG phrases: multi-word, matched as substrings.
+STRONG_PHRASES = [
+    "jet fuel", "fuel oil", "natural gas", "crude oil", "gas pipeline",
+    "oil price", "oil prices", "price cap", "shadow fleet", "crack spread",
+    "teapot", "fuel shortage", "fuel import", "fuel export", "jet supplies",
+]
+
+# WEAK words only count when a STRONG word or phrase is also present. These are
+# the ones that used to drag in ICC sanctions, Airbus jets and olive oil.
+WEAK = """
+sanction sanctions embargo quota
+freight vessel fixture cargo cargoes loadings terminal port canal strait
+pipeline flows margin crack throughput turnaround rig barrel
+inventor inventories stockpile stockpiling storage supply supplies
+export exports import imports fuel gas dubai jet iea eia shell
+""".split()
+
+# Phrases that mean the headline is not about this market at all, whatever
+# else it contains.
+NOT_ENERGY = [
+    "olive oil", "cooking oil", "palm oil", "essential oil", "oil painting",
+    "snake oil", "big rigs", "solar", "battery", "batteries",
+    "electric vehicle", "wind farm", "nuclear", "hydrogen",
+    "bloomberg media", "icc", "nobel",
+]
+
+# Headlines that are a bare company or reference page, not a story.
+COMPANY_PAGE = re.compile(
+    r"^.{0,70}\b(holdings?|inc|ltd|plc|corp|corporation|s a|n v)$")
 
 MACRO = [
     "wall street", "nasdaq", "s&p", "dow jones", "ftse", "nikkei", "sensex",
-    "hang seng", "stoxx", "treasury yields", "bond yields", "rate hike",
-    "rate cut", "central bank", "gold", "bitcoin", "crypto", "inflation",
+    "hang seng", "stoxx", "treasury yields", "bond yields", "bond rally",
+    "rate hike", "rate cut", "rates after", "holds rates", "central bank",
+    "ecb", "federal reserve", "gold", "bitcoin", "crypto", "inflation",
     "consumer prices", "cpi", "markets wrap", "morning bid", "daybreak",
-    "stock price", "subindex", "decrement", "profile and biography",
-    "latest news", "quote",
+    "stock price", "stocks to watch", "shares muted", "shares rise",
+    "shares fall", "equities", "rupee", "forecasts after rally",
+    "trade surplus", "subindex", "decrement", "profile and biography",
+    "latest news", "ai boom", "ai unwind",
 ]
 
 JUNK_PREFIX = ("watch ", "repeat:", "repeat ")
@@ -210,14 +242,21 @@ def clean_title(title: str) -> str:
     return t
 
 
-def keyword_pass(n: str) -> bool:
+def keyword_pass(n: str, source: str = "") -> bool:
+    """two tiers: a STRONG word passes alone, a WEAK one needs a strong partner"""
+    if any(p in n for p in NOT_ENERGY):
+        return False
+    if COMPANY_PAGE.match(n.strip()):
+        return False
+    # Kpler and Vortexa publish nothing but energy analysis, so they skip the gate
+    if source in ("Kpler", "Vortexa"):
+        return True
     words = set(n.split())
-    for kw in KEYWORDS:
-        if " " in kw:
-            if kw in n:
-                return True
-        elif kw in words or any(w.startswith(kw) for w in words):
-            return True
+    strong = any(w in words or any(x.startswith(w) for x in words) for w in STRONG) \
+        or any(p in n for p in STRONG_PHRASES)
+    if strong:
+        return True
+    # weak-only headlines are dropped: that is the whole point of the tiers
     return False
 
 
@@ -375,9 +414,10 @@ def digest_html(items) -> str:
     out = []
     for region in REGION_ORDER:
         here = [(i, b) for i, b in rows if i["region"] == region]
-        if not here:
-            continue
         out.append(f"<h3>{html.escape(region)}</h3>")
+        if not here:
+            out.append("<p><em>No entries available.</em></p>")
+            continue
         for prod in SUMMARY_PRODUCTS:
             sub = [i for i, b in here if b == prod]
             if not sub:
@@ -424,29 +464,55 @@ def big_picture(items):
     ][:120]
     if not lines:
         return None, "no headlines in the window"
-    model = os.environ.get("MODEL", "openai/gpt-4o-mini")
-    payload = json.dumps({
-        "model": model,
-        "temperature": 0.2,
-        "max_tokens": 400,
-        "messages": [{"role": "user",
-                      "content": PROMPT.format(headlines="\n".join(lines))}],
-    }).encode()
-    req = Request(MODEL_URL, data=payload, headers={
-        "Content-Type": "application/json",
-        "Accept": "application/json",
-        "Authorization": f"Bearer {token}",
-    })
-    try:
-        with urlopen(req, timeout=90) as r:
-            data = json.loads(r.read().decode("utf-8", "replace"))
-        text = data["choices"][0]["message"]["content"].strip()
-        return (text, None) if text else (None, "model returned nothing")
-    except HTTPError as e:
-        detail = e.read().decode("utf-8", "replace")[:300]
-        return None, f"HTTP {e.code} from the model: {detail}"
-    except (URLError, OSError, ValueError, KeyError, IndexError) as e:
-        return None, f"model call failed: {e}"
+    wanted = os.environ.get("MODEL", "").strip()
+    candidates = ([wanted] if wanted else []) + [
+        "openai/gpt-4o-mini", "openai/gpt-4o",
+        "meta/Llama-3.3-70B-Instruct", "mistral-ai/ministral-3b",
+    ]
+    prompt = PROMPT.format(headlines="\n".join(lines))
+    notes = []
+    for model in dict.fromkeys(candidates):
+        payload = json.dumps({
+            "model": model,
+            "temperature": 0.2,
+            "max_tokens": 400,
+            "messages": [{"role": "user", "content": prompt}],
+        }).encode()
+        req = Request(MODEL_URL, data=payload, headers={
+            "Content-Type": "application/json",
+            "Accept": "application/json",
+            "User-Agent": "energy-feed robot",
+            "Authorization": f"Bearer {token}",
+        })
+        raw, status = "", "?"
+        try:
+            with urlopen(req, timeout=90) as r:
+                status = r.status
+                raw = r.read().decode("utf-8", "replace")
+        except HTTPError as e:
+            status = e.code
+            raw = e.read().decode("utf-8", "replace")
+        except (URLError, OSError) as e:
+            notes.append(f"{model}: network error {e}")
+            continue
+        if not raw.strip():
+            notes.append(f"{model}: HTTP {status}, empty body")
+            continue
+        try:
+            data = json.loads(raw)
+        except ValueError:
+            notes.append(f"{model}: HTTP {status}, not JSON: {raw[:200]!r}")
+            continue
+        try:
+            text = data["choices"][0]["message"]["content"].strip()
+        except (KeyError, IndexError, TypeError):
+            notes.append(f"{model}: HTTP {status}, unexpected shape: {raw[:200]}")
+            continue
+        if text:
+            print(f"big picture: model {model} answered ({len(text)} chars)")
+            return text, None
+        notes.append(f"{model}: empty content")
+    return None, " | ".join(notes)[:500]
 
 
 def landing(site_base: str, products, counts, built, brief_html="") -> str:
@@ -522,7 +588,7 @@ def main():
         if key in seen_set:
             n_seen += 1
             continue
-        if not keyword_pass(key):
+        if not keyword_pass(key, tidy_source(it['source'], it['link'])):
             n_kw += 1
             continue
         if macro_drop(key):
