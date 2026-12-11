@@ -36,6 +36,11 @@ WINDOW_DAYS = 3        # how far back the feed reaches
 MAX_ITEMS = 200        # hard ceiling on the main feed
 FEED_TITLE = "Energy News"
 WHEN = "when:2d"       # Google News recency window per query
+# How the brief is identified to a reader:
+#   "day"    one item a day, rewritten by each run   (default)
+#   "run"    a new item every run
+#   "latest" a single item, updated forever
+BRIEF_ID = os.environ.get("BRIEF_ID", "day").strip().lower()
 
 SGT = timezone(timedelta(hours=8))
 ROOT = os.path.dirname(os.path.abspath(__file__))
@@ -486,107 +491,6 @@ def digest_html(items) -> str:
     return "\n".join(out), len(rows), left_out
 
 
-MODEL_URL = "https://models.github.ai/inference/chat/completions"
-ALT_URL = "https://models.inference.ai.azure.com/chat/completions"
-
-
-class _NoRedirect(HTTPRedirectHandler):
-    """surface redirects instead of silently turning the POST into a GET"""
-    def redirect_request(self, req, fp, code, msg, headers, newurl):
-        raise HTTPError(req.full_url, code, f"redirect to {newurl}", headers, fp)
-
-
-_OPENER = build_opener(_NoRedirect)
-
-PROMPT = """You are briefing an oil trading desk in Singapore.
-
-Below are the energy headlines published in the window, each tagged with its
-product and region. Write the BIG PICTURE: 3 to 5 sentences of plain English on
-what moved the crude and refined products market in this window and what traders
-are watching next.
-
-Rules:
-- Only use what is in the headlines. Invent nothing, add no numbers that are not there.
-- No bullet points, no headings, no preamble. Just the sentences.
-- Name the things that matter: outages, attacks, sanctions, flows, OPEC, runs, stocks.
-- If the headlines are thin or routine, say so plainly in one or two sentences.
-
-HEADLINES:
-{headlines}"""
-
-
-def big_picture(items):
-    """ask GitHub Models for the brief; returns (text, note)"""
-    token = os.environ.get("GITHUB_TOKEN", "")
-    if not token:
-        return None, "no GITHUB_TOKEN in the environment"
-    lines = [
-        f"- [{i['region']} / {i['product']}] {i['title']} ({i['source']})"
-        for i in sorted(items, key=lambda m: m["dt"])
-    ][:120]
-    if not lines:
-        return None, "no headlines in the window"
-    wanted = os.environ.get("MODEL", "").strip()
-    # (endpoint, model). The github.ai endpoint wants publisher/name; the Azure
-    # inference endpoint wants the bare name. A 200 body of "OK" means the POST
-    # did not reach the completions handler, so try the other endpoint.
-    attempts = []
-    if wanted:
-        attempts.append((MODEL_URL, wanted))
-    attempts += [
-        (MODEL_URL, "openai/gpt-4o-mini"),
-        (MODEL_URL, "openai/gpt-4o"),
-        (ALT_URL, "gpt-4o-mini"),
-        (ALT_URL, "gpt-4o"),
-        (MODEL_URL, "mistral-ai/ministral-3b"),
-    ]
-    prompt = PROMPT.format(headlines="\n".join(lines))
-    notes = []
-    for endpoint, model in dict.fromkeys(attempts):
-        payload = json.dumps({
-            "model": model,
-            "temperature": 0.2,
-            "max_tokens": 400,
-            "messages": [{"role": "user", "content": prompt}],
-        }).encode()
-        req = Request(endpoint, data=payload, headers={
-            "Content-Type": "application/json",
-            "Accept": "application/json",
-            "User-Agent": "energy-feed robot",
-            "Authorization": f"Bearer {token}",
-        })
-        tag = f"{model}@{endpoint.split('/')[2]}"
-        raw, status = "", "?"
-        try:
-            with _OPENER.open(req, timeout=90) as r:
-                status = r.status
-                raw = r.read().decode("utf-8", "replace")
-        except HTTPError as e:
-            status = e.code
-            raw = e.read().decode("utf-8", "replace")
-        except (URLError, OSError) as e:
-            notes.append(f"{tag}: network error {e}")
-            continue
-        if not raw.strip():
-            notes.append(f"{tag}: HTTP {status}, empty body")
-            continue
-        try:
-            data = json.loads(raw)
-        except ValueError:
-            notes.append(f"{tag}: HTTP {status}, not JSON: {raw[:120]!r}")
-            continue
-        try:
-            text = data["choices"][0]["message"]["content"].strip()
-        except (KeyError, IndexError, TypeError):
-            notes.append(f"{tag}: HTTP {status}, unexpected shape: {raw[:120]}")
-            continue
-        if text:
-            print(f"big picture: {tag} answered ({len(text)} chars)")
-            return text, None
-        notes.append(f"{tag}: empty content")
-    return None, " | ".join(notes)[:500]
-
-
 def landing(site_base: str, products, counts, built, brief_html="") -> str:
     li = [f'<li><a href="energy.xml">ALL (chronological)</a> &mdash; {counts.get("ALL",0)} items</li>']
     for p in products:
@@ -612,12 +516,6 @@ or subscribe to the brief alone: <a href="brief.xml">brief.xml</a>.</p>
 # ----------------------------------------------------------------------------
 # main
 # ----------------------------------------------------------------------------
-
-def build_prompt(items) -> str:
-    lines = [f"- [{i['region']} / {i['product']}] {i['title']} ({i['source']})"
-             for i in sorted(items, key=lambda m: m["dt"])][:120]
-    return PROMPT.format(headlines="\n".join(lines) or "(none)")
-
 
 def _enc(o):
     if isinstance(o, datetime):
@@ -759,17 +657,14 @@ def main():
 
     if phase == "prepare":
         save_state(state)
-        with open(PROMPT_PATH, "w", encoding="utf-8") as f:
-            f.write(build_prompt(in_window))
-        print(f"prepare: wrote {PROMPT_PATH} and {STATE_PATH}")
+        print(f"prepare: wrote {STATE_PATH}")
         return 0
 
-    bp, note = big_picture(in_window)
-    return publish(state, site_base, archive_mode, bp, note)
+    return publish(state, site_base, archive_mode)
 
 
-def publish(state, site_base, archive_mode, bp=None, note=None):
-    """write every output file; the Big Picture is supplied or read from disk"""
+def publish(state, site_base, archive_mode):
+    """write every output file"""
     merged = state["merged"]
     kept = state["kept"]
     seen = state["seen"]
@@ -779,30 +674,10 @@ def publish(state, site_base, archive_mode, bp=None, note=None):
     errors, feeds = state["errors"], state["feeds"]
     in_window = [m for m in merged if m["sgt"] >= w_start]
 
-    if bp is None:
-        if os.path.exists(BRIEF_TEXT_PATH):
-            with open(BRIEF_TEXT_PATH, encoding="utf-8") as f:
-                bp = f.read().strip()
-            note = None if bp else "the inference step returned nothing"
-            print("big picture: " + ("taken from the workflow's inference step"
-                                     if bp else note))
-        else:
-            print(f"big picture: no {BRIEF_TEXT_PATH}; trying the direct call")
-            bp, note = big_picture(in_window)
-            if note:
-                print(f"big picture: {note}")
-    elif note:
-        print(f"big picture: {note}")
-
     os.makedirs(PDIR, exist_ok=True)
     counts = {"ALL": len(merged)}
 
     body = []
-    if bp:
-        body.append("<p>" + html.escape(bp).replace("\n\n", "</p><p>") + "</p>")
-    else:
-        body.append("<p><em>Big Picture unavailable this run"
-                    + (f" ({html.escape(note)})" if note else "") + ".</em></p>")
     digest, shown, left_out = digest_html(in_window)
     tally = f"{len(in_window)} in window &middot; {shown} listed"
     if left_out:
@@ -811,8 +686,15 @@ def publish(state, site_base, archive_mode, bp=None, note=None):
                 f" SGT &middot; {tally}</small></p><hr>")
     body.append(digest)
 
+    if BRIEF_ID == "run":
+        brief_key = f"brief-{now_sgt:%Y-%m-%d-%H%M}"
+    elif BRIEF_ID == "latest":
+        brief_key = "brief-latest"
+    else:
+        brief_key = f"brief-{now_sgt:%Y-%m-%d}"
+
     brief = {
-        "key": f"brief-{now_sgt:%Y-%m-%d-%H%M}",
+        "key": brief_key,
         "title": f"Big Picture — {now_sgt:%d %b %H:%M} SGT",
         "link": f"{site_base}/",
         "pub": format_datetime(now_sgt),
@@ -857,11 +739,11 @@ def publish(state, site_base, archive_mode, bp=None, note=None):
         w = csv.writer(f)
         if briefs_new:
             w.writerow(["Date", "Run", "Window start", "Window end",
-                        "Headlines", "Big picture"])
+                        "In window", "Listed"])
         w.writerow([now_sgt.strftime("%Y-%m-%d"), now_sgt.strftime("%H:%M"),
                     w_start.strftime("%Y-%m-%d %H:%M"),
                     w_end.strftime("%Y-%m-%d %H:%M"),
-                    len(in_window), bp or f"(unavailable: {note})"])
+                    len(in_window), shown])
 
     with open(os.path.join(DOCS, ".nojekyll"), "w") as f:
         f.write("")
