@@ -658,6 +658,9 @@ def main():
     phase = os.environ.get("PHASE", "all").strip().lower()
 
     if phase == "publish":
+        if not os.path.exists(STATE_PATH):
+            print(f"ERROR: {STATE_PATH} is missing - the gather step did not finish")
+            return 1
         return publish(load_state(), site_base, archive_mode)
 
     urls = feed_urls()
@@ -784,8 +787,10 @@ def publish(state, site_base, archive_mode, bp=None, note=None):
             print("big picture: " + ("taken from the workflow's inference step"
                                      if bp else note))
         else:
-            note = f"no {BRIEF_TEXT_PATH} from the inference step"
-            print(f"big picture: {note}")
+            print(f"big picture: no {BRIEF_TEXT_PATH}; trying the direct call")
+            bp, note = big_picture(in_window)
+            if note:
+                print(f"big picture: {note}")
     elif note:
         print(f"big picture: {note}")
 
