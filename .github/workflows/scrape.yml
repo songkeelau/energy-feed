@@ -15,16 +15,10 @@ on:
 
 permissions:
   contents: write
-  models: read      # lets GITHUB_TOKEN reach GitHub Models for the Big Picture
 
 concurrency:
   group: energy-feed
   cancel-in-progress: false
-
-env:
-  STATE_PATH: /tmp/energy_state.json
-  PROMPT_PATH: /tmp/energy_prompt.txt
-  BRIEF_TEXT_PATH: /tmp/energy_brief.txt
 
 jobs:
   build:
@@ -36,50 +30,13 @@ jobs:
         with:
           python-version: '3.11'
 
-      # 1. fetch and filter; leaves the prompt on disk, writes nothing yet
-      - name: Gather the headlines
+      - name: Run the robot
         env:
-          PHASE: prepare
-          SITE_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
-          SHOW_LNG: '1'
-        run: python scrape.py
-
-      # 2. GitHub's own inference action. continue-on-error so a failure here
-      #    never costs us the feed - the brief just publishes without a paragraph.
-      - name: Write the Big Picture
-        id: brief
-        continue-on-error: true
-        uses: actions/ai-inference@v1
-        with:
-          model: openai/gpt-4o-mini
-          prompt-file: /tmp/energy_prompt.txt
-          max-tokens: 400
-
-      - name: Hand the answer to the publisher
-        if: steps.brief.outcome == 'success'
-        env:
-          TEXT: ${{ steps.brief.outputs.response }}
-        run: printf '%s' "$TEXT" > /tmp/energy_brief.txt
-
-      - name: What the inference step did
-        if: always()
-        run: |
-          echo "inference outcome: ${{ steps.brief.outcome }}"
-          if [ -s /tmp/energy_brief.txt ]; then
-            echo "brief file: $(wc -c < /tmp/energy_brief.txt) bytes"
-            head -c 200 /tmp/energy_brief.txt; echo
-          else
-            echo "brief file: missing or empty - publish will try the direct call"
-          fi
-
-      # 3. write every output file
-      - name: Publish
-        env:
-          PHASE: publish
+          # archive only on the 18:00 SGT run, or when run by hand with the box ticked
           ARCHIVE: ${{ (github.event.schedule == '0 10 * * *' || inputs.archive) && '1' || '0' }}
           SITE_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
           SHOW_LNG: '1'
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BRIEF_ID: day
         run: python scrape.py
 
       - name: Commit the results
