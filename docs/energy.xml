@@ -6,15 +6,14 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/energy.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Fri, 11 Dec 2026 08:01:30 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 08:06:39 +0000</lastBuildDate>
     <item>
-      <title>Big Picture — 11 Dec 16:01 SGT</title>
+      <title>Big Picture — 11 Dec 16:06 SGT</title>
       <link>https://songkeelau.github.io/energy-feed/</link>
-      <guid isPermaLink="false">brief-2026-12-11-1601</guid>
-      <pubDate>Fri, 11 Dec 2026 16:01:29 +0800</pubDate>
+      <guid isPermaLink="false">brief-2026-12-11</guid>
+      <pubDate>Fri, 11 Dec 2026 16:06:39 +0800</pubDate>
       <category>Brief</category>
-      <description><![CDATA[<p><em>Big Picture unavailable this run (openai/gpt-4o-mini@models.github.ai: HTTP 200, not JSON: &#x27;OK\r\n&#x27; | openai/gpt-4o@models.github.ai: HTTP 200, not JSON: &#x27;OK\r\n&#x27; | gpt-4o-mini@models.inference.ai.azure.com: network error &lt;urlopen error [Errno -2] Name or service not known&gt; | gpt-4o@models.inference.ai.azure.com: network error &lt;urlopen error [Errno -2] Name or service not known&gt; | mistral-ai/ministral-3b@models.github.ai: HTTP 200, not JSON: &#x27;OK\r\n&#x27;).</em></p>
-<p><small>Window 10 Dec 16:01 to 11 Dec 16:01 SGT &middot; 37 in window &middot; 37 listed</small></p><hr>
+      <description><![CDATA[<p><small>Window 10 Dec 16:06 to 11 Dec 16:06 SGT &middot; 36 in window &middot; 36 listed</small></p><hr>
 <h3>Asia</h3>
 <p><strong>Crude</strong></p><ul>
 <li>11 Dec 08:49: <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxQaldNWUR2bGs1NFNsVE1xN2lBQ1pDS3VVak5odG9JbjZ3SGZmX3lGc2QyNjMza1d3Z1U3RGhYR2ROR0ROOWFhWmpGbDV5MTVROVptLU9COU8yaW5kcm5GNDNma3EzUFFGQjNxcTZRMnhLYUdtRVdOeWY3QThZR3Z3ME1VRE9mWkQ5QlhvdHVSeG1tUVNlZ2J4OEtvbTVHS3h1aW5UMG9fT2lvRlVMWDFNYmU5OUFRdDlrelE">SK Innovation considers stake sale in South Korean refinery to Vitol</a> | Reuters</li>
@@ -30,7 +29,6 @@
 </ul>
 <h3>Middle East</h3>
 <p><strong>Crude</strong></p><ul>
-<li>10 Dec 16:05: <a href="https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFo3U2ZxUkJxakIteUVXajZEalZCVTBtWEZwMUJqbFozbXphX2ppSmtQYmhHYWhXQWY5VDdDa2R4VGZWcVNXckVJYXV3eEl2U3hvRG5wZXdEV1JJWGF0TUoxMDZ1ZHZTZjB0ejR6Z2pPMERyTHp1bWpPOHA1RDdFUkp3OFlIUjIyLWMweFdPZk9LWkZwOF9aS0w0VUNXU2N6OHYyMXRaZ0h6UW9uVnB1UmJqZm5UQQ">More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz</a> | Bloomberg</li>
 <li>10 Dec 18:50: <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQQlNUVG1TZzNrN1BFN1gwYTZXa0VBSlktYUVueDZRTnZCZVh1b19faGY2bmw4X2ZnYTk5MDFDd1VHaUZaTDcxMWkxSzFwQkdlbGdiTDZCRVB0VEtmdzg2VWwtX2dsUlk1U1l6cDNHMFEwUjkzUzNESzA3eTFJRFV1LURfa1lpdzlVLVQ4X3EybHBlMHBjdDlpSFNUc3hwWnE5Rm5JZDdlTUpKVVo5MzZVMTRR">China’s Teapot Refiners Swap Iraqi Crude to Beat Quota Cutoff</a> | Bloomberg</li>
 <li>10 Dec 22:30: <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxOaDFrWURNSzc5cUd6c05oXzJ3NERKYktiV3V4MHljWWVOTWtST1RZMEhpYUY2YUhjeHNjUUZTVXZPclpxSEQ2ZGJDeW5ZNlJDcmpsNVJST0l4ZTVaU2xObDBlUjZiRWF3bEtoQ050MGhTX09ZYUV3ZjJtZmxvenlPdU8wWmRNbW9aY00zbVEyalpXRmZoTktpTTQ2UVV5UTZvM2RnWlltQ1VFZVVEc0xQQTJRZmEzQjhWeVdLY9IBwgFBVV95cUxOYnMtZnVwbFB3OXRJVHdYNXNFTTcwMzYyMndvQTBQZTluUnFvVlp3TzhKbHRXbFI1bjdYRVhrb1pzemRCSHliRVVDSl9xZHBBZGlhOUtpc2dSSWpEVWdhWGVEeVJxYWZEV3ZGLWppdFN0WF83b3FJendZd00tTjA0bGlIaElfRXAxd2duYmNxQ2hjQnFhS2RYU0kzaVo2T0tYdVdjM0FHSmY4dUFFUVVweno4TEYyZUx5NmdCV1Blamc4QQ">Tanker Owners Grow Increasingly Wary of Transfers Outside Hormuz</a> | OilPrice</li>
 <li>11 Dec 12:07: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA">Oil falls after US House vote to curb Iran war, Netanyahu ouster</a> | Reuters</li>
