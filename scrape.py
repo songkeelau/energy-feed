@@ -44,6 +44,10 @@ PDIR = os.path.join(DOCS, "p")
 SEEN_PATH = os.path.join(ROOT, "seen.json")
 ARCHIVE_PATH = os.path.join(ROOT, "archive.csv")
 BRIEFS_PATH = os.path.join(ROOT, "briefs.csv")
+# scratch files for the two-phase run; they live outside the repo
+STATE_PATH = os.environ.get("STATE_PATH", "/tmp/energy_state.json")
+PROMPT_PATH = os.environ.get("PROMPT_PATH", "/tmp/energy_prompt.txt")
+BRIEF_TEXT_PATH = os.environ.get("BRIEF_TEXT_PATH", "/tmp/energy_brief.txt")
 
 BASE = "https://news.google.com/rss/search?q={q}&hl=en-SG&gl=SG&ceid=SG:en"
 
@@ -157,7 +161,7 @@ PRODUCT_RULES = [
     ("Refining",  ["refinery", "refining", "refiner", "crack", "throughput",
                    "turnaround", "run cuts", "fcc", "hydrocracker"]),
     ("Diesel",    ["diesel", "gasoil", "gas oil", "distillate", "ulsd"]),
-    ("Jet",       ["jet fuel", "jet-fuel", "kerosene", " jet "]),
+    ("Jet",       ["jet fuel", "jet-fuel", "kerosene", "jet"]),
     ("Gasoline",  ["gasoline", "mogas", "rbob", "petrol "]),
     ("Naphtha",   ["naphtha"]),
     ("Fuel oil",  ["fuel oil", "hsfo", "vlsfo", "bunker", "marine fuel"]),
@@ -174,13 +178,19 @@ PRODUCT_ORDER = ["Crude", "Diesel", "Jet", "Gasoline", "Naphtha", "Fuel oil",
 # Region order and product order for the grouped summary.
 REGION_ORDER = ["Asia", "Middle East", "Russia", "Europe", "Americas",
                 "Africa", "Global"]
+# Every row reaches one of these. "Other" catches anything with no clear
+# product, so nothing is silently dropped from the digest.
+SHOW_LNG = os.environ.get("SHOW_LNG", "1") == "1"
 SUMMARY_PRODUCTS = ["Crude", "Diesel", "Jet", "Gasoline", "Fuel oil",
                     "Naphtha", "LPG"]
+if SHOW_LNG:
+    SUMMARY_PRODUCTS = SUMMARY_PRODUCTS + ["LNG-Gas"]
+SUMMARY_PRODUCTS = SUMMARY_PRODUCTS + ["Other"]
 # Refining / Shipping / Policy / General oil rows sit under the product they
 # mainly affect. Default Crude. LNG-Gas is left out of the digest entirely.
 SUMMARY_HINTS = [
     ("Diesel",   ["diesel", "gasoil", "gas oil", "distillate", "ulsd"]),
-    ("Jet",      ["jet fuel", "jet-fuel", "kerosene"]),
+    ("Jet",      ["jet fuel", "jet-fuel", "kerosene", "jet"]),
     ("Gasoline", ["gasoline", "mogas", "rbob", "dangote"]),
     ("Naphtha",  ["naphtha"]),
     ("Fuel oil", ["fuel oil", "hsfo", "vlsfo", "bunker"]),
@@ -189,35 +199,58 @@ SUMMARY_HINTS = [
 
 
 def summary_bucket(item):
-    """which digest section a row belongs under, or None to leave it out"""
+    """which digest section a row belongs under; never None when SHOW_LNG"""
     p = item["product"]
     if p == "LNG-Gas":
-        return None
+        return "LNG-Gas" if SHOW_LNG else None
     if p in SUMMARY_PRODUCTS:
         return p
+    # Refining, Shipping and Policy sit under the product they affect; a hint
+    # in the headline decides, and crude is the fallback for all three.
     for name, keys in SUMMARY_HINTS:
-        if any(k in item["key"] for k in keys):
+        if any(_kw_in(item["key"], k) for k in keys):
             return name
-    return "Crude"
+    if p in ("Refining", "Shipping", "Policy"):
+        return "Crude"
+    return "Other"
 
-REGION_RULES = [
-    ("Middle East", ["opec", "saudi", "aramco", "uae", "adnoc", "kuwait", "qatar",
-                     "iran", "iraq", "oman", "bahrain", "yemen", "houthi", "hormuz",
-                     "red sea", "israel", "gulf producer"]),
-    ("Russia",      ["russia", "russian", "urals", "rosneft", "lukoil", "gazprom",
-                     "kazakh", "caspian", "cpc", "novorossiysk", "primorsk"]),
-    ("Asia",        ["china", "chinese", "india", "indian", "japan", "korea",
-                     "singapore", "malaysia", "indonesia", "thailand", "vietnam",
-                     "australia", "taiwan", "shandong", "reliance", "sinopec",
-                     "petronas", "asia"]),
-    ("Europe",      ["europe", "eu ", "european", "germany", "france", "italy",
-                     "spain", "uk ", "britain", "north sea", "turkey", "rotterdam",
-                     "netherlands", "poland", "norway"]),
-    ("Americas",    ["u.s.", "us ", "united states", "american", "texas", "gulf coast",
-                     "canada", "mexico", "brazil", "venezuela", "argentina", "colombia",
-                     "guyana", "exxon", "chevron", "petrobras", "opec-free"]),
-    ("Africa",      ["nigeria", "dangote", "angola", "libya", "algeria", "egypt",
-                     "africa", "ghana", "sudan"]),
+# Places decide the region. A longer, more specific match wins, so "africa"
+# beats "us" and "venezuelan" beats a company that happens to be Asian.
+REGION_PLACES = [
+    ("Middle East", ["saudi", "uae", "emirat", "kuwait", "qatar", "iran", "iraq",
+                     "oman", "bahrain", "yemen", "houthi", "hormuz", "red sea",
+                     "fujairah", "basra", "israel", "mideast", "middle east",
+                     "gulf producer", "opec"]),
+    ("Russia",      ["russia", "russian", "urals", "kazakh", "caspian", "cpc",
+                     "novorossiysk", "primorsk", "vostok", "ukraine", "baltic",
+                     "central asia"]),
+    ("Asia",        ["china", "chinese", "india", "indian", "japan", "japanese",
+                     "korea", "korean", "singapore", "malaysia", "indonesia",
+                     "thailand", "vietnam", "australia", "australian", "taiwan",
+                     "shandong", "teapot", "bangkok", "asia", "asian"]),
+    ("Europe",      ["europe", "european", "germany", "german", "france",
+                     "french", "italy", "spain", "britain", "british", "uk",
+                     "north sea", "turkey", "rotterdam", "netherlands", "poland",
+                     "norway", "sweden", "serbia", "portugal"]),
+    ("Americas",    ["united states", "u.s.", "us", "usa", "american", "texas",
+                     "louisiana", "gulf coast", "canada", "canadian", "mexico",
+                     "brazil", "venezuela", "venezuelan", "argentina",
+                     "colombia", "guyana", "california"]),
+    ("Africa",      ["nigeria", "nigerian", "dangote", "angola", "libya",
+                     "algeria", "egypt", "africa", "african", "ghana", "sudan",
+                     "kenya", "tunisia"]),
+]
+
+# Only consulted when no place matched.
+REGION_COMPANIES = [
+    ("Middle East", ["aramco", "adnoc", "qatarenergy", "kpc"]),
+    ("Russia",      ["rosneft", "lukoil", "gazprom", "novatek", "transneft"]),
+    ("Asia",        ["sinopec", "petronas", "reliance", "ongc", "ioc", "cnooc",
+                     "petrochina", "sk innovation", "woodside"]),
+    ("Europe",      ["totalenergies", "repsol", "eni", "equinor", "vestas"]),
+    ("Americas",    ["exxon", "chevron", "petrobras", "pemex", "pdvsa",
+                     "conocophillips", "occidental", "slb"]),
+    ("Africa",      ["sonatrach", "sonangol", "nnpc"]),
 ]
 
 
@@ -265,16 +298,32 @@ def macro_drop(n: str) -> bool:
     return any(m in n for m in MACRO)
 
 
+def _kw_in(n: str, k: str) -> bool:
+    """a one-word key matches whole words only; a phrase matches as a substring"""
+    if " " in k or "-" in k:
+        return k in n
+    return re.search(r"\b" + re.escape(k) + r"\b", n) is not None
+
+
 def classify_product(n: str) -> str:
     for name, keys in PRODUCT_RULES:
-        if any(k in n for k in keys):
+        if any(_kw_in(n, k) for k in keys):
             return name
     return "General oil"
 
 
 def classify_region(n: str) -> str:
-    for name, keys in REGION_RULES:
-        if any(k in n for k in keys):
+    best, best_len, best_rank = None, 0, 99
+    for rank, (name, keys) in enumerate(REGION_PLACES):
+        for k in keys:
+            # a prefix match, so "venezuela" also catches "venezuelan"
+            if re.search(r"\b" + re.escape(k), n):
+                if len(k) > best_len or (len(k) == best_len and rank < best_rank):
+                    best, best_len, best_rank = name, len(k), rank
+    if best:
+        return best
+    for name, keys in REGION_COMPANIES:
+        if any(_kw_in(n, k) for k in keys):
             return name
     return "Global"
 
@@ -405,13 +454,15 @@ def summary_window(now_sgt):
 
 def digest_html(items) -> str:
     """the grouped read: Region, then product, oldest first, with links"""
-    rows = []
+    rows, left_out = [], 0
     for it in items:
         b = summary_bucket(it)
         if b:
             rows.append((it, b))
+        else:
+            left_out += 1
     if not rows:
-        return "<p>No headlines in this window.</p>"
+        return "<p>No headlines in this window.</p>", 0, left_out
     out = []
     for region in REGION_ORDER:
         here = [(i, b) for i, b in rows if i["region"] == region]
@@ -432,7 +483,7 @@ def digest_html(items) -> str:
                     f'{html.escape(i["title"])}</a> | {html.escape(i["source"])}</li>'
                 )
             out.append("</ul>")
-    return "\n".join(out)
+    return "\n".join(out), len(rows), left_out
 
 
 MODEL_URL = "https://models.github.ai/inference/chat/completions"
@@ -562,6 +613,32 @@ or subscribe to the brief alone: <a href="brief.xml">brief.xml</a>.</p>
 # main
 # ----------------------------------------------------------------------------
 
+def build_prompt(items) -> str:
+    lines = [f"- [{i['region']} / {i['product']}] {i['title']} ({i['source']})"
+             for i in sorted(items, key=lambda m: m["dt"])][:120]
+    return PROMPT.format(headlines="\n".join(lines) or "(none)")
+
+
+def _enc(o):
+    if isinstance(o, datetime):
+        return {"__dt__": o.isoformat()}
+    raise TypeError(repr(o))
+
+
+def _dec(d):
+    return datetime.fromisoformat(d["__dt__"]) if "__dt__" in d else d
+
+
+def save_state(state):
+    with open(STATE_PATH, "w", encoding="utf-8") as f:
+        json.dump(state, f, default=_enc, ensure_ascii=False)
+
+
+def load_state():
+    with open(STATE_PATH, encoding="utf-8") as f:
+        return json.load(f, object_hook=_dec)
+
+
 def load_seen():
     try:
         with open(SEEN_PATH, encoding="utf-8") as f:
@@ -574,6 +651,14 @@ def load_seen():
 def main():
     archive_mode = os.environ.get("ARCHIVE", "0") == "1"
     site_base = os.environ.get("SITE_BASE", "").rstrip("/")
+    # "all": fetch, write the brief and publish in one pass (the HTTP model call).
+    # "prepare": fetch and filter, then stop and leave PROMPT_PATH for the
+    #   workflow's own inference step. "publish": pick the answer up and write
+    #   the files. The two-phase route lets GitHub's own action do the call.
+    phase = os.environ.get("PHASE", "all").strip().lower()
+
+    if phase == "publish":
+        return publish(load_state(), site_base, archive_mode)
 
     urls = feed_urls()
     print(f"fetching {len(urls)} feeds ...")
@@ -659,21 +744,53 @@ def main():
     merged = merged[:MAX_ITEMS]
     print(f"board now holds: {len(merged)}")
 
-    os.makedirs(PDIR, exist_ok=True)
-    counts = {"ALL": len(merged)}
-
-    # ---- the Big Picture brief ---------------------------------------------
     now_sgt = datetime.now(SGT)
     w_start, w_end = summary_window(now_sgt)
     in_window = [m for m in merged if m["sgt"] >= w_start]
     print(f"summary window: {w_start:%Y-%m-%d %H:%M} to {w_end:%Y-%m-%d %H:%M} SGT"
           f" | {len(in_window)} headlines")
 
+    state = {"merged": merged, "kept": kept, "seen": seen,
+             "now_sgt": now_sgt.isoformat(), "w_start": w_start.isoformat(),
+             "w_end": w_end.isoformat(), "errors": errors, "feeds": len(urls)}
+
+    if phase == "prepare":
+        save_state(state)
+        with open(PROMPT_PATH, "w", encoding="utf-8") as f:
+            f.write(build_prompt(in_window))
+        print(f"prepare: wrote {PROMPT_PATH} and {STATE_PATH}")
+        return 0
+
     bp, note = big_picture(in_window)
-    if note:
+    return publish(state, site_base, archive_mode, bp, note)
+
+
+def publish(state, site_base, archive_mode, bp=None, note=None):
+    """write every output file; the Big Picture is supplied or read from disk"""
+    merged = state["merged"]
+    kept = state["kept"]
+    seen = state["seen"]
+    now_sgt = datetime.fromisoformat(state["now_sgt"])
+    w_start = datetime.fromisoformat(state["w_start"])
+    w_end = datetime.fromisoformat(state["w_end"])
+    errors, feeds = state["errors"], state["feeds"]
+    in_window = [m for m in merged if m["sgt"] >= w_start]
+
+    if bp is None:
+        if os.path.exists(BRIEF_TEXT_PATH):
+            with open(BRIEF_TEXT_PATH, encoding="utf-8") as f:
+                bp = f.read().strip()
+            note = None if bp else "the inference step returned nothing"
+            print("big picture: " + ("taken from the workflow's inference step"
+                                     if bp else note))
+        else:
+            note = f"no {BRIEF_TEXT_PATH} from the inference step"
+            print(f"big picture: {note}")
+    elif note:
         print(f"big picture: {note}")
-    else:
-        print("big picture: written")
+
+    os.makedirs(PDIR, exist_ok=True)
+    counts = {"ALL": len(merged)}
 
     body = []
     if bp:
@@ -681,9 +798,13 @@ def main():
     else:
         body.append("<p><em>Big Picture unavailable this run"
                     + (f" ({html.escape(note)})" if note else "") + ".</em></p>")
-    body.append(f"<p><small>Window {w_start:%d %b %H:%M} to {w_end:%d %b %H:%M} SGT"
-                f" &middot; {len(in_window)} headlines</small></p><hr>")
-    body.append(digest_html(in_window))
+    digest, shown, left_out = digest_html(in_window)
+    tally = f"{len(in_window)} in window &middot; {shown} listed"
+    if left_out:
+        tally += f" &middot; {left_out} not shown"
+    body.append(f"<p><small>Window {w_start:%d %b %H:%M} to {w_end:%d %b %H:%M}"
+                f" SGT &middot; {tally}</small></p><hr>")
+    body.append(digest)
 
     brief = {
         "key": f"brief-{now_sgt:%Y-%m-%d-%H%M}",
@@ -764,7 +885,7 @@ def main():
         print("archive: skipped this run")
 
     print("counts by product: " + ", ".join(f"{p}={counts[p]}" for p in PRODUCT_ORDER if counts.get(p)))
-    if errors == len(urls):
+    if errors == feeds:
         print("ERROR: every feed failed")
         return 1
     return 0
