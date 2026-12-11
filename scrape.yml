@@ -1,0 +1,50 @@
+name: energy feed
+
+on:
+  schedule:
+    # GitHub cron is UTC. Singapore is UTC+8.
+    - cron: '0 2 * * *'    # 10:00 SGT
+    - cron: '0 7 * * *'    # 15:00 SGT
+    - cron: '0 10 * * *'   # 18:00 SGT  <- this run also writes archive.csv
+  workflow_dispatch:
+    inputs:
+      archive:
+        description: 'Also append to archive.csv'
+        type: boolean
+        default: false
+
+permissions:
+  contents: write
+
+concurrency:
+  group: energy-feed
+  cancel-in-progress: false
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run the robot
+        env:
+          # archive only on the 18:00 SGT run, or when run by hand with the box ticked
+          ARCHIVE: ${{ (github.event.schedule == '0 10 * * *' || inputs.archive) && '1' || '0' }}
+          SITE_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
+        run: python scrape.py
+
+      - name: Commit the results
+        run: |
+          git config user.name  "energy-feed robot"
+          git config user.email "actions@github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "nothing changed"
+          else
+            git commit -m "feed update $(date -u '+%Y-%m-%d %H:%M UTC')"
+            git push
+          fi
