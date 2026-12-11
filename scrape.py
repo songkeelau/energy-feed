@@ -48,7 +48,6 @@ DOCS = os.path.join(ROOT, "docs")
 PDIR = os.path.join(DOCS, "p")
 SEEN_PATH = os.path.join(ROOT, "seen.json")
 ARCHIVE_PATH = os.path.join(ROOT, "archive.csv")
-BRIEFS_PATH = os.path.join(ROOT, "briefs.csv")
 # scratch files for the two-phase run; they live outside the repo
 STATE_PATH = os.environ.get("STATE_PATH", "/tmp/energy_state.json")
 PROMPT_PATH = os.environ.get("PROMPT_PATH", "/tmp/energy_prompt.txt")
@@ -732,18 +731,6 @@ def publish(state, site_base, archive_mode):
     with open(os.path.join(DOCS, "index.html"), "w", encoding="utf-8") as f:
         f.write(landing(site_base, PRODUCT_ORDER, counts, built,
                         brief["html"]))
-
-    # ---- the brief's own record --------------------------------------------
-    briefs_new = not os.path.exists(BRIEFS_PATH)
-    with open(BRIEFS_PATH, "a", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        if briefs_new:
-            w.writerow(["Date", "Run", "Window start", "Window end",
-                        "In window", "Listed"])
-        w.writerow([now_sgt.strftime("%Y-%m-%d"), now_sgt.strftime("%H:%M"),
-                    w_start.strftime("%Y-%m-%d %H:%M"),
-                    w_end.strftime("%Y-%m-%d %H:%M"),
-                    len(in_window), shown])
 
     with open(os.path.join(DOCS, ".nojekyll"), "w") as f:
         f.write("")
