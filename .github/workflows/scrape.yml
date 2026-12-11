@@ -61,6 +61,17 @@ jobs:
           TEXT: ${{ steps.brief.outputs.response }}
         run: printf '%s' "$TEXT" > /tmp/energy_brief.txt
 
+      - name: What the inference step did
+        if: always()
+        run: |
+          echo "inference outcome: ${{ steps.brief.outcome }}"
+          if [ -s /tmp/energy_brief.txt ]; then
+            echo "brief file: $(wc -c < /tmp/energy_brief.txt) bytes"
+            head -c 200 /tmp/energy_brief.txt; echo
+          else
+            echo "brief file: missing or empty - publish will try the direct call"
+          fi
+
       # 3. write every output file
       - name: Publish
         env:
@@ -68,6 +79,7 @@ jobs:
           ARCHIVE: ${{ (github.event.schedule == '0 10 * * *' || inputs.archive) && '1' || '0' }}
           SITE_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
           SHOW_LNG: '1'
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python scrape.py
 
       - name: Commit the results
