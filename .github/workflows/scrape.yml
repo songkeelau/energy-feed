@@ -39,7 +39,7 @@ jobs:
           ARCHIVE: ${{ (github.event.schedule == '17 10 * * *' || inputs.archive) && '1' || '0' }}
           SITE_BASE: https://${{ github.repository_owner }}.github.io/${{ github.event.repository.name }}
           SHOW_LNG: '1'
-          BRIEF_ID: day
+          BRIEF_ID: run
         run: python scrape.py
 
       - name: Commit the results
