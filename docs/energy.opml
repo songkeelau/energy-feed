@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<opml version="2.0">
+  <head>
+    <title>Energy News by product</title>
+  </head>
+  <body>
+    <outline text="Energy News" title="Energy News">
+      <outline type="rss" text="00 ALL (chronological)" title="00 ALL (chronological)" xmlUrl="https://songkeelau.github.io/energy-feed/energy.xml" htmlUrl="https://songkeelau.github.io/energy-feed/energy.xml"/>
+      <outline type="rss" text="01 Crude" title="01 Crude" xmlUrl="https://songkeelau.github.io/energy-feed/p/crude.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/crude.xml"/>
+      <outline type="rss" text="02 Diesel" title="02 Diesel" xmlUrl="https://songkeelau.github.io/energy-feed/p/diesel.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/diesel.xml"/>
+      <outline type="rss" text="03 Jet" title="03 Jet" xmlUrl="https://songkeelau.github.io/energy-feed/p/jet.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/jet.xml"/>
+      <outline type="rss" text="04 Gasoline" title="04 Gasoline" xmlUrl="https://songkeelau.github.io/energy-feed/p/gasoline.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/gasoline.xml"/>
+      <outline type="rss" text="05 Naphtha" title="05 Naphtha" xmlUrl="https://songkeelau.github.io/energy-feed/p/naphtha.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/naphtha.xml"/>
+      <outline type="rss" text="06 Fuel oil" title="06 Fuel oil" xmlUrl="https://songkeelau.github.io/energy-feed/p/fuel-oil.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/fuel-oil.xml"/>
+      <outline type="rss" text="07 LPG" title="07 LPG" xmlUrl="https://songkeelau.github.io/energy-feed/p/lpg.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/lpg.xml"/>
+      <outline type="rss" text="08 LNG-Gas" title="08 LNG-Gas" xmlUrl="https://songkeelau.github.io/energy-feed/p/lng-gas.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/lng-gas.xml"/>
+      <outline type="rss" text="09 Refining" title="09 Refining" xmlUrl="https://songkeelau.github.io/energy-feed/p/refining.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/refining.xml"/>
+      <outline type="rss" text="10 Shipping" title="10 Shipping" xmlUrl="https://songkeelau.github.io/energy-feed/p/shipping.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/shipping.xml"/>
+      <outline type="rss" text="11 Policy" title="11 Policy" xmlUrl="https://songkeelau.github.io/energy-feed/p/policy.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/policy.xml"/>
+      <outline type="rss" text="12 General oil" title="12 General oil" xmlUrl="https://songkeelau.github.io/energy-feed/p/general-oil.xml" htmlUrl="https://songkeelau.github.io/energy-feed/p/general-oil.xml"/>
+    </outline>
+  </body>
+</opml>
