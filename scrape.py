@@ -25,7 +25,8 @@ from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime, format_datetime
 from urllib.error import URLError, HTTPError
 from urllib.parse import quote
-from urllib.request import Request, urlopen
+from urllib.request import (HTTPRedirectHandler, Request, build_opener,
+                            urlopen)
 
 # ----------------------------------------------------------------------------
 # settings you may want to change
@@ -435,6 +436,16 @@ def digest_html(items) -> str:
 
 
 MODEL_URL = "https://models.github.ai/inference/chat/completions"
+ALT_URL = "https://models.inference.ai.azure.com/chat/completions"
+
+
+class _NoRedirect(HTTPRedirectHandler):
+    """surface redirects instead of silently turning the POST into a GET"""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        raise HTTPError(req.full_url, code, f"redirect to {newurl}", headers, fp)
+
+
+_OPENER = build_opener(_NoRedirect)
 
 PROMPT = """You are briefing an oil trading desk in Singapore.
 
@@ -465,53 +476,63 @@ def big_picture(items):
     if not lines:
         return None, "no headlines in the window"
     wanted = os.environ.get("MODEL", "").strip()
-    candidates = ([wanted] if wanted else []) + [
-        "openai/gpt-4o-mini", "openai/gpt-4o",
-        "meta/Llama-3.3-70B-Instruct", "mistral-ai/ministral-3b",
+    # (endpoint, model). The github.ai endpoint wants publisher/name; the Azure
+    # inference endpoint wants the bare name. A 200 body of "OK" means the POST
+    # did not reach the completions handler, so try the other endpoint.
+    attempts = []
+    if wanted:
+        attempts.append((MODEL_URL, wanted))
+    attempts += [
+        (MODEL_URL, "openai/gpt-4o-mini"),
+        (MODEL_URL, "openai/gpt-4o"),
+        (ALT_URL, "gpt-4o-mini"),
+        (ALT_URL, "gpt-4o"),
+        (MODEL_URL, "mistral-ai/ministral-3b"),
     ]
     prompt = PROMPT.format(headlines="\n".join(lines))
     notes = []
-    for model in dict.fromkeys(candidates):
+    for endpoint, model in dict.fromkeys(attempts):
         payload = json.dumps({
             "model": model,
             "temperature": 0.2,
             "max_tokens": 400,
             "messages": [{"role": "user", "content": prompt}],
         }).encode()
-        req = Request(MODEL_URL, data=payload, headers={
+        req = Request(endpoint, data=payload, headers={
             "Content-Type": "application/json",
             "Accept": "application/json",
             "User-Agent": "energy-feed robot",
             "Authorization": f"Bearer {token}",
         })
+        tag = f"{model}@{endpoint.split('/')[2]}"
         raw, status = "", "?"
         try:
-            with urlopen(req, timeout=90) as r:
+            with _OPENER.open(req, timeout=90) as r:
                 status = r.status
                 raw = r.read().decode("utf-8", "replace")
         except HTTPError as e:
             status = e.code
             raw = e.read().decode("utf-8", "replace")
         except (URLError, OSError) as e:
-            notes.append(f"{model}: network error {e}")
+            notes.append(f"{tag}: network error {e}")
             continue
         if not raw.strip():
-            notes.append(f"{model}: HTTP {status}, empty body")
+            notes.append(f"{tag}: HTTP {status}, empty body")
             continue
         try:
             data = json.loads(raw)
         except ValueError:
-            notes.append(f"{model}: HTTP {status}, not JSON: {raw[:200]!r}")
+            notes.append(f"{tag}: HTTP {status}, not JSON: {raw[:120]!r}")
             continue
         try:
             text = data["choices"][0]["message"]["content"].strip()
         except (KeyError, IndexError, TypeError):
-            notes.append(f"{model}: HTTP {status}, unexpected shape: {raw[:200]}")
+            notes.append(f"{tag}: HTTP {status}, unexpected shape: {raw[:120]}")
             continue
         if text:
-            print(f"big picture: model {model} answered ({len(text)} chars)")
+            print(f"big picture: {tag} answered ({len(text)} chars)")
             return text, None
-        notes.append(f"{model}: empty content")
+        notes.append(f"{tag}: empty content")
     return None, " | ".join(notes)[:500]
 
 
@@ -619,9 +640,18 @@ def main():
     print(f"NEW this run: {len(kept)}")
 
     # ---- merge with what is already on the board, then trim -----------------
+    # Items already on the board are re-filtered with TODAY's rules, so an
+    # improvement to the keyword or macro lists also cleans what is already up
+    # instead of leaving it to age out over WINDOW_DAYS.
     board = read_board()
-    board_keys = {b["key"] for b in board}
-    merged = kept + [b for b in board if b["key"] not in {k["key"] for k in kept}]
+    before = len(board)
+    board = [b for b in board
+             if keyword_pass(b["key"], b.get("source", "")) and not macro_drop(b["key"])]
+    if before != len(board):
+        print(f"board re-filtered with current rules: dropped {before - len(board)} of {before}")
+
+    new_keys = {k["key"] for k in kept}
+    merged = kept + [b for b in board if b["key"] not in new_keys]
 
     cutoff = datetime.now(timezone.utc) - timedelta(days=WINDOW_DAYS)
     merged = [m for m in merged if m["dt"] >= cutoff]
