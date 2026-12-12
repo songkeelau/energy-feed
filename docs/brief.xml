@@ -6,34 +6,32 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/brief.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sat, 12 Dec 2026 01:01:51 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 12 Dec 2026 07:01:48 +0000</lastBuildDate>
     <item>
-      <title>Energy Brief — 12 Dec 09:01 SGT</title>
+      <title>Energy Brief — 12 Dec 15:01 SGT</title>
       <link>https://songkeelau.github.io/energy-feed/</link>
-      <guid isPermaLink="false">brief-2026-12-12-0901</guid>
-      <pubDate>Sat, 12 Dec 2026 09:01:51 +0800</pubDate>
+      <guid isPermaLink="false">brief-2026-12-12-1501</guid>
+      <pubDate>Sat, 12 Dec 2026 15:01:48 +0800</pubDate>
       <category>Brief</category>
-      <description><![CDATA[<p><small>Window 11 Dec 09:01 to 12 Dec 09:01 SGT &middot; 51 in window &middot; 51 listed</small></p><hr>
+      <description><![CDATA[<p><small>Window 11 Dec 15:01 to 12 Dec 15:01 SGT &middot; 49 in window &middot; 49 listed</small></p><hr>
 <h3>Asia</h3>
 <p><strong>Crude</strong></p><ul>
 <li>11 Dec 18:32: <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxNenJOMEd1SU1BVjdJTzAtVWV5RUV3RFhIeFRvQnNCd3JjSmlfcXVIUjZtcm8tTzNsLWR0bnUtbmRqWXpYVzRsUTFtOC1Ia3kxZ19TR203dXZyaTlZeEZYb0ZOaHFqM0lmTnBFRGl6OEpCTlZ3c0tWQmItNGpnMVV0Tm03TEYxcVpCYWtNbi1WWTVGV25peGxzTEhMV2NUdXV3U0VDQWpMMEJpRFpIR3YtQ3FIb1FPb0lQbUF3">Indian shares log weekly gains as lower crude offsets US rate woes</a> | Reuters</li>
 <li>12 Dec 01:30: <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxQY2h0U3Voc2xqZVJReHFZenJadHVUaXJDTTM5Q0dOeUNMV2kzV0huNzlkNVRkSUNOd1l5WTJoeHdWa3gzaDJXcGdQc0pScTVBY01lam5kRVc3UjlMN2tjbXVkZkYwaGsyU3RMXzdwa2wxWUlWZk1HWnB3UjV1TDFjN0tGcmxWcHZtdThQMk1lTTQ1a3NCY3VJTW8wd0taMTFEaU5GRkFBU3J3N1pwOUUw0gG0AUFVX3lxTE9MY29DUjBYWlcydnJkclZpRG5TaDdJa1AyM0hpY050WlJ0WExZZGhkWkxVS2FnalA0dkpKbUJZc1ZhMnJqVEdqTTJpT0s3YXlTSVItMGR5cnloN1lhWUlVV0FrTHBVY1dDV2dEaXBVLV9KYUZfT2hLazhFWDBiTHVMS182MVRTaEY0ZGN4bmNfc1ZXLVJuNkkxOEtPMnZudmQ1R1dRekMzalA4UWZxazUya3ZnWQ">China Is Past Peak Oil Demand, Top Refiner Sinopec Says</a> | OilPrice</li>
 </ul>
-<p><strong>LNG-Gas</strong></p><ul>
-<li>11 Dec 09:07: <a href="https://news.google.com/rss/articles/CBMiwgFBVV95cUxOWExZeFhDUy10RWZPd04zaW12ODJMYURUaVlRLW16bjVJUExxdzRLdHNOWS1YVjlrR2o1VUhRdXVxQ1dnRGk0cUx5Qk45RWFNUWNmLWR3NFpfeUc3d0V3WEdDWU5IWEo0OURseThkd2hveVZQckJ2aGZnVlF4RGxVSXhuV0VLR3VKazlLeUhjMW41MmRuUWNaLTAtRWJHbE5FcWNYMG1FRHNrMG05eFJ6emFHMXpmdjZXU2o2WFJGd2U3UQ">Australian court rules in favour of controversial Woodside LNG plant extension</a> | Reuters</li>
-</ul>
 <p><strong>Other</strong></p><ul>
-<li>11 Dec 12:27: <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxQMlhlendNbVYyTUR2TV9fOFNuanB2anVudXBtWDc4bERITEVXRXEwdTc2QXU0aTIzS25qOVdOb1FSRjI0THI3ODNjNUhHaDk4MWhXdVlvMUNtdHlDeV9YeE5DcE1QOWp6XzZPcFJzakhIRlpuNkEzTldBMkVjdzZoNHRqY3dMWHlESk9EWTRTdjBJa0ZNMTZLOWFncVJzOS1uTklEd3BEU2RxSXBhNE5EMThIaw">Repsol, Reliance, ONGC Close to Signing Venezuelan Oil Deal</a> | Bloomberg</li>
 <li>11 Dec 16:25: <a href="https://news.google.com/rss/articles/CBMiyAFBVV95cUxNekVhdGE1dnNkeUNRVi1FR2dKUHJYR3h6eExENXAtaWJHV2lJLWl2dnJkbWt4Nm5Gd0dkWURZT0VRR0lVTWNVSDY2MlYwQmxUNXdFOWN4ei1XWGJKNVdRUkJSQ3RUSjlKWEhBbUFjMFFyMVFLQXpNT00yX0Jra096TTl4WVdCYVoyaWRaLXlCUEhnZnVrem00RWp4MUtYd0hvSmp4MnpoaF9pUG05RTNUcHVJWk1rVVlzQk4xLVhQV210RWFMTlFQQg">Sharp decline in China&#x27;s oil consumption cements last year as demand peak, think tank says</a> | Reuters</li>
 </ul>
 <h3>Middle East</h3>
 <p><strong>Crude</strong></p><ul>
-<li>11 Dec 12:07: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA">Oil falls after US House vote to curb Iran war, Netanyahu ouster</a> | Reuters</li>
 <li>11 Dec 19:56: <a href="https://news.google.com/rss/articles/CBMiqgFBVV95cUxPdlBkM1N2al92aXJoNEJZMTBScHNvRnp0NFJiT0dVMEZycThkNjQzN1JTT0dZTEFpU04xUHBMRV9FTGk4aU04N3NFOVRaX08wOEUtcEVtak1GVFNyUnYzYlA4bzB0M3pJR2NJZVBMUnAtWWtVZmNJQzF1MmI5UHp1VWN1TnoxaDAwVHJtSE5qd3c0QW05b0RBcXBEX3VKTmJPT09lTGJXd2otUQ">Breakingviews - COMMENTARY: Saudi Arabia&#x27;s OPEC problem is getting pricier</a> | Reuters</li>
 <li>11 Dec 20:39: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA">Oil falls over 5% after US House vote to curb Iran war, Netanyahu ouster</a> | Reuters</li>
 <li>11 Dec 21:43: <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxQWmNNUnRUX3JveTV0dk52VVlmRlBmV3k0UkdhWWpDM3UtOGtZRzEwRkdRc1NQNTRVWHdtRllaMk8td1pGdWt4dlQ0Zk5DRXlNczRNLTZOMkJ3Q1ZyQXRualdETk5JR1RuTzdRZWVGNjBLcjZPZGFBaE1ZdVN4MXFPYm9ZNWpPZTJleFNfTkJVN3VKaHlhVk1LUDR2bWx1R0Y2WU9Gem42MU1iMDJ6cnNyT3dn">Oil Loading Resumes at Key Mediterranean Port for Saudi Crude</a> | Bloomberg</li>
 <li>12 Dec 03:38: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxObEt4N3lBU2FSMnNsdF9Xc29nZnR5eGxMUzF2ckdnd3Q2S2E1M2d3Tkt5X3A4SkxGbHFSNkYxMjVvREMxbDRaWUJSa01fcUU2QWVJcVFtcERudkZRYzBuZm1GQUcxQml0dkxPMnM1WU94VjM0V0UxbnhNWHhQMnM2RDFLQ25Yc2xSZU1NNDdLTVlmcFZTWXN6M1cydmNzdy1IYmpXYmRHWjU1ZnI4R1FwNkw1LUw">US Wants More Oil Tankers Going Through Hormuz, Energy Boss Says</a> | Bloomberg</li>
 <li>12 Dec 06:01: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPYzdESk9pZUNLZ0JCMVBVLTNXQ2VyOTBCdFFyUEdZRkZseV95S2U2UFhtTjhKelp5aDF1ejVjeXFEXzlhMTB2VEVnbkZweGQ5bDcxbWZYdm53UWQ1eGZPT1F4YjJQSmJiNHlnOWYtUm5yZDBaejRRSWlsT3ZqSWNiMDhPTGlQMTRKSGxwTHBTZDUzNXJpX2ZiUFRDY3M1UWI1eGYtdDRKS3l2S0Vsc1hiZ0xvaHA">Oil falls on US House vote to curb Iran war, Netanyahu departure</a> | Reuters</li>
+</ul>
+<p><strong>Fuel oil</strong></p><ul>
+<li>12 Dec 02:40: <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxNdFBYSDRVSXE3WkFReUVZR2xBc210QmJ3Zm1vc0dyenBJNlltcUhsd2FSTmN0djVRMWdpcHpTNzc0c0hUVHZ3VkV4dTBGeElQZXNrUGdURW9zUFpkQV9FMXludVFIN29Pd1loeG0wZVhlR01fNmI0LUFPSVJHWWF4RnB3ZTNiMkpDT2JIRFZ0YmFjQkpSNldJVk03RDVXdw">A foreign tanker carrying Iraqi fuel oil damaged after catching fire in Iraq&#x27;s territorial waters, near Basra</a> | Reuters</li>
 </ul>
 <p><strong>Other</strong></p><ul>
 <li>11 Dec 17:00: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxPcVB1MnJ6WXZMLU54bTR2bEJDR1E4ZTVMZ29ESGVldlk2SFk1Tk9FbGRaRS1ILTNXTVdHYUJ2S1N0b2F4N1Z4cW9nX0lqaWV6NkQxVnB4X2dMRnRvcklUb1NxRFVGNklpQmd3MmtyYXd5STM4cFVWQWNmYk5fbnJtTDM0QUQySFV0Z0xEZV9EU1I0Z2wxbnFFV2hBa0F0ZWtsMXhYNThzNlNWZkxsTmJHVzNXQ1U">IEA Cuts Estimates for Global Oil Supply on Mideast, Russia Wars</a> | Bloomberg</li>
@@ -48,7 +46,6 @@
 <li>11 Dec 19:47: <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxOaW9jVTVoQmpzdzZORmprMUcwNGJJNEppQ3BFRng1Y01pQjZoYXdsckx1U2xqYWc5U3ZlcXVlaGZtc2RiOVl5eVlTc2dsNW1KR09hZEQ4Wl9wVmZSMEY5X2dTbmNnQzAxbEtrdVpaLTNuaDZ0OEliU2RCNWEyTVhueXlLcERneTNGSm9ENmNQa3VDeGVsUUdmOVZtZWdMTkg5T1BiMFF3cXdabFp6dU1FeXdjWl9BRmtOV1NBSTR2b0s">Russia oil output plunges as refinery production hits post-Soviet lows on Ukraine strikes</a> | Reuters</li>
 </ul>
 <p><strong>LNG-Gas</strong></p><ul>
-<li>11 Dec 12:50: <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxOT0tkekdKMEdaa0xJNlBpVnYwVTl1RkZzdFJCTFo5R1ZKd0VXeVVzVkMyeEpSeWhFUFFCeTk3UXJ4cFFEN01wZi1CbWRtNTBQNngwdFk3dmF1Ym1feUNidldxa0tSdVVzSzlDbzRWQVFhWHNhQlJ6WW96VEJmclpzY1ZFYWJtY0V6RDVEX2FlYzY1ZVgyQjNtWnMxclhva0ZyclBVX2ZOdEswaFRoRmcyb3J3">Novatek in Talks With China as Europe’s Russian LNG Ban Looms</a> | Bloomberg</li>
 <li>12 Dec 05:23: <a href="https://news.google.com/rss/articles/CBMiwwFBVV95cUxON1hJcHNYd1A5QlNRTnNtMUhuNDIwbFRDVnY2eWs1ejlKX2NEUE1SWHFJWVlzRjZmWDVGR2hjcW10MU5XblNOMnNJeXhXUFkzNmk1S1lOS1FSV0RtRGktNUpPUkN3VVQtOFdTQmQ5YWFrVTQyc2xQbkM2dF95b1JRU0NfeG8zVDJLUG1rUjBRY18zZTM2SGxhS0o2dFlnTGJJV0swTWVvNUd0VmdKUHowU2trQktycWlzSDVJUDBTY3NGenM">US DFC approves $500 million in risk insurance to help Ukraine&#x27;s ERU buy more LNG</a> | Reuters</li>
 </ul>
 <h3>Europe</h3>
@@ -62,25 +59,25 @@
 <h3>Americas</h3>
 <p><strong>Crude</strong></p><ul>
 <li>12 Dec 00:23: <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ">US stocks bounce back as oil prices tumble</a> | Reuters</li>
+<li>12 Dec 07:45: <a href="https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3dkT0t1Y0VvNm1xZGhscXlQUUNSaEd6QURzbjBBdUNLWFhwN1pwOW1aRU1VYTZtQzAwdFhKMmxhcnBkbzROQnBzNUYwYTJKVEI2WTBlSUdTTmVOQ1NrNDV6MFJGWHd1U25Zbzd5cXNiQmJnSmpqQVpNVFNYaU5FV3NuR29IaTZseGpBTzFyY0swUTRxRkdqMmViRWZ1LVRzeXBCY0w2VWpGcUpZVm5xcmd0UVFsNXBSZFE">Texas OKs draft permit for discharging oil-drilling waste water in rivers</a> | Reuters</li>
 </ul>
-<p><strong>LNG-Gas</strong></p><ul>
-<li>11 Dec 13:21: <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxQanBiNGtiUGcwdU1rUlJ0aS1RVGpkbHotN0NIb1NCcS1xTk1OeHpXWkxaYUJNRG53ejZuUEFld1dCbk9Dek9HcjJYVjh3YlAtRkxQMERlVGdHQ28yRDZYLS1lb2ZwVmZrMVZNbW1DQzNhWm5lUjRMblZjRDJxeHZaVU5LeWFWTTlXX0o3OEo4OExHYm9EMTl1V1MtV1BzbmdMTEpwblNHRExHdjBiMTR3dTh5ZWJkNHNWWGNz">South Africa offers US minerals deal, LNG buys to reset ties, FT reports</a> | Reuters</li>
+<p><strong>Gasoline</strong></p><ul>
+<li>12 Dec 05:22: <a href="https://news.google.com/rss/articles/CBMivwFBVV95cUxQYmpHSldON1NLMDlRSzlUNndpS0hXSnFXUlhjRWk4RW43c0F0enJBa0hkNVp4NzJvU1FXdU8zTzJ3c1dRbWFjbGpzTy0yNXMwRDRKcllwMTF5emdCcDFlN2JEY1EtTzl3YW5nQkFYZE1fWVVwZ1VGd3B2Y2pvNzhUcm9kZUlvWFBmaGhTWF9lckJPNnN2Z0psQ3ZzaDR1MFF2OUtFeU1hNkNsaXBoay0tekZkS1ljcmgyMnNlOFNnMA">Colombia&#x27;s Ecopetrol agrees to explore production at 10 Venezuelan oil fields</a> | Reuters</li>
 </ul>
 <p><strong>Other</strong></p><ul>
 <li>12 Dec 04:53: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQejE4VFdyQWZIMHhnTEhqUzdJd0lISTNIWU4tVDZINXpjdGpMUkZONVEzaF9GZldRVlctaEpvRDBYOC0zQlN0aXY3X1VkM3dQQ2hkTU54MEs0R1FDM3FtdXQwc2x1Mk9iVkZwSm1pX01kT1pkX2JlVE5vV3d5Vy1jc1FNSkwtSjk2RDJzb19Ca0xTX2dqbGpELVgxMmtHRDBreksxOE9Qb3FQNXRNbUJ2aDVvMzI">Texas Advances Plan to Release Treated Oil Wastewater in Rivers</a> | Bloomberg</li>
 <li>12 Dec 05:03: <a href="https://news.google.com/rss/articles/CBMisgFBVV95cUxPQUlhMGI5ODVFTmpyNmVRVmRaX1pEdENUUE1oQzdsZUx1MVF0TW9laTUwa2d1Z09nM0pyN012UDQ5NzdRNUlYdm05QzhQQ1c2TVNrandMZlNsN25SRU1vbzI1X3V3OThEMEI0QnVVTjBpbVlXeVI0dHJJYkhKcHJHS2xURV9oQzFHTkNJOU53NTRNVXZoY3BkWmxmLXpZLVZKemlQWTExb0VQYVp5dmxQRjJ3">Fintech With Venezuelan Oil Stakes Is in IPO Talks With Banks</a> | Bloomberg</li>
+<li>12 Dec 05:15: <a href="https://news.google.com/rss/articles/CBMiwAFBVV95cUxNT1RpMUpreWI0N28tWWJDLWNucGNiQTFIT2prTHllZ29KYm1fZ0hPa25iYjRjcEtjcVRieU5CanRzME02TFI1dzdLczNFQVRzMkFrVERHWUo0U0lZU0p0VmdCSzlzWF9qVkxrUlAtNGdDQzhYSm5lcWRBaEp6T1lubkkxRElHcDg0OG51OGNDZEFrMXJaTS1oMmFnaV9BNzhNaW1DNGlhYUFsQkMxNmVRdTItU0Y3eFY4LUl0QTQwbHk">US Democrats seek KPMG records on Trump administration and Venezuela oil funds</a> | Reuters</li>
+<li>12 Dec 07:00: <a href="https://news.google.com/rss/articles/CBMinwFBVV95cUxQRlFYUk8yUUhvSHlSNGxpVzVMVWNQVUttQ0UwWE15em9ZZU82UTJNTGhLYmFtZ0gxbUN1dFdwNTYxVXBKQzRfUVM3UDZrNS1mdkFjaHY1ZjZkbkRHZUkyUEV4emI1Nk9raU45SHI0MjhWeV9PN3kycW9OMy1UWl8xWnJXNC10Q21jSlBZT3hqaEF0LTdLUzdiNHVjT2l4MVHSAaQBQVVfeXFMTjc0OUZaOGhsamIyRzRCY1BMZ1RTN01zX3IwaW13dWpsbG8wRmZQc2VnS1VDeWdoQ1JuYW9OQjhCbFNzeGdNY3hjZGc1RzlTbnR2Z3FtRGNhWnZvNTRvRDUzLXVvUGNMVHBFelEyaEtKaUl3cGc2OExia1ROU3ZQUEYwYjJlZG4yVVl0UGhXcUZzWGp0QUlIVFpMWWo0bFJ2d2wwbXU">The Harsh Economics Behind Venezuela&#x27;s Oil Comeback</a> | OilPrice</li>
 <li>12 Dec 07:16: <a href="https://news.google.com/rss/articles/CBMi0gFBVV95cUxNTkdKX0RSNUdENlhoUV9LbzhkWEZZNXB0X3JHWHVBOE9IMWpySGVFZDRldnloVXJLdjd5RmZ2RDdSWXRJRHF5eW8yQ29jUXUtZFJyU0xMSktraG05ZDhnOFNvZTNvd3JocHdfcVhFcEt4cFIyTE93dk1IcXVhRVd3QmkzaWtRbEczR0Izb1A4U1JweVN6Y2ppejZfb2tBNGl2YTlhMk9TNHBqb2JfOEplNGlsZTYtNXlqTE5jSDUxMndQUGJpTGhnZjBpaEpPLTBXRVE">Colombia, Venezuela to Revive Idle Gas Deal, Boost 10 Oil Fields</a> | Bloomberg</li>
+<li>12 Dec 07:32: <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTE15dE56NEt0ZENsY081YmJuaHhqdUlzQTFXaEg4Wmt6NWZOYzlSNklWWDM0NHVsblpsanp1aDNibDNUdnZDWFhDRmtyeDI0a21tdE9wc1lnZ3d3NTc5X25WckxmSnFxVUs4U1VwZ2dGblktWGZ2cFpyVktoTQ">US stocks end mostly higher and bonds gain as oil drops</a> | Reuters</li>
 </ul>
 <h3>Africa</h3>
-<p><strong>Gasoline</strong></p><ul>
-<li>11 Dec 13:00: <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxNTmRrakp2ZHBjN0c4d3hubl82UjVEdlR2MVN4dHBUTVJZUE5SLXNpYjFfU0oyXy0yOGdULXVBdUgyRmRXQTFhX3VvajdsSjBWQkNRZWtPQzJrTEJ6ZEtONFNzel9uU1d1WUt1eWRDbjZoQ0ZaUHJZSmJsdjAwa1ZxYkN5ckY2ZFZQTk51Qmp0UlFLRjV0VVZpaTNlbzBYWWM5Tm9WUkNraTl5a1F4MS1qWHhucHBtOTk3eEhkV294enB4a3pT">Dangote’s Diggers Idle With Land Claims Ensnaring Kenya Refinery</a> | Bloomberg</li>
-</ul>
 <p><strong>LNG-Gas</strong></p><ul>
 <li>11 Dec 22:30: <a href="https://news.google.com/rss/articles/CBMiuwFBVV95cUxOdlc4dlRTWGZ0bVlZR0pCNF9oZXlYWjItb3BzMXJHc05JSjhFS1N0R21wc1FjWjBlelpGWnVtVmhzV19pY1hoeXBKZzV3V3g3VWtvYmltWlktR254dGhfLWtqM0FSZGFzZGQzX2E5Vi0taS1WMjhSMWtfa2M5WFpYdU5QdUd5ZzBtb05vUl9ud1dqTmVmeDRkZHJ3VlZYY2tGNXU1WG1KYzZLdTJIbVdoNDlNVkI2VWJDbVpR0gHAAUFVX3lxTE1oS1lGcEtVM0xGNVdvZ2wxYmR1RUlicUttMHRWdE1PZTdyVkdSQXlYWmprckVHV1VqNTVuQkNyX2VUd0lmTmc5ZHBhX015ZjA1OVpLa3pRVnFrcE9aMXNiSFQ5S1ltdjZham1wcHN1cWdXX2k0bTBEcGtOWlRjRXNvSjJDVHhDdTcyazRfQjFqTWNyTUxUeUV6QTZDM01mQ3Z1a2VrTjVsRkRzdHV3cWhWQUw1dkhicUpvdzRjSi00WQ">South Africa Pitches LNG and Mineral Deals to Thaw U.S. Relations</a> | OilPrice</li>
 </ul>
 <h3>Global</h3>
 <p><strong>Crude</strong></p><ul>
-<li>11 Dec 14:15: <a href="https://news.google.com/rss/articles/CBMivAFBVV95cUxPMktrQ3lFMUJqczF6MVdBNmNvOG42WnFWR2NfV1RCWWdYRzlWSjN6dXVQaHR4QzdBTFotaEZaNzh4ZDlHWlgwdGVfVjNqeFp4YXZMemI4MGNrRnJPMkEwR01BZ2dPZmozLTBJY3hqVjQ4b09XMlhBYjZJTXh1eVNqZlRvaUVxaUYyNjFVY1dMckRUOWlWVHYzdXlIakk3c0Q3WUloYVh5QWxWbWx4R3Q0ajB5Q1d0OHpjZmdMbNIBwgFBVV95cUxOTlJ0TS1nWXZHOUJndFpMdk5UeURtRnN4eFRjZElwVEhzZENLbVBaWWVzdW04THpZTHFxVjltbFY0VzM1Vl82dzF3UVZIZFdpZS1KNUd2QVBiQ1FTN0NuMW05blpLSkQtdGhINmVlTUxXcExtUXBnMzZXQzRYSmY3Y21jMnFEX2ZwQzU5UktfcGRJajZxOWd0UllDX3hMbHp5M3lsSVY5dGVydmpsc2ZNOGhNUHBLcmQyNkV1ZkE3d1p4UQ">Oil Prices Slide as Markets Bet on a Middle East Supply Recovery</a> | OilPrice</li>
 <li>11 Dec 18:56: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxObHlza1FfNi1wNUZrcWo1VHR0YUFxelpKTWFteEJ3RnkzWGxMN0N4Y25HeWpiZFZ0SkNWWkduejY5VGpPUWpMVVBWMXlvQWlwN0l3cnlYc1VBWVZ5ZWxrX04za2hTdi1FaWdHeThJbjZZSHNrM0JOS0dDSHVLVlltcG5ZU1RmdTRya3RqWnZGdUlEZlUwREhNTjhRR1Zrd0xwSGhzUzQwUzczRDRtZTdtLTFwc2w">Brent Oil Dives Below $85 as Surplus Outlook Compounds Tech Rout</a> | Bloomberg</li>
 <li>11 Dec 20:30: <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxOOGxhNS1VWi1ibHBBNlFaVnp6aU1uZ1dsUmU2VkdjRG9BU0c1MmQ3X2JQUHI5SVVjM1BSamhIX1d2aktzbzBBaGpUSXJaNVNBVDc0alVGTGZTT0w3dTNMOVVUYUFuMjFTanpFSUpsdEVSNllsQjBVdTc2UFozSU9yeWN2Mk42ekM2OTl2RTlBMEk0STRlMFFGV2RxRWl2dFNfdXZ0elBOOTdOX2tySVHSAbMBQVVfeXFMTTl5WXFRd2o1ZWZiekxSYWk3bE96YzkxVVNxdTAyOFg0TDdSbFRlcmU3T2E5cFJCVDNVRzhOR1dvMHpOczJLcGxGcDNGbl9QbzdoVFR5Tm9zaXdsMmFRWE90NGpNMTlJLVZCZHFycERhN0Z4MWF3LUN3RkVpbGFDdm0tUFo3OXlQanlKaXN1dDZaRFNqWTkzODJLX2ZCVVlDaTFlU3BsZ3hDZks0QmlDdGhNUVk">Oil Prices Slide as Recovering Gulf Exports Ease Supply Fears</a> | OilPrice</li>
 <li>11 Dec 23:36: <a href="https://news.google.com/rss/articles/CBMioAFBVV95cUxQWEt2VFhjV2ZZYmdDYjExVGl3dkJNZURLNjBoMldPNmc1TjFBVmRONmJnVEV2VUtQcTZ3bUNQQld3WFpScmlKamRRSHNVazY1ZjZQWG5aeEpTOFppN0h5d2w4R1hLMEhabWxtT1FJN0tEbTBMbXFtT19JcEpfZHJnMVhncXFWaUkxWlBfZFJLdHN2RGlwcVdmSmxpZDRxblNP0gGmAUFVX3lxTE5QUTBJY0preVVSWmIyOFozQmhVTzdWY1VKcWNBcWd0dmNzdWNiY00tR21LVzAtUTJuNHJUWVdLLUZrU285VDRWdjdiZ0xwLW9SS0pqWHBNQkI4ZGdqRlpfNEEyVHhIb3ZDOF9Qbjk5OFZVSTBKd3NpdWNiZXFuVHNnRjZMcUNPcFVCZ3FHLTlqRXVyZm9xcUxBVWluSUtHbWxGVVN0ZVE">Oil Prices Slide 7% as Peace Hopes Outrun Gulf Risks</a> | OilPrice</li>
@@ -91,17 +88,14 @@
 <p><strong>Diesel</strong></p><ul>
 <li>11 Dec 21:48: <a href="https://news.google.com/rss/articles/CBMixAFBVV95cUxPMkMzTmdDZFdhc0o0VDg3YjZYMXpmSWZ6cWxqSUxaOHRmVXFZQlVzQ3FJSXZDX09hTHJabGtRejVzWTRJem5mUzhJT1RPaUxQX0dwNDNSYjBwRGVKWVEwUWNYY2QwejdIVXlvdXI3SmZzTFRObGlFd0RWZS1SQ2NYUENEUzQ5Y3U1S2FNTVhtSjIwX3FrS0JEbnNMOFdjYlZQX3JOcm9wU0lSR3R3blhjRW4wNTZwT3Brb25wY1lxYUh0ME9m">Global diesel outlook remains tight for 2027 despite recent weakening, IEA says</a> | Reuters</li>
 </ul>
-<p><strong>Jet</strong></p><ul>
-<li>11 Dec 12:04: <a href="https://news.google.com/rss/articles/CBMie0FVX3lxTFBZNXI2QUJmSjhEcDhhazNLdUxFaF85YnRIQUp2dlpQZ0p4Wlgya29zbG1iODVkR1RMNW1NSzVodl9MeU9TQ3MySGJuMm51YnE0SlNLS0pxQ1YtRWRUZ09xNTJTLVFRS0tOSlFsRFNtcjFVWVh3X1pfQjZncw">Jet supplies are rising in Dec, but how long can this last?</a> | Vortexa</li>
-</ul>
 <p><strong>Gasoline</strong></p><ul>
 <li>11 Dec 22:45: <a href="https://news.google.com/rss/articles/CBMijwFBVV95cUxPRlJoMFpObnI3WjhzT0p2Y1JfVUQ4NmJfRURuc19XOExsMlZ2R1JLMG1tMGxXdjdBdDdJLWdrc0ZZRFE4M0cxWThNNV9Malh2SVJxdExYM3B0LTVCbTkxd2ZxZ1RLZWpHSEdMMW9fT0NWblJyNzhzMDhRamVmZHBaSnpDUmEwMjA5NE5KUWFmbw">EBOB cracks recover as ARA gasoline lacks an outlet</a> | Kpler</li>
 </ul>
 <p><strong>LNG-Gas</strong></p><ul>
+<li>12 Dec 00:29: <a href="https://news.google.com/rss/articles/CBMixgFBVV95cUxQMUozSlljd0FPdllUc20tdERzangwQTFHaGFaNkg3Mnh5WDVaRUViMEJXMWdISnE1THpzZDhEN1RKT2d5ejN1T0lJZl9rd3VKZDBieElXRDBuei14MEhWcG9RNHd6N0x5Ny04d3lBQTRDQjlsd3EtNW1QU2dxR3VSZGpDcHFTRjVSNmwyOG9kcnJESl9MYVN1X1pBYllHa2RiTlRSaHlMWjUtLUE2RjJOeF8tZDEtZ09ld1RKMjExQVJCNTEwUkE">Puerto Rico Threatens to Cancel New Fortress Deal Over Halted LNG Deliveries</a> | Bloomberg</li>
 <li>12 Dec 01:00: <a href="https://news.google.com/rss/articles/CBMipwFBVV95cUxQRkhadWxqbGVFSkRRcnF1bGg4aHp2cy1JSm11V3ZHN0pPRlJCUFdKOW8zR2hEbFZyaFlGLTNhN2l6MVJpRjhJUVdVUnJlNHg4NjVaa0JOX3JBTkNfVXVZdDVTWUdsbkNNUHlmYjJvdkd6UFRFOHA3NVhDcV9mZ3dMV2d0YTV3MFl2dkJoWkFRVk9XdFFYU1ZrQ25sdDIwV29RTEVFdlVNTdIBrAFBVV95cUxNc3FhX21QRUI5QnJoRUNqak9JS2FfWEpKUXBFcElxRnRKcVB2cGJEcXpNeUJpRkV6elBaR2gwSERVNTZrbDQ4UUxHZHhZd1FyWjliTkJQSGdETk9aaUltMWNwUUNtZzZxWVdJa1hnbGVIYkNVbnJnNE9Lam1vR3BfdG9VUVR4SXhUUW14QloxTEppVUlKT2FGMkZVYUw1ZUU1LUNFUVViejJmaEhj">LNG Ships Gain an Edge as IMO Softens Net-Zero Framework</a> | OilPrice</li>
 </ul>
 <p><strong>Other</strong></p><ul>
-<li>11 Dec 13:03: <a href="https://news.google.com/rss/articles/CBMingFBVV95cUxPVUdOWGN5UFlyUjJSSVlUQnpRcGlrN05ERzZwRUUzQmxSd1k2YTNvem83alFSdTM5dlpJUDEtWGdvcGU4S2tRVm56Um5uOHpfRlc1TWZ6aThvVkdfXzBoNjZCZ3M4enJMdXU0Tjk2WmdiRnk2dWZGNENNazNYREpvMHBFSGwxa2YtcUtodHRNaldPWDh4SVdnbS1saXFiUQ">Oil Set for Weekly Loss as Supply Outlook Outweighs Ship Attacks</a> | Bloomberg</li>
 <li>11 Dec 19:19: <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPY295bWlwYkRtaFlndUljWkl2V2lPbURTYVBOV3E2QnM4TGhySmxmdTE3a1RTNF9vcmZjQUVnTmlNSFoxTF9ic3d6Rm1pbWMtekR1VFBiSU5PdzFoVWZjdi03TmhlOE5FVlBNRGpYelFQTzRKOTAxN1o1aVR2SWxEM19HZi1vaUlXd1pxRFNPUVRIS2dGa19zM3RxUmVQYk5HLUI0UHNMNnFRaDFHNkx3Yw">TSX futures slip as oil retreats, Fed tightening concerns linger</a> | Reuters</li>
 <li>11 Dec 20:43: <a href="https://news.google.com/rss/articles/CBMipAFBVV95cUxQR0UycGtKSjY2T0NyQUdxQW5vdnA0TGdrbnl1ZmVFNWpSTEYySjVHUFNGN3ROZ1VjdWRDT21naDg1RFo0cUZvQzFubHpadTcwcno3My1JbVFoeUpVaFFRM0tFSVdiMWwxVU9lVUpNaFl6akNKUTVHTFF6dGhLTUdsOFdqd0FGTnhOR1JzYzk0cXpWb1ZPNGhSY1d4M0pPZHVmZWIxUA">World oil market to see smaller surplus in 2027, IEA says</a> | Reuters</li>
 <li>11 Dec 20:51: <a href="https://news.google.com/rss/articles/CBMiqAFBVV95cUxNOVVxX3FkN1Y2NVV5cF9mTEUtOWtRTG9hT3JpcURWZG00NThfNFhxeDZXaXFRVzJwakFEVVc4eVJESm5hM181ZldxMExmYVhaa2dQa21wak8yZHc3dkYtSndBVWJyVDFNYi1BbDBqSTk0VGVXTDloSFZIdGF5dGdtX1RlZ1JEcV8zTGQ2MzJEMjJ6STkycUNBcnlaNU90SXNkMVhPMjZPM2U">Tech Rout Loses Steam, Oil Plummets on Growth Worries, More</a> | Bloomberg</li>
