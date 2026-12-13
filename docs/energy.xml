@@ -6,19 +6,22 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/energy.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 03:24:30 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 07:01:51 +0000</lastBuildDate>
     <item>
-      <title>Energy Brief — 13 Dec 11:24 SGT</title>
-      <link>https://songkeelau.github.io/energy-feed/b/brief-2026-12-13-1124.html</link>
-      <guid isPermaLink="false">brief-2026-12-13-1124</guid>
-      <pubDate>Sun, 13 Dec 2026 11:24:30 +0800</pubDate>
+      <title>Energy Brief — 13 Dec 15:01 SGT</title>
+      <link>https://songkeelau.github.io/energy-feed/b/brief-2026-12-13-1501.html</link>
+      <guid isPermaLink="false">brief-2026-12-13-1501</guid>
+      <pubDate>Sun, 13 Dec 2026 15:01:51 +0800</pubDate>
       <category>Brief</category>
-      <description><![CDATA[<p><small>Window 12 Dec 11:24 to 13 Dec 11:24 SGT &middot; 2 in window &middot; 2 listed</small></p><hr>
+      <description><![CDATA[<p><small>Window 12 Dec 15:01 to 13 Dec 15:01 SGT &middot; 4 in window &middot; 4 listed</small></p><hr>
 <h3>Asia</h3>
-<p><em>No entries available.</em></p>
+<p><strong>Crude</strong></p><ul>
+<li>13 Dec 10:38: <a href="https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2MyYWVCNGpiYV9TVG1yNF9PTnlWQlBpLUM2Sk9LeUNaTi02SHE3cEtrMU90Rm9MZkp3Qmhqd0VzTUtLQWdIMGFPS19NUGRSaS12SzdVdDV3MVdBS1FGMnFhV1BrdTkydmF4YUFycFdvY05TYzI1OEZNaDZ3c2pXZjBtT3hsTENKajJwN0pneHN0OTl0T0NCeDNwZTZWSnBCNVdDMzd0OXJWX3BhUTZ4QQ">China Shale Oil Output to Top 10 Million Tons ‘Soon,’ CCTV Says</a> | Bloomberg</li>
+</ul>
 <h3>Middle East</h3>
 <p><strong>Crude</strong></p><ul>
 <li>13 Dec 04:54: <a href="https://news.google.com/rss/articles/CBMiswFBVV95cUxPZEg1YVNyOFJfMjJSbEZFaHZtb2JLV0txOFUxVFFHOGNKR1cwemt4ZjBCWWt5d1hTaEtkcHlUZUxzQTZMc3FzOWE1b0FGaTBSS1RHSXplSzU0VGhCTkxmd1lFTzBmZGpEanlVbXlFQkhxRWZTWjNRdEJSY0t0QndnMUNtckY5d0haUGptVnV3cWdCYTBWQ2FZb0E0M3Myb2NOaXFiTFdobC01Mm1nNThQeFBQNA">Yemen&#x27;s Houthis claim attacks on Jeddah port, Saudi oil pipeline</a> | Reuters</li>
+<li>13 Dec 13:46: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxQQVFkMVliTkZVTlN2NEsyZ213WEo3N19fMWJGWUJjNEpJcVZzZ0RNbTZXMTM5RU5Wb3hTaHd6LVVQRy1FVEtMcXFwMDFMS3JxNm1DVWFsY2hQd1V1VTU5ZVhPOTJGcktFenNqZDZ5bzRCaEJrLXZUWTBjck5kNGZpYU5GNklYLVd4cUowSWtBMHh6Rkt6cEFJX1A3eVhOUjJDVjJ6aW5sUm9MTnhMMXd4REFmNGw">Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says</a> | Bloomberg</li>
 </ul>
 <h3>Russia</h3>
 <p><em>No entries available.</em></p>
@@ -32,6 +35,22 @@
 <p><em>No entries available.</em></p>
 <h3>Global</h3>
 <p><em>No entries available.</em></p>]]></description>
+    </item>
+    <item>
+      <title>Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says</title>
+      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQQVFkMVliTkZVTlN2NEsyZ213WEo3N19fMWJGWUJjNEpJcVZzZ0RNbTZXMTM5RU5Wb3hTaHd6LVVQRy1FVEtMcXFwMDFMS3JxNm1DVWFsY2hQd1V1VTU5ZVhPOTJGcktFenNqZDZ5bzRCaEJrLXZUWTBjck5kNGZpYU5GNklYLVd4cUowSWtBMHh6Rkt6cEFJX1A3eVhOUjJDVjJ6aW5sUm9MTnhMMXd4REFmNGw</link>
+      <guid isPermaLink="false">tanker hit in hormuz had 19 indian sailors aboard ministry says</guid>
+      <pubDate>Sun, 13 Dec 2026 05:46:00 +0000</pubDate>
+      <category>Shipping</category>
+      <description>Shipping · Middle East · Bloomberg</description>
+    </item>
+    <item>
+      <title>China Shale Oil Output to Top 10 Million Tons ‘Soon,’ CCTV Says</title>
+      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxPN2MyYWVCNGpiYV9TVG1yNF9PTnlWQlBpLUM2Sk9LeUNaTi02SHE3cEtrMU90Rm9MZkp3Qmhqd0VzTUtLQWdIMGFPS19NUGRSaS12SzdVdDV3MVdBS1FGMnFhV1BrdTkydmF4YUFycFdvY05TYzI1OEZNaDZ3c2pXZjBtT3hsTENKajJwN0pneHN0OTl0T0NCeDNwZTZWSnBCNVdDMzd0OXJWX3BhUTZ4QQ</link>
+      <guid isPermaLink="false">china shale oil output to top 10 million tons soon cctv says</guid>
+      <pubDate>Sun, 13 Dec 2026 02:38:00 +0000</pubDate>
+      <category>Crude</category>
+      <description>Crude · Asia · Bloomberg</description>
     </item>
     <item>
       <title>Yemen&#x27;s Houthis claim attacks on Jeddah port, Saudi oil pipeline</title>
@@ -768,38 +787,6 @@
       <pubDate>Thu, 10 Dec 2026 07:30:00 +0000</pubDate>
       <category>Refining</category>
       <description>Refining · Global · OilPrice</description>
-    </item>
-    <item>
-      <title>Oil Prices Slip as Glut Fears Overshadow Middle East Tensions</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNc3VlT2NIMmFKVDFCYTh0bWU5NGFRc2p1LTk2eWNhVFBjdHlGYnNkTnIweGMzdS1WR3k3YWtDMEZ5eXItNDVzUDd1MWRkaFJlSk5zZVF0N3VlenBaQTdadGZhSUp2a1VnQzBxNFZBMEtlS09mX3MwZUZZbWItbHpqUmR4bWxBRUotMC1jb1k2RTh3c1F3akZyZTA5U1p1b1JxNnlEV0RrVHh1bHpQbm4ydmFBeFlzT29a0gG-AUFVX3lxTE1hcWtQN0xlM2VibEs1UF80SHVBMjQwVGtJZTdRRDRXbkdFMU1lR1M3ZVY4YS1HUW1JWUJnd1EyaHAxR05iVUVXX0diQTNGSnRGVW9EUXNxRlpCWHgzUkRCNUt5ZXJfaG1XbnJVY2pxLWJnYWlNMThBendNblhDVEhOYkFDS2lFZDFBV2VJWndnVzVrdEJIVmRuRTJTZVdaVjVWaXpSUGRjOTFsVDB5Rm91d2dQQm1lNWFHcTJSOXc</link>
-      <guid isPermaLink="false">oil prices slip as glut fears overshadow middle east tensions</guid>
-      <pubDate>Thu, 10 Dec 2026 05:40:00 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Global · OilPrice</description>
-    </item>
-    <item>
-      <title>Iran Can’t Stop the Oil Without All-Out War It Doesn’t Want</title>
-      <link>https://news.google.com/rss/articles/CBMirwFBVV95cUxQUGNIRWQ1S1pLMGItSUdaVTZ2WnZER3lyR2h2TUdZLU0xcWNTMnF0ZVpiMmx0dGtkOTFUMUcyUWRENHg2MDVKTHV3enhQdmppM3I0YjBaODdBOXB2U1NCR2Q0NnpDTUlscjk3RGVRbUZwR2p6V2trU2EwQTRuZGktSHFsV29BNzc5X3lPVWRORnplN0NZN1FEZVJlNzJBR0hURTZ1Yy1XN05vbEVRZG1J</link>
-      <guid isPermaLink="false">iran can t stop the oil without all out war it doesn t want</guid>
-      <pubDate>Thu, 10 Dec 2026 05:00:00 +0000</pubDate>
-      <category>General oil</category>
-      <description>General oil · Middle East · Bloomberg</description>
-    </item>
-    <item>
-      <title>India Hopes to Become a Hub for Ship-to-Ship Transfers of Oil</title>
-      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxNLWZYN09pWEwxMTVYT3B5OFlCZklUWTVvSmIwT1FBYTh6M1JHSlQwcTM2ak9ROG12Y0ItMnYyd2h3OXJCZmcxVmhGTUFLcGF0alItcUtVZEFRaFlGVHVFZzh0d09FS3JCZTA3VkJkc0tldXdCT2JrQWlYcUlsd3QxbGlxT1VaUDJGUjJmcldVczZKZ21VV3NGX1ZaTzluSkw2eUtxRGFpMkJUQk1xR09ESXVB</link>
-      <guid isPermaLink="false">india hopes to become a hub for ship to ship transfers of oil</guid>
-      <pubDate>Thu, 10 Dec 2026 04:30:00 +0000</pubDate>
-      <category>General oil</category>
-      <description>General oil · Asia · Bloomberg</description>
-    </item>
-    <item>
-      <title>Sinopec Sees Record Drop in Chinese Oil Demand After Iran War</title>
-      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxPMzgwUFhsakVyRVBZenVfWGZZYXNlbjdadUFDMGlJakZwVTBJOHZFX2M1dXBCMkhhYlozNm42U21HSXlSb2o0a2VldVlod1lNUHd3UmptT056Z3dRSzlobE92RG1zZk9uVVFvT3FfT0hSbzEwRk9jbGhBbnZWVDlYMmJFNEt0aGpYS1JNV01JMjFCYjR5NHpleDNzMlpZWjdBMzkydkdLQWhkbk9oeElNcVdn</link>
-      <guid isPermaLink="false">sinopec sees record drop in chinese oil demand after iran war</guid>
-      <pubDate>Thu, 10 Dec 2026 04:18:00 +0000</pubDate>
-      <category>Policy</category>
-      <description>Policy · Middle East · Bloomberg</description>
     </item>
   </channel>
 </rss>
