@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/shipping.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 07:01:51 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 11:02:01 +0000</lastBuildDate>
     <item>
       <title>Tanker Hit in Hormuz Had 19 Indian Sailors Aboard, Ministry Says</title>
       <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQQVFkMVliTkZVTlN2NEsyZ213WEo3N19fMWJGWUJjNEpJcVZzZ0RNbTZXMTM5RU5Wb3hTaHd6LVVQRy1FVEtMcXFwMDFMS3JxNm1DVWFsY2hQd1V1VTU5ZVhPOTJGcktFenNqZDZ5bzRCaEJrLXZUWTBjck5kNGZpYU5GNklYLVd4cUowSWtBMHh6Rkt6cEFJX1A3eVhOUjJDVjJ6aW5sUm9MTnhMMXd4REFmNGw</link>
@@ -118,14 +118,6 @@
       <pubDate>Thu, 10 Dec 2026 13:49:35 +0000</pubDate>
       <category>Shipping</category>
       <description>Shipping · Russia · Reuters</description>
-    </item>
-    <item>
-      <title>More Oil Tankers Appear Reluctant to Pick Up Cargoes Near Hormuz</title>
-      <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxNOFo3U2ZxUkJxakIteUVXajZEalZCVTBtWEZwMUJqbFozbXphX2ppSmtQYmhHYWhXQWY5VDdDa2R4VGZWcVNXckVJYXV3eEl2U3hvRG5wZXdEV1JJWGF0TUoxMDZ1ZHZTZjB0ejR6Z2pPMERyTHp1bWpPOHA1RDdFUkp3OFlIUjIyLWMweFdPZk9LWkZwOF9aS0w0VUNXU2N6OHYyMXRaZ0h6UW9uVnB1UmJqZm5UQQ</link>
-      <guid isPermaLink="false">more oil tankers appear reluctant to pick up cargoes near hormuz</guid>
-      <pubDate>Thu, 10 Dec 2026 08:05:17 +0000</pubDate>
-      <category>Shipping</category>
-      <description>Shipping · Middle East · Bloomberg</description>
     </item>
   </channel>
 </rss>
