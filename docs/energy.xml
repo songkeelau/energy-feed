@@ -6,14 +6,14 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/energy.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:02:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:24:30 +0000</lastBuildDate>
     <item>
-      <title>Energy Brief — 13 Dec 09:02 SGT</title>
-      <link>https://songkeelau.github.io/energy-feed/</link>
-      <guid isPermaLink="false">brief-2026-12-13-0902</guid>
-      <pubDate>Sun, 13 Dec 2026 09:02:03 +0800</pubDate>
+      <title>Energy Brief — 13 Dec 11:24 SGT</title>
+      <link>https://songkeelau.github.io/energy-feed/b/brief-2026-12-13-1124.html</link>
+      <guid isPermaLink="false">brief-2026-12-13-1124</guid>
+      <pubDate>Sun, 13 Dec 2026 11:24:30 +0800</pubDate>
       <category>Brief</category>
-      <description><![CDATA[<p><small>Window 12 Dec 09:02 to 13 Dec 09:02 SGT &middot; 2 in window &middot; 2 listed</small></p><hr>
+      <description><![CDATA[<p><small>Window 12 Dec 11:24 to 13 Dec 11:24 SGT &middot; 2 in window &middot; 2 listed</small></p><hr>
 <h3>Asia</h3>
 <p><em>No entries available.</em></p>
 <h3>Middle East</h3>
@@ -800,14 +800,6 @@
       <pubDate>Thu, 10 Dec 2026 04:18:00 +0000</pubDate>
       <category>Policy</category>
       <description>Policy · Middle East · Bloomberg</description>
-    </item>
-    <item>
-      <title>Oil settles higher as tanker attacks outweigh oversupply concerns</title>
-      <link>https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZRWlRfZW1EWVpBdklsYjBjc2VRbW0zRndGNUt5MzMydnl0SlAyNV9TWDVDbFYzNkVCOUluYVltRVhUNThhSmRtWUVRWWtsN2pzbi15cGZ5dWdsbzBlRFJKdTQwRnVBMlNMZzNBcHR3ektmTHJpd05vcVFSRE0waGpfYThjb3U4ZnRvd2dIeFdHb1hnSU4yTXFuUjdxWDg</link>
-      <guid isPermaLink="false">oil settles higher as tanker attacks outweigh oversupply concerns</guid>
-      <pubDate>Thu, 10 Dec 2026 02:35:00 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Global · Reuters</description>
     </item>
   </channel>
 </rss>

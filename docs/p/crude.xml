@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/crude.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sun, 13 Dec 2026 01:02:03 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 13 Dec 2026 03:24:30 +0000</lastBuildDate>
     <item>
       <title>Texas OKs draft permit for discharging oil-drilling waste water in rivers</title>
       <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxPS3dkT0t1Y0VvNm1xZGhscXlQUUNSaEd6QURzbjBBdUNLWFhwN1pwOW1aRU1VYTZtQzAwdFhKMmxhcnBkbzROQnBzNUYwYTJKVEI2WTBlSUdTTmVOQ1NrNDV6MFJGWHd1U25Zbzd5cXNiQmJnSmpqQVpNVFNYaU5FV3NuR29IaTZseGpBTzFyY0swUTRxRkdqMmViRWZ1LVRzeXBCY0w2VWpGcUpZVm5xcmd0UVFsNXBSZFE</link>
@@ -134,14 +134,6 @@
       <pubDate>Thu, 10 Dec 2026 05:40:00 +0000</pubDate>
       <category>Crude</category>
       <description>Crude · Global · OilPrice</description>
-    </item>
-    <item>
-      <title>Oil settles higher as tanker attacks outweigh oversupply concerns</title>
-      <link>https://news.google.com/rss/articles/CBMinwFBVV95cUxNcmZRWlRfZW1EWVpBdklsYjBjc2VRbW0zRndGNUt5MzMydnl0SlAyNV9TWDVDbFYzNkVCOUluYVltRVhUNThhSmRtWUVRWWtsN2pzbi15cGZ5dWdsbzBlRFJKdTQwRnVBMlNMZzNBcHR3ektmTHJpd05vcVFSRE0waGpfYThjb3U4ZnRvd2dIeFdHb1hnSU4yTXFuUjdxWDg</link>
-      <guid isPermaLink="false">oil settles higher as tanker attacks outweigh oversupply concerns</guid>
-      <pubDate>Thu, 10 Dec 2026 02:35:00 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Global · Reuters</description>
     </item>
   </channel>
 </rss>
