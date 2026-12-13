@@ -41,11 +41,15 @@ WHEN = "when:2d"       # Google News recency window per query
 #   "run"    a new item every run
 #   "latest" a single item, updated forever
 BRIEF_ID = os.environ.get("BRIEF_ID", "day").strip().lower()
+# how many briefs brief.xml carries, newest first. Each one also gets its own
+# permanent page under docs/b/, so the feed can stay small without losing history.
+BRIEF_KEEP = int(os.environ.get("BRIEF_KEEP", "10"))
 
 SGT = timezone(timedelta(hours=8))
 ROOT = os.path.dirname(os.path.abspath(__file__))
 DOCS = os.path.join(ROOT, "docs")
 PDIR = os.path.join(DOCS, "p")
+BDIR = os.path.join(DOCS, "b")
 SEEN_PATH = os.path.join(ROOT, "seen.json")
 ARCHIVE_PATH = os.path.join(ROOT, "archive.csv")
 # scratch files for the two-phase run; they live outside the repo
@@ -490,6 +494,87 @@ def digest_html(items) -> str:
     return "\n".join(out), len(rows), left_out
 
 
+BRIEF_CSS = ("body{font:16px/1.5 system-ui,sans-serif;max-width:40rem;"
+             "margin:3rem auto;padding:0 1rem}li{margin:.3rem 0}")
+
+
+def brief_key_label(key: str) -> str:
+    """brief-2026-12-13-0902 -> '13 Dec 2026 09:02 SGT'"""
+    m = re.match(r"brief-(\d{4})-(\d{2})-(\d{2})(?:-(\d{2})(\d{2}))?$", key)
+    if not m:
+        return key
+    y, mo, d, hh, mm = m.groups()
+    try:
+        stamp = datetime(int(y), int(mo), int(d))
+    except ValueError:
+        return key
+    out = stamp.strftime("%d %b %Y")
+    return f"{out} {hh}:{mm} SGT" if hh else out
+
+
+def brief_page(title: str, body_html: str) -> str:
+    """one brief, on its own permanent URL"""
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>{html.escape(title)}</title>
+<style>{BRIEF_CSS}</style></head>
+<body>
+<h1>{html.escape(title)}</h1>
+{body_html}
+<hr>
+<p><a href="index.html">All briefs</a> &middot; <a href="../">Latest</a></p>
+</body></html>
+"""
+
+
+def brief_index(keys) -> str:
+    """docs/b/index.html - every brief ever written, newest first"""
+    li = "".join(
+        f'<li><a href="{html.escape(k)}.html">{html.escape(brief_key_label(k))}</a></li>'
+        for k in keys)
+    return f"""<!doctype html>
+<html lang="en"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Energy Brief archive</title>
+<style>{BRIEF_CSS}</style></head>
+<body>
+<h1>Energy Brief archive</h1>
+<p>{len(list(keys))} briefs. <a href="../">Latest</a></p>
+<ul>{li}</ul>
+</body></html>
+"""
+
+
+def past_briefs():
+    """the brief items already in docs/brief.xml, so the feed keeps a history"""
+    path = os.path.join(DOCS, "brief.xml")
+    out = []
+    if not os.path.exists(path):
+        return out
+    try:
+        root = ET.parse(path).getroot()
+    except ET.ParseError:
+        return out
+    for item in root.findall(".//item"):
+        pub = item.findtext("pubDate") or ""
+        try:
+            dt = parsedate_to_datetime(pub)
+        except (TypeError, ValueError):
+            continue
+        if dt.tzinfo is None:
+            dt = dt.replace(tzinfo=timezone.utc)
+        out.append({
+            "key": item.findtext("guid") or "",
+            "title": item.findtext("title") or "",
+            "link": item.findtext("link") or "",
+            "pub": pub, "dt": dt, "sgt": dt.astimezone(SGT),
+            "product": "Brief", "region": "Global", "source": "energy-feed",
+            "html": item.findtext("description") or "",
+        })
+    return out
+
+
 def landing(site_base: str, products, counts, built, brief_html="") -> str:
     li = [f'<li><a href="energy.xml">ALL (chronological)</a> &mdash; {counts.get("ALL",0)} items</li>']
     for p in products:
@@ -504,7 +589,8 @@ li{{margin:.3rem 0}} code{{background:#eee;padding:.1rem .3rem}}</style></head>
 <h1>Energy News feeds</h1>
 <p>Built {html.escape(built)} SGT.</p>
 <p>Import everything at once with <a href="energy.opml">energy.opml</a>,
-or subscribe to the brief alone: <a href="brief.xml">brief.xml</a>.</p>
+or subscribe to the brief alone: <a href="brief.xml">brief.xml</a>.
+Past briefs: <a href="b/index.html">archive</a>.</p>
 <ul>{''.join(li)}</ul>
 <hr>
 {brief_html}
@@ -674,6 +760,9 @@ def publish(state, site_base, archive_mode):
     in_window = [m for m in merged if m["sgt"] >= w_start]
 
     os.makedirs(PDIR, exist_ok=True)
+    os.makedirs(BDIR, exist_ok=True)
+    # read before anything rewrites brief.xml
+    prior = past_briefs()
     counts = {"ALL": len(merged)}
 
     body = []
@@ -695,7 +784,7 @@ def publish(state, site_base, archive_mode):
     brief = {
         "key": brief_key,
         "title": f"Energy Brief — {now_sgt:%d %b %H:%M} SGT",
-        "link": f"{site_base}/",
+        "link": f"{site_base}/b/{brief_key}.html",
         "pub": format_datetime(now_sgt),
         "dt": now_sgt.astimezone(timezone.utc),
         "sgt": now_sgt,
@@ -705,9 +794,23 @@ def publish(state, site_base, archive_mode):
         "html": "\n".join(body),
     }
 
+    # the brief gets a permanent page, so an old feed entry never redirects
+    # a reader to whatever the landing page happens to show today
+    with open(os.path.join(BDIR, f"{brief_key}.html"), "w", encoding="utf-8") as f:
+        f.write(brief_page(brief["title"], brief["html"]))
+
+    feed_briefs = [brief] + [b for b in prior if b["key"] != brief_key]
+    feed_briefs.sort(key=lambda b: b["dt"], reverse=True)
+    feed_briefs = feed_briefs[:BRIEF_KEEP]
+
     with open(os.path.join(DOCS, "brief.xml"), "w", encoding="utf-8") as f:
-        f.write(rss(f"{FEED_TITLE} - Energy Brief", [brief],
+        f.write(rss(f"{FEED_TITLE} - Energy Brief", feed_briefs,
                     f"{site_base}/brief.xml"))
+
+    keys = sorted((n[:-5] for n in os.listdir(BDIR)
+                   if n.endswith(".html") and n != "index.html"), reverse=True)
+    with open(os.path.join(BDIR, "index.html"), "w", encoding="utf-8") as f:
+        f.write(brief_index(keys))
 
     with open(os.path.join(DOCS, "energy.xml"), "w", encoding="utf-8") as f:
         f.write(rss(f"{FEED_TITLE} - all", [brief] + merged,
