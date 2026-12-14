@@ -6,7 +6,15 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/shipping.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Mon, 14 Dec 2026 07:01:54 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 14 Dec 2026 11:02:02 +0000</lastBuildDate>
+    <item>
+      <title>COMMENTARY: Gulf oil exports stall as Iran expands tanker strike range</title>
+      <link>https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSTMwMmgtM3Z6cmZaUlFQVWJ0UVNkT0NhVlE4VUlZUi1seWdNcTNLb0xlLThkaklPby1NZS0yMjhkQjluU0dQLTZXeTEtU1kwdU41dC12a0Z5STdHdVFJM0dURVotVmNMekozZXJDQjhwUWVZSklJMjQ4LUFSaGZfLVlIMnh3NnhlR1ZhdldvbDV6YTBfcjBQOVlvLXJwNlJONjJ2cEFSb1RxWm93RUhDUUpZS0lsMkY3dXZHU3pZOEhnZw</link>
+      <guid isPermaLink="false">commentary gulf oil exports stall as iran expands tanker strike range</guid>
+      <pubDate>Mon, 14 Dec 2026 07:06:05 +0000</pubDate>
+      <category>Shipping</category>
+      <description>Shipping · Middle East · Reuters</description>
+    </item>
     <item>
       <title>Oil Trades Near August Low as Glut Concerns Outweigh Hormuz</title>
       <link>https://news.google.com/rss/articles/CBMingFBVV95cUxNYnh6N3F4TjlqVzFaWHJvc3drM2V2cGtKeHM2VHBXZzZKYlZoeDJQdHJaNXlMU3daUE0zOTd2VFI0TUZnV0NmYzkwRnh4Z3NaR0NqZ3Q3LWNBbGthRExxRHpDVHU2OGJVdWlKeFpYWUxGUDlGLWNGeFF2ZHo3RXNfZUZ6V1R3Yy1CWGV5SnlZNDN4QndnYWQ4R25mbmlnUQ</link>
@@ -78,14 +86,6 @@
       <pubDate>Fri, 11 Dec 2026 11:27:43 +0000</pubDate>
       <category>Shipping</category>
       <description>Shipping · Russia · Reuters</description>
-    </item>
-    <item>
-      <title>Russia&#x27;s Largest LNG Producer Turns to China Ahead of EU Import Ban</title>
-      <link>https://news.google.com/rss/articles/CBMivwFBVV95cUxPbHRpUzRVMklFNG9sanZkVGdLQzFpc2Y2TzhOSVB5SUJJS2xfRWFybnBTaHdtN0FtVlhIUjVneFhwRG1ReFpiVnNLTUg3ZWYzcDJQaWNvSG1RVkxwY1NuOHd2dnhWOVdBSDMwenFzcDhhZGttR2o5dEVfZS1mcnhDMWwtaVhYSnRla3YxZnY5UFYyS0pfSU9sM0p6TmZCT25IZkxEeUVFeFNYdnB0ZjUySHBFamxFYnRMSlhzeGU1b9IBxAFBVV95cUxQR3BwXzh6Nk9tdWtsbmprMTRGMzB1OVBDNUJPMzdyUU5PRjJGQmdVWjBhU0M2WmxDSFJLTXA5d1R3QTVWYjdoaGJMalZyLW41b0d1MG5IUnk4Wjd1ZjQtZzB5YzQzM095MVV1X1k3V2d3R3Z0MHlHTmZ1bkVBaGw0NUhBLUxQQmx2QWhvVHNQRjJiSG5rWS1RM0g3UEY1emhlaFV1c0UtekM2dkJZcnAwcG9oNmZJSUlSOVA1Zkd5MUtIdm82</link>
-      <guid isPermaLink="false">russia s largest lng producer turns to china ahead of eu import ban</guid>
-      <pubDate>Fri, 11 Dec 2026 08:00:00 +0000</pubDate>
-      <category>Shipping</category>
-      <description>Shipping · Russia · OilPrice</description>
     </item>
   </channel>
 </rss>
