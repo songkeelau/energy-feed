@@ -455,9 +455,8 @@ def slugify(name: str) -> str:
 # ----------------------------------------------------------------------------
 
 def summary_window(now_sgt):
-    """24 hours normally; 72 hours on a Monday run before noon SGT"""
-    hours = 72 if (now_sgt.weekday() == 0 and now_sgt.hour < 12) else 24
-    return now_sgt - timedelta(hours=hours), now_sgt
+    """48 hours, every run, every day of the week"""
+    return now_sgt - timedelta(hours=48), now_sgt
 
 
 def digest_html(items) -> str:
