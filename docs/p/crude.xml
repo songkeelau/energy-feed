@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/crude.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 07:01:58 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 17 Dec 2026 11:02:01 +0000</lastBuildDate>
     <item>
       <title>Oil prices extend gains as Middle East tanker attacks fan supply concerns</title>
       <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk</link>
@@ -286,14 +286,6 @@
       <pubDate>Mon, 14 Dec 2026 11:26:33 +0000</pubDate>
       <category>Crude</category>
       <description>Crude · Asia · Vortexa</description>
-    </item>
-    <item>
-      <title>TotalEnergies to Sell Stake in Two Offshore Congo Oil Fields</title>
-      <link>https://news.google.com/rss/articles/CBMioAFBVV95cUxPMGFqYnVPMEN1clAwMlpSTkFnMF9JY0FNSnViZXozWlJQYkMxSFBRMG9NNVRPbjVLa2lEN0xyLXFfeW8wd011WVk4bWRXT2R5TjhJSi1pbXZrRUN2X3dRemVjSTBteER5cUN6UTdzSV9NUlp0MUY3UF9MeWlvSlZtMjBYQlBicVJhc19OdEIxeTRMdk5vOERJSHlWOUdNT3VC0gGmAUFVX3lxTE5Pa1JZMlh3ZWxfM3Q5MnJUbVhBMGl4STNHbnZ4S0doY3NJMThkWWt3Rkc5cng5TmhaTlM5SkNxY3p6TnpFSHZKZHhoX2Jka2VhWkJITkV6dTJCcWtNVGNxYXhFVGNQSkp1czVhTnA3SXBZdzJLZmtodjlDUXpwOENWN2dCcGFROVdLdWpMYW4xMFlocElqYXFmYnFEYWxBLXBiMnJNcmc</link>
-      <guid isPermaLink="false">totalenergies to sell stake in two offshore congo oil fields</guid>
-      <pubDate>Mon, 14 Dec 2026 09:30:00 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Europe · OilPrice</description>
     </item>
   </channel>
 </rss>
