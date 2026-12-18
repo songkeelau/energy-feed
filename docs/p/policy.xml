@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/policy.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Thu, 17 Dec 2026 11:02:01 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 18 Dec 2026 01:02:02 +0000</lastBuildDate>
     <item>
       <title>OPEC Chief Rejects Widespread Forecasts for Global Oil Surplus</title>
       <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxOR3NQOENSV0NYcVo0aDJCSUFyWHgtaEl2LUw3NlFWWkdCOW9BUERpS0dPU05LbE9YNXRJa2RhV1FrOEhFOHFPd3BlZnZKUVJ6bnlER0hmYzVzTnVLM2hnbDRiY2NqTGdpOEpESEZORjhCTnRrejFtcWE2YzRKT2RzNGlHLURuQ0NjNnR4bFQtRU5HSUs0eUYxUmJlc1QxTDZNRWIteXdtSkYwbkZMckxabTY5cw</link>
@@ -22,22 +22,6 @@
       <pubDate>Tue, 15 Dec 2026 10:40:31 +0000</pubDate>
       <category>Policy</category>
       <description>Policy · Middle East · Reuters</description>
-    </item>
-    <item>
-      <title>Saudis Tell OPEC That Crude Production Retreated 12% Last Month</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxPREpFR1g0cXA2NXlRd2NPQ0NpanMwSktPOVNlVWtGOGVyU3FjOFhkaFExSm1ENDBiV2lSM3NBVnF3YjBKS1BTYmpVQTJmYjcwU2FOVl9zQmg0SngtTFJ0dEVfRDEwSmV0STZETFFFZHNDRDZxV243V3lXVkt2ZHp3Q0JWT1QtVWN3V2t0R09qSm1xSXZxOE9JN1RGdHc4RGQ2YWFwSWRlbi1taUZoLVN5MS1Dcw</link>
-      <guid isPermaLink="false">saudis tell opec that crude production retreated 12 last month</guid>
-      <pubDate>Mon, 14 Dec 2026 14:09:29 +0000</pubDate>
-      <category>Policy</category>
-      <description>Policy · Middle East · Bloomberg</description>
-    </item>
-    <item>
-      <title>Russian Crude Oil Output Resumed Decline in November, OPEC Says</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxQSXhCazAzVmlmUVRsQ0N4b1hya0VMNkNQbGtJMS1KdzZ3ZUo4ZFV1UjcyZUVvM25ISnpQSEJpMVVfVGR3eEx2V2lRR3VDV19HWDdwQS1meUxNOUxFMlMwNTFwcHc1RkJuRWhHUVdrOS1qdnV5WWZyclRzRi15NWF4WU1vT2JFOGc4Rjh5dFIwRFZQWlFMU0FSTHRoa1Y2TXQza19TWHBjMUg5SXNXNnNYTWNqaw</link>
-      <guid isPermaLink="false">russian crude oil output resumed decline in november opec says</guid>
-      <pubDate>Mon, 14 Dec 2026 13:00:00 +0000</pubDate>
-      <category>Policy</category>
-      <description>Policy · Russia · Bloomberg</description>
     </item>
   </channel>
 </rss>
