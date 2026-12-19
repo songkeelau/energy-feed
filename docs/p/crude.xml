@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/crude.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 07:02:02 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 11:02:05 +0000</lastBuildDate>
     <item>
       <title>GCOMCL:IND | Bloomberg Global Commodity WTI Crude Oil Index | Indices | Bloomberg Professional Services</title>
       <link>https://news.google.com/rss/articles/CBMifEFVX3lxTE8wZFNXcDlpdzY5RG9hWHMtYU5uYU42SnpmOGpZZkVuRXpGUUc3T2ZBaUJfcjJ3OGx4bUZvY0UxZHZjRE1kZzlhMFFMQmYtUFM3MkZMMG1KemNwQlp2Wko2Y0N3NVFDZkRNQUdrV2dMaWljeUVPaGR0Q09LcGk</link>
@@ -214,14 +214,6 @@
       <pubDate>Wed, 16 Dec 2026 13:30:00 +0000</pubDate>
       <category>Crude</category>
       <description>Crude · Global · OilPrice</description>
-    </item>
-    <item>
-      <title>India&#x27;s November crude oil imports fall to lowest since August</title>
-      <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxOUUhqWFJ2bjFOSEtEY212Vm1tTHdldVd0c18tbWpuc190N2tYZGVwNTRGbDg5amoya0RYOW5oMmxHSmZuVWozbFQyaTJEcmtlNGVRaHpNdDVoSjcxUU4xX1hNYWRXVjZ4N3dVWFRONVkyUVBUMWJWY0txZXVKMmhqUW8ya0dWclZ0NHJIX01jcUxuSW9TcWRGMHVZZVNNUkJlWlVVclhHLXhIYTQ</link>
-      <guid isPermaLink="false">india s november crude oil imports fall to lowest since august</guid>
-      <pubDate>Wed, 16 Dec 2026 08:33:39 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Asia · Reuters</description>
     </item>
   </channel>
 </rss>
