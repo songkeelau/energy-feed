@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/crude.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sat, 19 Dec 2026 01:01:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 07:02:02 +0000</lastBuildDate>
     <item>
       <title>GCOMCL:IND | Bloomberg Global Commodity WTI Crude Oil Index | Indices | Bloomberg Professional Services</title>
       <link>https://news.google.com/rss/articles/CBMifEFVX3lxTE8wZFNXcDlpdzY5RG9hWHMtYU5uYU42SnpmOGpZZkVuRXpGUUc3T2ZBaUJfcjJ3OGx4bUZvY0UxZHZjRE1kZzlhMFFMQmYtUFM3MkZMMG1KemNwQlp2Wko2Y0N3NVFDZkRNQUdrV2dMaWljeUVPaGR0Q09LcGk</link>
@@ -222,14 +222,6 @@
       <pubDate>Wed, 16 Dec 2026 08:33:39 +0000</pubDate>
       <category>Crude</category>
       <description>Crude · Asia · Reuters</description>
-    </item>
-    <item>
-      <title>Oil Prices Recover After Surprise U.S. Crude Inventory Draw</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxNSjJvc0l2cUxLS0RHalpHbm9RVm5BbThQSDBlZUtVbGd1N2tEMWNFUWg1UTJEZnJsbV9CeVFWNVJnNll4aEZvYXNyNkM2Ri1Yd29WcHhfSndEOUNWcG1RS1gxbE1CckkxVFZOTFkzbHZpdXdNV0xybmJKZzdSQjVBZVBVbTV3a2pfX29FYzZJZXczMmY4R210Rm5RWVJlZ1RmTl9vd0dTcUMwLS1jWVl3dkxNONIBuAFBVV95cUxQRGRUWUl5ekJISkxRU0xHZVl0TkJPa1ByUkd0Ukc2UXZPUUFJZlFldU11YmRtUm45QUNqV18wSUUwLUZXdnN3ekpGRXAyNnVNX1ZBUFRJMW1zVGNGX1hQdVN5ZUhhNXRjZE9QOTd6U2VYNkJsQWI1Y0FkZHhOS1B3RWVTMW03bk40akhSa1hNOWVjX3NjdlpOVWV2ejR5MTVwdjlQUEtJR1hfR1NMVTVfT0JCcE5yN2VW</link>
-      <guid isPermaLink="false">oil prices recover after surprise u s crude inventory draw</guid>
-      <pubDate>Wed, 16 Dec 2026 05:45:00 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Global · OilPrice</description>
     </item>
   </channel>
 </rss>
