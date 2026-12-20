@@ -6,14 +6,14 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/energy.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 07:01:49 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 11:02:14 +0000</lastBuildDate>
     <item>
-      <title>Energy Brief — 20 Dec 15:01 SGT</title>
-      <link>https://songkeelau.github.io/energy-feed/b/brief-2026-12-20-1501.html</link>
-      <guid isPermaLink="false">brief-2026-12-20-1501</guid>
-      <pubDate>Sun, 20 Dec 2026 15:01:49 +0800</pubDate>
+      <title>Energy Brief — 20 Dec 19:02 SGT</title>
+      <link>https://songkeelau.github.io/energy-feed/b/brief-2026-12-20-1902.html</link>
+      <guid isPermaLink="false">brief-2026-12-20-1902</guid>
+      <pubDate>Sun, 20 Dec 2026 19:02:14 +0800</pubDate>
       <category>Brief</category>
-      <description><![CDATA[<p><small>Window 19 Dec 15:01 to 20 Dec 15:01 SGT &middot; 8 in window &middot; 8 listed</small></p><hr>
+      <description><![CDATA[<p><small>Window 19 Dec 19:02 to 20 Dec 19:02 SGT &middot; 8 in window &middot; 8 listed</small></p><hr>
 <h3>Asia</h3>
 <p><strong>Other</strong></p><ul>
 <li>20 Dec 00:46: <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlNFZWY3ZG5ZUUVzM0cwV1pseDdtS2dfcElhTWtlWnRVZUgtUXM5UF93QTZoU1RfemxvNGxmLV9TMmZNUUtVZEN1LTlsUTdEbDZwTzJWRHNYZkJ6TnVGdndlbXFqZVRQSW81d3lIY3g4SThyV1RJdXhzOGlmZHFVZFVzc2xNbW1iQVI2Y3lvVXljRWFwc053bTF0Tl8wOFhsVnlkZFA2UlZNcmM5blgw">Trump Threatens Korean Troop Withdrawl, Iraq Lures Big Oil, More</a> | Bloomberg</li>
@@ -26,6 +26,7 @@
 </ul>
 <p><strong>Other</strong></p><ul>
 <li>20 Dec 09:36: <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOX2tMUjA2Q1RUWFZMeExJSnhkamJDeU9PYVNNQmRCeG9leWFfcENUTE9xbGlGMmk0QXNHRzA5VnB5Vnk3cDNpcDNvaE5aNVpxNTVoNEZhZ25vOUM3ZzlHajJZa01yckV0NHFzbDFRRzNFQ1ZleEF4WU9wNEYwZFY1dkdBTWVaZGJEczZsSHltTlpLM095NV9vdFg5Q0pmTllMUjQ0">Iraq Lures Big Oil, Fed to Look Beyond Moderation, More</a> | Bloomberg</li>
+<li>20 Dec 16:41: <a href="https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWxSTTZXWjJkcER5ajhqMl80eUhlcV9vWHNvUVNaM3gzeDRDMEVPZk1MZ0FVaVdENDZVMnVLaUNNNGd1LURCYmlkQ2J2aUIzRTBsb3NKdllzWlY5QkVEWGRjbk1TaXFJR2o5VzVzc1ZLd3djYUkwNkZCSWRPS2lMMTYwb1NKSEUxU1hEdVRDdERHeERzM2dDbmVzSHgtVjRoU3hnZzln">Iran&#x27;s parliament approves Hamid Bovard as oil minister</a> | Reuters</li>
 </ul>
 <h3>Russia</h3>
 <p><strong>Crude</strong></p><ul>
@@ -35,13 +36,19 @@
 <h3>Europe</h3>
 <p><em>No entries available.</em></p>
 <h3>Americas</h3>
-<p><strong>Other</strong></p><ul>
-<li>19 Dec 17:17: <a href="https://news.google.com/rss/articles/CBMirgFBVV95cUxQZjN5eEhHWkxiOHB1aUtBbDJ6Z1hmTS1SdTY1T1FVRU0wTVd3Mjk3S2tJemN1X0l0SmI4b2Joalc1Nkw0MG1DVEktcGNUMG8xT0M4dDF4ckpQcmtjd3FVNFZ2aFd6dUNHTmFObXk3SnRmVHUzSFEwWVBNaG5xMUFrdXZYSlVPeUVTMnp5dnlOSEMwY3QtbDNwZnpkOEtYRUxsZnRwWjdpNzB3VDNoZ1E">US Treasury lifts sanctions on six companies and nine tankers</a> | Reuters</li>
-</ul>
+<p><em>No entries available.</em></p>
 <h3>Africa</h3>
 <p><em>No entries available.</em></p>
 <h3>Global</h3>
 <p><em>No entries available.</em></p>]]></description>
+    </item>
+    <item>
+      <title>Iran&#x27;s parliament approves Hamid Bovard as oil minister</title>
+      <link>https://news.google.com/rss/articles/CBMipgFBVV95cUxPUWxSTTZXWjJkcER5ajhqMl80eUhlcV9vWHNvUVNaM3gzeDRDMEVPZk1MZ0FVaVdENDZVMnVLaUNNNGd1LURCYmlkQ2J2aUIzRTBsb3NKdllzWlY5QkVEWGRjbk1TaXFJR2o5VzVzc1ZLd3djYUkwNkZCSWRPS2lMMTYwb1NKSEUxU1hEdVRDdERHeERzM2dDbmVzSHgtVjRoU3hnZzln</link>
+      <guid isPermaLink="false">iran s parliament approves hamid bovard as oil minister</guid>
+      <pubDate>Sun, 20 Dec 2026 08:41:44 +0000</pubDate>
+      <category>General oil</category>
+      <description>General oil · Middle East · Reuters</description>
     </item>
     <item>
       <title>Iraq Lures Big Oil, Fed to Look Beyond Moderation, More</title>
@@ -570,102 +577,6 @@
       <pubDate>Thu, 17 Dec 2026 11:53:16 +0000</pubDate>
       <category>Shipping</category>
       <description>Shipping · Global · Reuters</description>
-    </item>
-    <item>
-      <title>China&#x27;s Carbon Emissions Set for First Drop in a Decade as Oil Demand Slumps</title>
-      <link>https://news.google.com/rss/articles/CBMiywFBVV95cUxNYUFCU0kwdmNkNWlxYzd6OTV6M2ZCX3hjeVQ5YWVHTDJETlVDYUxWeEVRTW02dnNCYWN6d3M3YXR4dTV2TEI2WnNQUERqWXZzTXdZXy1qdXFtWFA0V1pNLWpiVGkwTEVVVjdnQlpBTGVjdGJ1MlhTMnRCSjhSWW9lN1FHZnVBSktqR0tkdHZzUk0yc0MwajhOQjZHd2gwN2RzSnQ1T0RrQUtXRnVLWnFrRHgwVEVxSnZuVVotRnRfTjE5cm82Q3dFazZSUdIB0AFBVV95cUxNTGtYaHNLOTV4T091MmZTel9TYU5kcEpOcHFpWXBjZHNqNE1SM1BFanJrVzlMZzFLSjlqWVVPVXBLNEtrRjZWQng4Z1BNbDI0X2pGcXlHM1N0cUFzd0xyUU0tWGxEUE5pRGFDZDhsbjJYaTRoYkExWWI0TVpqdF9QdENEWkJScExkMW1ucW81dzRyZTUwRVgzenlZTXZsRm9LNjlKNGRrVVRVaUgxZWpxV095clpzamlhUDQzY1Bxb0RuekpTRW9kMFh1cGhSNGQ1</link>
-      <guid isPermaLink="false">china s carbon emissions set for first drop in a decade as oil demand slumps</guid>
-      <pubDate>Thu, 17 Dec 2026 11:00:00 +0000</pubDate>
-      <category>General oil</category>
-      <description>General oil · Asia · OilPrice</description>
-    </item>
-    <item>
-      <title>IUU Fishing Detection: Tracking Illicit Fleets at Sea</title>
-      <link>https://news.google.com/rss/articles/CBMieEFVX3lxTE9DQWVpZlpVdDMxZ3d2Yy1LeDQ2ZFNwRXQ5NlBUWVdQZzB4Z2RoNUdLbGItWkJMYkhSbEVaTlZHbjBuMmY4VTV6bk1nanJFWkF5b3l0d3drUEduZ2VTdHkzMmFfSk5tbUlKTlpsVFRfeFNrcGUtcDNFXw</link>
-      <guid isPermaLink="false">iuu fishing detection tracking illicit fleets at sea</guid>
-      <pubDate>Thu, 17 Dec 2026 10:08:25 +0000</pubDate>
-      <category>General oil</category>
-      <description>General oil · Global · Kpler</description>
-    </item>
-    <item>
-      <title>Sanctioned Oil Tanker Exits Hormuz With Transponders Switched On</title>
-      <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxOcjVFZG5BamtPLWNyOXBHbXprbTE2bV80NlNJUWxjd3lFOE5UMkNMRDNJNVEwUDlBZWlMaHd5aVFwTTNoM01lSjgzNWtYM3Z6S0lOYThtR2dBTjZ6Y1g1Zi1Qd2VDRUNURk5abG94ck5nM2d0VnJUUUpQRXFSa0FBdkdsS21SMkpmYWFaYmptSFdoNjk4TlZxX2E1UVpNVjhGLXd3eGxPeGh1NkpGTjRTZTNiZGhYZw</link>
-      <guid isPermaLink="false">sanctioned oil tanker exits hormuz with transponders switched on</guid>
-      <pubDate>Thu, 17 Dec 2026 10:03:18 +0000</pubDate>
-      <category>Shipping</category>
-      <description>Shipping · Middle East · Bloomberg</description>
-    </item>
-    <item>
-      <title>Soaring LNG Prices Push Global Coal Demand Toward Another Record High</title>
-      <link>https://news.google.com/rss/articles/CBMiwwFBVV95cUxOY0MwZ05JTEFDLXRwc0RraU05T2Fab2cyVzlyVzByMFdDaERFa2dxV2kwYU8yRG4tZU5ITHlEVTcwM2pDQmgzNDJRZ2hEV21YM3hTeVJXRTZJblRsclppckd3Q00wajVLdWNCbmE3Tk16QnhWWmt1ZjBXeV9tQ0F1TFQ3QUVYZHFaY1JmMnUwVjY4NGYwOGhheHZCdnBEbUxuX0dWejJZLU52bkVrN1RLMEhzemZIeGE4QVZJWlVWelVCSW_SAcgBQVVfeXFMT1RpS1liUkJpbG1BVGlJMVZfVEZPUGpQNFFnRzdScC1XOGNqby1PVjYzcFQ4Ynlhb0NSYTh3UFpUaWhZVm1GUHM5RXpmbzdoc2FnZEtkckVJVnpjOTdCcW90RHNDaTdHTnB6YW1ESFRUb08weTBlZFRYWUVMV05rY1JKbDBreWt5NFFwWmxkSGR5Vjh6SGM2N29oWUh6LXpMRE91ck0tOVN1b1dfUVBYSWNZZER6UU82WlNYd1o2MWRFUi1zMlFXX2s</link>
-      <guid isPermaLink="false">soaring lng prices push global coal demand toward another record high</guid>
-      <pubDate>Thu, 17 Dec 2026 09:45:00 +0000</pubDate>
-      <category>LNG-Gas</category>
-      <description>LNG-Gas · Global · OilPrice</description>
-    </item>
-    <item>
-      <title>SK Innovation to sell 50% stake in refining subsidiary to Vitol for $680 million</title>
-      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxPR2N0ZFdHRVVPUmtacGs1N21HOXZTZVNzam9yblhFVWFOU0RPZEVWQ3dJREFqN2Y0T3hMQ1BXUWk0TVY0Q3JFN1laUzdLa3djMW5rZjRDVHY0OGZIdEozQXRhOTZnVzFpYW90MnpvaXpPalN3SzFYMFN2RE0wRlQ0ZGR4SHdLMk1DaXFqYkVMRkp5d1BManl4b21GV2JicTBIVFBDU2g4bzVxaFFoOHpJdnNtb0N6WF8wYjBQUzV3</link>
-      <guid isPermaLink="false">sk innovation to sell 50 stake in refining subsidiary to vitol for 680 million</guid>
-      <pubDate>Thu, 17 Dec 2026 09:33:43 +0000</pubDate>
-      <category>Refining</category>
-      <description>Refining · Asia · Reuters</description>
-    </item>
-    <item>
-      <title>Iraq dismisses head of state oil marketer SOMO, appoints replacement</title>
-      <link>https://news.google.com/rss/articles/CBMiugFBVV95cUxPTFFkaEZBZTZKN25heXQ4M1ZYRUpUZU9PSEMxVDBQLVgwSXE1cHBoRThIR2ZwV2laNHpmM0pnamZkTWM2MDhHM2Zrdl8wSFdoQ0puMUd5MXdsUEh4QkJkalFVa3FEbUMzcjR1R200M3RVNVFYVUE4Y1k5cFBvMFRWZHJMT2VzYVVkSzFpRWhJUEhwNHUxbDJ5YXUxaXFRMHhISGlNSk5YZldBa1V5X3l2Z09RVDJ6ZjExTUE</link>
-      <guid isPermaLink="false">iraq dismisses head of state oil marketer somo appoints replacement</guid>
-      <pubDate>Thu, 17 Dec 2026 09:26:43 +0000</pubDate>
-      <category>General oil</category>
-      <description>General oil · Middle East · Reuters</description>
-    </item>
-    <item>
-      <title>Iraq Oil Marketing Chief Nazar Leaves After Just Two Years</title>
-      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxQZV9KZ0x1N2xlQVNzVG4tNzFqYXI1VlR2SzEwckRXaDgyUmx5d09fZWNwbTZjVjZCaVdvRlpzamwwbGo4UEIyY0ZQSS1EejBWU0hZcS1tR3lva05lNkhocllHYTIzN1BLZjRCWVVrN3VoUjVsaDNfcmJTVExHZ1Awczd4VXpfWHJuc0JHNUhlempjcWNIc0Y1UnVpMjhOOUVjMFJkOEh3TlFROHFIOElvelBNdHg</link>
-      <guid isPermaLink="false">iraq oil marketing chief nazar leaves after just two years</guid>
-      <pubDate>Thu, 17 Dec 2026 09:02:14 +0000</pubDate>
-      <category>General oil</category>
-      <description>General oil · Middle East · Bloomberg</description>
-    </item>
-    <item>
-      <title>U.S. LNG Attracts Another Japanese Energy Giant</title>
-      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxQUWozcmRQWDQ4RmVfU2FmVEMzRjl3dnRvQVZUZVBKQWhHcE02TWxUU01Mb25jcm1nTmZ3aW1reTRfYU9rMjY3Y1h5dEs0bS1rQ2ctUkM2SFpjd0tQdjdLNzZYYVV2c194TDk4Tlc4R0RlWmd2dmw0OFdKQWoxOW5ROUVGSmkxT3JMWFZFRWVJS19RbUpVUnlaemdiTUh0UHJVQVJz0gGoAUFVX3lxTE5ieTBLbDlRZjJGeEJ2QjF5Ym1tTXF6MG1xc2pIM0ExVmc4cVdMS09lbkFnb21EeTN6cW9GRHNUSzF4NGV0UEkwNm9RdzhIajdveHk0dHpIQ2ZwcnFQUjlEaEhPdTREWEZ6WjFhUFJpODI3SUNXbzVITUZ3ZFNodU1UVDdyUGxCQ2RzSlFpY1Fza25JTUR1T3FBRS1uQVFiOGtCYkF2ajI4Qg</link>
-      <guid isPermaLink="false">u s lng attracts another japanese energy giant</guid>
-      <pubDate>Thu, 17 Dec 2026 08:30:00 +0000</pubDate>
-      <category>LNG-Gas</category>
-      <description>LNG-Gas · Asia · OilPrice</description>
-    </item>
-    <item>
-      <title>Poland&#x27;s PGE agrees to sell half of 1.3 GW offshore wind project to Ocean Winds</title>
-      <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxPcHdGS0NBcEhMVThGbkpGYkZvcWIxUmduaUJLQy1kZDYzZGFHNzBEaGNtUTF2RlFUaG9tYW1oTHZ2TFNCaHRxRnpnRTNEbVE4Z0VjY0p3YXNmY3M1T3JabllGSjNycWFaWFREVlp2MFE1ZlV4bVNHOTVjSXdUWnBvTEhUNWtkclRFLWlDek5sMGxaVGZxaXljYUVCeEZkcEZOUFFldEpuWEd0QkV6NmJUOEliZ3c0TFZhU2laYQ</link>
-      <guid isPermaLink="false">poland s pge agrees to sell half of 1 3 gw offshore wind project to ocean winds</guid>
-      <pubDate>Thu, 17 Dec 2026 08:19:43 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Europe · Reuters</description>
-    </item>
-    <item>
-      <title>Djibouti says 19 rescued from tanker off its coast, search for 7 continues</title>
-      <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxNVURuczk4cUtZNmFZaDVzYUg4cUZ4SDlRSVZSX2VncF85dHE0aWd5UEE3OG12elFBcVBTYks2eHhEY3lDZDgzQWl3UkVqWkp0a2t1OERwdjhYY2lEVXZIaG1kOFBpbGdaTXNwVEYzaUNUYVh2U19ORDFoWlJsM3k2SElMMDhWMC1SRkl6RTV1a0RpWEQwUXVidVlKYUdQZHRfbkdBbHFvd1VEQ2ZidGdEWFNqRFA1Zw</link>
-      <guid isPermaLink="false">djibouti says 19 rescued from tanker off its coast search for 7 continues</guid>
-      <pubDate>Thu, 17 Dec 2026 07:37:14 +0000</pubDate>
-      <category>Shipping</category>
-      <description>Shipping · Global · Reuters</description>
-    </item>
-    <item>
-      <title>India&#x27;s Reliance Joins $7.5 Billion Oil Project in Venezuela</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxPTVJiQ3pMdVJSLUR4ZzVBTlBjVkFNLU9faFkyaUVmOXNtZW5QN0NTUHhZVE41UW83eWdnS0VDQ1c2SXlINUYySDUyUlhBQ0JXUS1CYXlsY19lZE81QWhFT3R2bHNGcnN5ZG1FcklLWDR5WC1Hb01hTmswcTNLR0VtRUZkVVJYN0N1OC1IU3EwdllmdEFZUmRNazhDWXBMVG40V2hDQ3JCUlhaZWxkSzRhUE5xd9IBuAFBVV95cUxPYzM2c2ZPOFFEdnNDQjA2Q1AycWczWnhhc2RBTl9kUy11T0o0cTAyNGxIbXdYdDJzc1JHaTVfYWMxZTRFNWpCZFFMdHRLN0tLT2ZVTTBKekZNdHhyMi1OUHZOTVJNWUFEdTZyQkJDMnozdy1OYTZ4ZWQ5X1JuTEsyLUZDNzBwRm5fMDh3Y1UzMU1VWkppX3FGZnpCdExucjZZSVhmZWNjVTcybGNheWJuLVRSd2l1eEhR</link>
-      <guid isPermaLink="false">india s reliance joins 7 5 billion oil project in venezuela</guid>
-      <pubDate>Thu, 17 Dec 2026 07:30:00 +0000</pubDate>
-      <category>General oil</category>
-      <description>General oil · Americas · OilPrice</description>
-    </item>
-    <item>
-      <title>COMMENTARY: Has the oil industry cracked the Hormuz chokepoint?</title>
-      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxOWnE1S2RpY2ljVjdpRXVldEtLRDVDYmhjNmRSY0ZUQW1adk44WXZHcnV0Wi1uOG9MSVFpQ1RtaTItLWIyV0NOZ3pRYVRtZnV5aS1ZRkNPVXBLcGxxU0YzeEc4YWl3OHgtN0VzRnQxM1lNeWgzMVV4UGlNYzVWUEtnUmFXdFBKZkQ5WVpCNkJpbU5GYjFMMjVPUHpuamhXeEpCb3lXaHNCUHNhSjVsQ1hMaQ</link>
-      <guid isPermaLink="false">commentary has the oil industry cracked the hormuz chokepoint</guid>
-      <pubDate>Thu, 17 Dec 2026 07:04:44 +0000</pubDate>
-      <category>Shipping</category>
-      <description>Shipping · Middle East · Reuters</description>
     </item>
   </channel>
 </rss>
