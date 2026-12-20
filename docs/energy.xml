@@ -6,14 +6,14 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/energy.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sun, 20 Dec 2026 01:02:07 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 07:01:49 +0000</lastBuildDate>
     <item>
-      <title>Energy Brief — 20 Dec 09:02 SGT</title>
-      <link>https://songkeelau.github.io/energy-feed/b/brief-2026-12-20-0902.html</link>
-      <guid isPermaLink="false">brief-2026-12-20-0902</guid>
-      <pubDate>Sun, 20 Dec 2026 09:02:07 +0800</pubDate>
+      <title>Energy Brief — 20 Dec 15:01 SGT</title>
+      <link>https://songkeelau.github.io/energy-feed/b/brief-2026-12-20-1501.html</link>
+      <guid isPermaLink="false">brief-2026-12-20-1501</guid>
+      <pubDate>Sun, 20 Dec 2026 15:01:49 +0800</pubDate>
       <category>Brief</category>
-      <description><![CDATA[<p><small>Window 19 Dec 09:02 to 20 Dec 09:02 SGT &middot; 7 in window &middot; 7 listed</small></p><hr>
+      <description><![CDATA[<p><small>Window 19 Dec 15:01 to 20 Dec 15:01 SGT &middot; 8 in window &middot; 8 listed</small></p><hr>
 <h3>Asia</h3>
 <p><strong>Other</strong></p><ul>
 <li>20 Dec 00:46: <a href="https://news.google.com/rss/articles/CBMirwFBVV95cUxPdlNFZWY3ZG5ZUUVzM0cwV1pseDdtS2dfcElhTWtlWnRVZUgtUXM5UF93QTZoU1RfemxvNGxmLV9TMmZNUUtVZEN1LTlsUTdEbDZwTzJWRHNYZkJ6TnVGdndlbXFqZVRQSW81d3lIY3g4SThyV1RJdXhzOGlmZHFVZFVzc2xNbW1iQVI2Y3lvVXljRWFwc053bTF0Tl8wOFhsVnlkZFA2UlZNcmM5blgw">Trump Threatens Korean Troop Withdrawl, Iraq Lures Big Oil, More</a> | Bloomberg</li>
@@ -23,6 +23,9 @@
 <h3>Middle East</h3>
 <p><strong>Crude</strong></p><ul>
 <li>19 Dec 22:56: <a href="https://news.google.com/rss/articles/CBMitAFBVV95cUxOQ3loRTJaMm9DQmlfV1VwLXRqZzVGb3FqdEFWTURHQ0dDaUZNUnNxNHpyM1pMblQ1ekVqanotZ3hsX0FBMVVfRlFDVHJtR0g0Yl9NVzQ3amowNUlIT0ZQeXFVX2x0TVpZeTZmdy10Zlpra2RINDNxMXVhRm5qT1JQTFFuaFZqWXRMcVpUWFZFMHNpVWozSXlVWDZRM3MwS1c3RmxzYlJrbEtpbVEycE9xdGZqeDc">Iraq Lures Exxon, Chevron With Oil Riches as OPEC Relations Sour</a> | Bloomberg</li>
+</ul>
+<p><strong>Other</strong></p><ul>
+<li>20 Dec 09:36: <a href="https://news.google.com/rss/articles/CBMiowFBVV95cUxOX2tMUjA2Q1RUWFZMeExJSnhkamJDeU9PYVNNQmRCeG9leWFfcENUTE9xbGlGMmk0QXNHRzA5VnB5Vnk3cDNpcDNvaE5aNVpxNTVoNEZhZ25vOUM3ZzlHajJZa01yckV0NHFzbDFRRzNFQ1ZleEF4WU9wNEYwZFY1dkdBTWVaZGJEczZsSHltTlpLM095NV9vdFg5Q0pmTllMUjQ0">Iraq Lures Big Oil, Fed to Look Beyond Moderation, More</a> | Bloomberg</li>
 </ul>
 <h3>Russia</h3>
 <p><strong>Crude</strong></p><ul>
@@ -39,6 +42,14 @@
 <p><em>No entries available.</em></p>
 <h3>Global</h3>
 <p><em>No entries available.</em></p>]]></description>
+    </item>
+    <item>
+      <title>Iraq Lures Big Oil, Fed to Look Beyond Moderation, More</title>
+      <link>https://news.google.com/rss/articles/CBMiowFBVV95cUxOX2tMUjA2Q1RUWFZMeExJSnhkamJDeU9PYVNNQmRCeG9leWFfcENUTE9xbGlGMmk0QXNHRzA5VnB5Vnk3cDNpcDNvaE5aNVpxNTVoNEZhZ25vOUM3ZzlHajJZa01yckV0NHFzbDFRRzNFQ1ZleEF4WU9wNEYwZFY1dkdBTWVaZGJEczZsSHltTlpLM095NV9vdFg5Q0pmTllMUjQ0</link>
+      <guid isPermaLink="false">iraq lures big oil fed to look beyond moderation more</guid>
+      <pubDate>Sun, 20 Dec 2026 01:36:57 +0000</pubDate>
+      <category>General oil</category>
+      <description>General oil · Middle East · Bloomberg</description>
     </item>
     <item>
       <title>Iraq Lures Big Oil, Trump Threatens Korean Troop Withdrawal, More</title>
@@ -655,94 +666,6 @@
       <pubDate>Thu, 17 Dec 2026 07:04:44 +0000</pubDate>
       <category>Shipping</category>
       <description>Shipping · Middle East · Reuters</description>
-    </item>
-    <item>
-      <title>Stranded or Re-routed? What the EU Ban Means for Yamal LNG</title>
-      <link>https://news.google.com/rss/articles/CBMijAFBVV95cUxPMmFEMEVYMDJvbXBTek5RTkFtTGJYWTdxSXNZd2RoY0l5ajJxeHZod1VWcGZrUXFtMDltOE05N2kzVDRsSU5qV0dDUHo1cTFVdndpWV94NHJWSGVoUUg3QzBkVDNKOTkzaC1aeHJUWElOc0xlTEtfMXdOYVhrMV9ab2NBSkZCSXlBUEN3Qw</link>
-      <guid isPermaLink="false">stranded or re routed what the eu ban means for yamal lng</guid>
-      <pubDate>Thu, 17 Dec 2026 06:41:40 +0000</pubDate>
-      <category>LNG-Gas</category>
-      <description>LNG-Gas · Global · Kpler</description>
-    </item>
-    <item>
-      <title>Reliance Joins Repsol in Deal to Boost Venezuelan Oil Output 30-Fold</title>
-      <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRW8zdUs0Ty1UNkR4OG84UjhNOExKaHZYV2ZhbklucE1ZamVsMGRBRzVHYTdqSEJreGJuTXlCWVE5bV83R3d6dXJidVgwWmFraG5OWi1MdXhBdnI2RXRVbGRkcm12RHN1eDltLUJtYlcyZlpFZzZIRzBfUGFicUkyYmpFVEhWNlJvcnI5RkVuREc3Y2VzT3NQd3NYNWNLVGxuLW1IV2F3Nmd1MmfSAbABQVVfeXFMTm1iSG55cXdxVVl6eHpMZ2ZFTUMwcVZPU1VZajRtdDZCcWFpS1Z4ampxLVVYS0dMcFJ3NjYweE1fOEVCZVlyUERza05vZm1SOXVneXRQcW03TDVQZmg1WDV3cWtMUlprblF6RVBPUDZrblZhc21NVDBlYWQzMGZuQXJ3WjFtRVZvcjAyWTMyY0VrUG1EcWFZQUttbVlNRFVqS0RWc1VDVHliSmJERnZfNlk</link>
-      <guid isPermaLink="false">reliance joins repsol in deal to boost venezuelan oil output 30 fold</guid>
-      <pubDate>Thu, 17 Dec 2026 06:25:00 +0000</pubDate>
-      <category>General oil</category>
-      <description>General oil · Americas · OilPrice</description>
-    </item>
-    <item>
-      <title>Big Oil faces spending tightrope as cash piles grow</title>
-      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxORG9ad0d4b0dPUFdzZ0Z2Q0VvN2dvQ2lXN0hYZzVPR012VzVfTzVFUXY4Uko3VGRGS2J2NGthSmMyXzZta0tBVS0zWlFOMW53eUFmSWF5S2FZSGtGclNHOXh3YnFJQlpZei1TekwwU2ctRW1Kd2xwYm1sLWxrc09xWWxVMk1DUmM0TnFmRmNFNFRYN1AwODBzSDZpSEZ1Z0lacGc</link>
-      <guid isPermaLink="false">big oil faces spending tightrope as cash piles grow</guid>
-      <pubDate>Thu, 17 Dec 2026 06:16:01 +0000</pubDate>
-      <category>General oil</category>
-      <description>General oil · Global · Reuters</description>
-    </item>
-    <item>
-      <title>Oil prices extend gains as Middle East tanker attacks fan supply concerns</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNY3o5cV9hVjR0TVo2UVV0R0dmejV2aTREVzhIU1VyRmthVHFka0dDT2Zza0R6NGNsd3drWG40ZjgybnJFZnZyWDMzZ0l6bTRhYU0teEY4a1RCbkY1OUs2SWlzTEJIMkUzcmYyaVExd2Rkc2lRS09TcS1EMEs4MVY0VzFNMW03OXlmcEUwSTZQaGI4VHpNXzNTZ2tTdk9ocUdldVpOdlJzVVlBTklPX2N4TDd4VXJZV3Zk</link>
-      <guid isPermaLink="false">oil prices extend gains as middle east tanker attacks fan supply concerns</guid>
-      <pubDate>Thu, 17 Dec 2026 05:41:47 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Middle East · Reuters</description>
-    </item>
-    <item>
-      <title>Oil Prices Rise as Tanker Attacks Overshadow Glut Fears</title>
-      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxOSjBYbnZwSGtnUmZyX3RCSkhRX3hJRGtwYk5qZlltS3c5Z29fNHY2d2N5R19FdlRvUnVDeWh0YXdPMW52UVdwVXZ2X1RxWHN4Q21FMzZlbjluWTA4cEhYajc0cVE4djJNSjlJNjYweUFNVnZ6c1N5dnVHMFVqQmJMTlRKeG9Wc0k0dXpTLTFIcjVNWTJ3UVg0S2tfdmFWbDM3SUc5QVdSRGdqdTl3Z2pfUNIBtgFBVV95cUxNQWNvR0pUOEJCczZSMFNIWG9qWGYxaDB2bnNKT0lKRzFMbVFlUnJpSEU5ZzJIUTlPT0JScVk1ZnZHZWdsOVZmOTBObldScThUOFVORzdkRDJSZm52UEVXd3Y5dUVxU2pYdXlkbmdMVDBYRkl5V19QVWN6WWRDWWp2UWNKdC1qallDQjdGcWlaWVBTZUNfSHlFN1I2SUd1NnExQ3ZRQ05YaFhQd3BGYnJ5bzdtclVlZw</link>
-      <guid isPermaLink="false">oil prices rise as tanker attacks overshadow glut fears</guid>
-      <pubDate>Thu, 17 Dec 2026 05:40:00 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Global · OilPrice</description>
-    </item>
-    <item>
-      <title>Santos, partners approve $13.85 billion investment for Papua LNG project</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNYnJLeTczSGowN2hBZW9aSHFiMmpxRWcwVm5hMXg4TW1wYjRMbHd1bFZEbmxYbVpCb0l0ZTJqejkxSlU2V1hVcUd1aDJoWXVtTEhjOGR5UzNjQThENkJ4eTZmZ2dhbEJ2elZld1U4U3dNU1JfcFQxR0hRUjJidkc0UEs4eUxZalVodU1XSWZUb3N0czBmdDZJX29lcEU3UGhNa2dDVm1ES2JjRjV0ME00RVNWZktIOTNI</link>
-      <guid isPermaLink="false">santos partners approve 13 85 billion investment for papua lng project</guid>
-      <pubDate>Thu, 17 Dec 2026 05:32:30 +0000</pubDate>
-      <category>LNG-Gas</category>
-      <description>LNG-Gas · Global · Reuters</description>
-    </item>
-    <item>
-      <title>Oil Extends Gain as Iran Tanker Attacks Dampen Supply Optimism</title>
-      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxOYmZkRjAtV05BdlBhRlo3VFQ5c1NpdmU2cVU2aVB5Skx3eUkzWDE3MDVkb25RZjByOXMydG93VjY1NEJoang5b0N0SnRodlZoNmEtZUZ3QXc4aVFIMm5Bb3dLWk9uaU03SmxUQWN3eGh2bllmSFJrdlZFWS1rVkJ2NUZEbkppUWNqX2pjS1UxdU4tRWc1UVZNRjBfeW51Zw</link>
-      <guid isPermaLink="false">oil extends gain as iran tanker attacks dampen supply optimism</guid>
-      <pubDate>Thu, 17 Dec 2026 05:13:00 +0000</pubDate>
-      <category>Shipping</category>
-      <description>Shipping · Middle East · Bloomberg</description>
-    </item>
-    <item>
-      <title>Indian shares hit three-week low as rising crude prices weigh</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxObEJYMWVldU9fTnhkWkdqZ0RFeS05aGMza0tTcER4ZWRRT1BzVnRNTzNteHZKRFY3TDZvcllJbnB1UUhXZTNaWFFSM3A4dXJkYUtlMUVZemVfb0ZIbmd5NUQ5dTBfXzNrT1NWbm4zbGd4U3RjNEsxclFza09xdi1mYVE4N21ob01Wb0x4WHF2V0s3VEZaU2Ryc0lyMEEyX0ZWTFlXbGpjaDBpWGVGTWsxeXNsc3lEUDI3</link>
-      <guid isPermaLink="false">indian shares hit three week low as rising crude prices weigh</guid>
-      <pubDate>Thu, 17 Dec 2026 04:48:48 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Asia · Reuters</description>
-    </item>
-    <item>
-      <title>Santos and Partners Approve $13.85 Billion Papua LNG Project</title>
-      <link>https://news.google.com/rss/articles/CBMingFBVV95cUxOWWwyZHZkbHd3OTVDZXZyckV4ZEpJSHM0dVdMU2tfbEt1WUVFWnItRk5aLU54ZGwtam1LXzNpd0FBUmFuWjZVMjNkb0Fsb3RUaDhSUzhJRWY5V3pGcEUxaVI4UExuMjR4OEI1ZkJodFVTUnBpVGZXSVh0RE9YeXprUWh1NFR0T1lrM013Rl9TZ3Jsd2R5c0pqeVpYM2llZ9IBowFBVV95cUxNS0VTU0wwZDJZTy1ZY2VoV1VrUWhHYVhZYzUzOHJSZkk3RXFMMkktZ1JMek05WDYxTl8zQllzY2NZTXgyMUc5ODdXRVlsdURwWUhCNGJycms4ZjRLX1NWYmQtbVUxdXBjd0tqa1BTd1NTak1CaWpTZm5QX09IdnpxRnVQWGFYQlI1dXZ4ZDZEazVxM0RvUk1tZks1RW9RYkcycVdF</link>
-      <guid isPermaLink="false">santos and partners approve 13 85 billion papua lng project</guid>
-      <pubDate>Thu, 17 Dec 2026 03:30:00 +0000</pubDate>
-      <category>LNG-Gas</category>
-      <description>LNG-Gas · Global · OilPrice</description>
-    </item>
-    <item>
-      <title>Exxon JV Greenlights $14 Billion LNG Plant in Papua New Guinea</title>
-      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxNRjhXakhmWTc3UzZ4SXB1Q2pKZ1dPczZWOEN2Z2lTcjNWXy16M0VLNXpQams5cGN2VlM4Z2VaRU5aMVA1LVczbno3cUFqSTI3eW5mSktVY1ZCUnZ6Ul9mbzNuVWlxQ1Z4QU9sXzk0QkhqMk1Bcm5wZl9MRmZyNjlYRUx6NXBfUlJ6NVA1Ujg3M3Uybi1lQTZLVS1KZUZkbXg0MTlrdFU1UTdQTEMxLXhmRHFB</link>
-      <guid isPermaLink="false">exxon jv greenlights 14 billion lng plant in papua new guinea</guid>
-      <pubDate>Thu, 17 Dec 2026 02:25:00 +0000</pubDate>
-      <category>LNG-Gas</category>
-      <description>LNG-Gas · Americas · Bloomberg</description>
-    </item>
-    <item>
-      <title>Japanese Oil Trader Idemitsu Eyes LNG Opportunities in the US</title>
-      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxPR2JTTDBmNTY1a1pZWkRWd2k3TTdLYnY5YlFnb011WmNDekI0MWZVcTVoc0pUODFPSEVGX19XTmw5dXVZdy0wdmRRNFZrVzY5aDlSRVBqRm9tUURXYjJSYjNTTklzaGRZUlhhWGd1ZEp2Y1FETXQ4dFp4S3h5dzhjeUFOUHJSaV84TmlHWlNDYkFJbGxwR2dRYXZnWlpaMzkya1FPcUxkSHJTa04tSE9tNEdn</link>
-      <guid isPermaLink="false">japanese oil trader idemitsu eyes lng opportunities in the us</guid>
-      <pubDate>Thu, 17 Dec 2026 02:25:00 +0000</pubDate>
-      <category>LNG-Gas</category>
-      <description>LNG-Gas · Asia · Bloomberg</description>
     </item>
   </channel>
 </rss>
