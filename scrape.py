@@ -150,6 +150,31 @@ MACRO = [
 
 JUNK_PREFIX = ("watch ", "repeat:", "repeat ")
 
+# Reference pages, event listings and other non-stories that carry an
+# energy keyword and so clear the keyword filter.
+JUNK_PATTERNS = [
+    r"\bmarket forum\b", r"\bwebinar\b", r"\bconference 20\d\d\b",
+    r"\bdownload the\b", r"\bscanning the code\b",
+    r"\bpress and media\b", r"\bpage \d+$",
+    r"\biron ore\b", r"\bcta max exposure\b",
+    r"^[a-z' ]+ oil and gas (?:group|company|corp|corporation)$",
+]
+
+# A macro story is one whose SUBJECT is another asset; oil appearing as
+# the cause does not make it one. Anchored at the start of the headline,
+# where the subject sits, so "Oil rises as stocks fall" is kept while
+# "Indian shares subdued as oil rise dents sentiment" is dropped.
+MACRO_SUBJECT_TERMS = (
+    r"wall street|nasdaq|s&p|dow|ftse|nikkei|sensex|hang seng|stoxx|"
+    r"dollar|euro|yen|rupee|rupiah|ringgit|won|yuan|peso|lira|"
+    r"gold|bitcoin|treasury yields|bond yields|inflation|cpi|financials"
+)
+MACRO_SUBJECT = re.compile(
+    r"^(?:(?:[a-z]+ ){0,2}(?:" + MACRO_SUBJECT_TERMS + r")\b"
+    r"|[a-z]+ (?:shares|stocks|equities|futures|bonds|markets)\b)",
+    re.I,
+)
+
 SOURCE_SUFFIXES = [
     " - reuters", " - reuters.com", " - bloomberg", " - bloomberg.com",
     " - kpler.com", " - kpler", " - vortexa.com", " - vortexa",
@@ -220,7 +245,7 @@ SUMMARY_PRODUCTS = ["Crude", "Diesel", "Jet", "Gasoline", "Fuel oil",
                     "Naphtha", "LPG"]
 if SHOW_LNG:
     SUMMARY_PRODUCTS = SUMMARY_PRODUCTS + ["LNG-Gas"]
-SUMMARY_PRODUCTS = SUMMARY_PRODUCTS + ["Other"]
+
 # Refining / Shipping / Policy / General oil rows sit under the product they
 # mainly affect. Default Crude. LNG-Gas is left out of the digest entirely.
 SUMMARY_HINTS = [
@@ -245,9 +270,10 @@ def summary_bucket(item):
     for name, keys in SUMMARY_HINTS:
         if any(_kw_in(item["key"], k) for k in keys):
             return name
-    if p in ("Refining", "Shipping", "Policy"):
-        return "Crude"
-    return "Other"
+    # Refining, Shipping, Policy and General oil all sit under the
+    # product they mainly affect, and Crude is the default. There is no
+    # Other bucket: every row reaches a real product heading.
+    return "Crude"
 
 # Places decide the region. A longer, more specific match wins, so "africa"
 # beats "us" and "venezuelan" beats a company that happens to be Asian.
@@ -330,7 +356,12 @@ def keyword_pass(n: str, source: str = "") -> bool:
 
 
 def macro_drop(n: str) -> bool:
-    return any(m in n for m in MACRO)
+    return any(m in n for m in MACRO) or MACRO_SUBJECT.match(n) is not None
+
+
+def junk_drop(n: str) -> bool:
+    return (any(n.startswith(p.strip()) for p in JUNK_PREFIX)
+            or any(re.search(pat, n) for pat in JUNK_PATTERNS))
 
 
 def _kw_in(n: str, k: str) -> bool:
@@ -769,7 +800,7 @@ def main():
         if macro_drop(key):
             n_macro += 1
             continue
-        if any(key.startswith(p.strip()) for p in JUNK_PREFIX):
+        if junk_drop(key):
             n_junk += 1
             continue
         try:
