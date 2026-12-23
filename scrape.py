@@ -158,26 +158,53 @@ SOURCE_SUFFIXES = [
 
 # product bucket -> (keywords that win it)
 PRODUCT_RULES = [
-    ("Policy",    ["opec", "sanction", "embargo", "price cap", "tariff", "quota", "export ban"]),
+    # Strong policy terms outrank a named product: "Sanctions hit Russian
+    # diesel exports" is Policy. Weaker ones (tariff, quota) do not, so
+    # "Asian diesel cracks firm on export quotas" stays Diesel; they are
+    # tried again further down.
+    ("Policy",    ["opec", "sanction", "embargo", "price cap", "export ban"]),
+    # a price move is a crude story even when it names a chokepoint
     # a price move is a crude story even when it names a chokepoint
     ("Crude",     ["oil price", "oil prices", "brent", "wti", "crude price",
                    "crude prices", "oil rises", "oil falls", "oil slips",
-                   "oil jumps", "oil settles", "oil climbs", "oil steadies"]),
+                   "oil jumps", "oil settles", "oil climbs", "oil steadies",
+                   "oil rebounds", "oil surges", "oil sinks", "oil gains",
+                   "oil eases", "oil tumbles", "oil extends", "oil holds",
+                   "oil edges", "oil advances", "oil retreats", "oil drops",
+                   "oil plunges", "oil stable", "oil up", "oil down"]),
     ("Shipping",  ["tanker", "vlcc", "aframax", "suezmax", "freight", "worldscale",
                    "vessel", "shipping", "voyage", "charter", "pipeline", "hormuz",
-                   "red sea", "bab el-mandeb", "canal", "strait", "port ", "terminal"]),
-    ("Refining",  ["refinery", "refining", "refiner", "crack", "throughput",
+                   # "port" as a whole word: as a phrase with a trailing
+                   # space it also fired inside export, import and report.
+                   "red sea", "bab el-mandeb", "canal", "strait", "port",
+                   "terminal"]),
+    # "crack" is deliberately absent: a crack is named by its product,
+    # so "Asian diesel cracks firm on export quotas" belongs to Diesel,
+    # while "Refinery cuts runs as diesel margins slump" is caught here
+    # by "refinery".
+    ("Refining",  ["refinery", "refining", "refiner", "throughput",
                    "turnaround", "run cuts", "fcc", "hydrocracker"]),
     ("Diesel",    ["diesel", "gasoil", "gas oil", "distillate", "ulsd"]),
     ("Jet",       ["jet fuel", "jet-fuel", "kerosene", "jet"]),
-    ("Gasoline",  ["gasoline", "mogas", "rbob", "petrol "]),
+    ("Gasoline",  ["gasoline", "mogas", "rbob", "petrol"]),
     ("Naphtha",   ["naphtha"]),
     ("Fuel oil",  ["fuel oil", "hsfo", "vlsfo", "bunker", "marine fuel"]),
     ("LPG",       ["lpg", "propane", "butane"]),
     ("LNG-Gas",   ["lng", "natural gas", "gas field", "gas export", "gas price"]),
+    ("Policy",    ["tariff", "quota", "import ban", "windfall tax"]),
+    # last call: supply, output and inventory stories are crude stories.
+    # Anything still unmatched here is corporate, legal or political and
+    # keeps General oil.
     ("Crude",     ["brent", "wti", "crude", "dubai", "urals", "opec+", "barrel",
                    "bpd", "upstream", "shale", "offshore", "drilling", "rig",
-                   "condensate", "osp"]),
+                   "condensate", "osp",
+                   "oil output", "oil production", "oil supply", "oil glut",
+                   "oil field", "oil fields", "oil exports", "oil export",
+                   "oil imports", "oil import", "oil demand", "oil reserve",
+                   "oil reserves", "oil stocks", "oil inventor", "oil well",
+                   "oil wells", "oil rig", "oil major", "oil producer",
+                   "oil producers", "stockpile", "spr", "oil trade",
+                   "oil flows", "oil sales", "oil revenue"]),
 ]
 PRODUCT_ORDER = ["Crude", "Diesel", "Jet", "Gasoline", "Naphtha", "Fuel oil",
                  "LPG", "LNG-Gas", "Refining", "Shipping", "Policy", "General oil"]
@@ -307,10 +334,15 @@ def macro_drop(n: str) -> bool:
 
 
 def _kw_in(n: str, k: str) -> bool:
-    """a one-word key matches whole words only; a phrase matches as a substring"""
+    """a one-word key matches whole words only; a phrase matches as a substring
+
+    A one-word key also matches its plural: "tanker" has to catch
+    "tankers", or a headline about several of them falls through the
+    Shipping rules and lands somewhere else entirely.
+    """
     if " " in k or "-" in k:
         return k in n
-    return re.search(r"\b" + re.escape(k) + r"\b", n) is not None
+    return re.search(r"\b" + re.escape(k) + r"(?:s|es)?\b", n) is not None
 
 
 def classify_product(n: str) -> str:
