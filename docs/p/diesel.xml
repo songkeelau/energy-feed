@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/diesel.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Wed, 23 Dec 2026 01:01:57 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 23 Dec 2026 07:01:56 +0000</lastBuildDate>
     <item>
       <title>Petrobras extends evaluation period for its 2026 diesel and gasoline strategy</title>
       <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxQa2xYSUJiWEVKNGl0SWdPeHp5MDE5bzR6YkJUbXdhUlFNTHYyMlI4TEdadjZzcFctX041aUJVNDNVTE1ZcW5EOGFGelFjMmJrc1Vra0UyMTNPVEdEb0JOdURMNHMzLUpCNzc1d2I0OUR5bEVFMExYYm5BZzV5V0ZKNEg4YzAwNGoteXhKendrdEZUakR5cHNobS1KTXU5bzJsS3YyNVZOanlwRWZzcU4wVEg0QmhlUWE3bnQ4RjFB</link>
@@ -14,6 +14,14 @@
       <pubDate>Tue, 22 Dec 2026 22:22:15 +0000</pubDate>
       <category>Diesel</category>
       <description>Diesel · Americas · Reuters</description>
+    </item>
+    <item>
+      <title>Transnet’s First-Half Loss Widens on Power, Diesel Costs</title>
+      <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxNM05obW1NQm4wZjBRY0RDTmJzeHRpOV9DSDF6V0h6bExBNEp4aEdLSGYySU9oRjdJbHVHZEJDR1JMaFhYQ21neGtWeHFCUVg1cDVKSGp5ZW9PT0Z5d0xPWEcyNUQ3Y21KQnRIUlQ4OXh0VHRYMTZLSFBWMkt6dWE4S243VjdwSjdtbEh5YnZGZS1sSE5RaUJXdW5oeGs4STB4ejI1MHFESWEwU0l3YmpJUG13</link>
+      <guid isPermaLink="false">transnet s first half loss widens on power diesel costs</guid>
+      <pubDate>Tue, 22 Dec 2026 16:50:47 +0000</pubDate>
+      <category>Diesel</category>
+      <description>Diesel · Global · Bloomberg</description>
     </item>
     <item>
       <title>Transnet’s First-Half Loss Widens on Electricity, Diesel Costs</title>
