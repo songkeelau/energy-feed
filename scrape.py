@@ -483,14 +483,26 @@ def digest_html(items) -> str:
             if not sub:
                 continue
             sub.sort(key=lambda m: m["dt"])
-            out.append(f"<p><strong>{html.escape(prod)}</strong></p><ul>")
+            out.append(f"<p><strong>{html.escape(prod)}</strong></p>")
+            # Within a product, group by calendar day (SGT) so each
+            # day carries its own heading and the clock time sits
+            # with the source at the end of the line.
+            day = None
             for i in sub:
-                stamp = i["sgt"].strftime("%d %b %H:%M")
+                today = i["sgt"].strftime("%d %b")
+                if today != day:
+                    if day is not None:
+                        out.append("</ul>")
+                    out.append(f"<p><em>{html.escape(today)}</em></p><ul>")
+                    day = today
                 out.append(
-                    f'<li>{stamp}: <a href="{html.escape(i["link"])}">'
-                    f'{html.escape(i["title"])}</a> | {html.escape(i["source"])}</li>'
+                    f'<li><a href="{html.escape(i["link"])}">'
+                    f'{html.escape(i["title"])}</a> | '
+                    f'{html.escape(i["source"])} '
+                    f'{i["sgt"].strftime("%H:%M")}</li>'
                 )
-            out.append("</ul>")
+            if day is not None:
+                out.append("</ul>")
     return "\n".join(out), len(rows), left_out
 
 
