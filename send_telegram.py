@@ -40,6 +40,27 @@ def link_count(markup):
     return markup.count("<a href=")
 
 
+def is_heading(line):
+    """Region rules, region names, product and day headings."""
+    stripped = line.strip()
+    return stripped.startswith("\u2501") or stripped.startswith("<b>") or (
+        stripped.startswith("<i>") and stripped.endswith("</i>")
+    )
+
+
+def unorphan(chunks):
+    """Move headings stranded at the end of a chunk to the next one."""
+    for a in range(len(chunks) - 1):
+        lines = chunks[a].splitlines()
+        moved = []
+        while lines and (is_heading(lines[-1]) or not lines[-1].strip()):
+            moved.insert(0, lines.pop())
+        if moved and lines:
+            chunks[a] = "\n".join(lines) + "\n"
+            chunks[a + 1] = "\n".join(moved).strip("\n") + "\n" + chunks[a + 1]
+    return [c for c in chunks if c.strip()]
+
+
 def too_big(current, line):
     """True if adding line to current would overrun any cap."""
     return (
@@ -54,14 +75,18 @@ class TelegramHTML(HTMLParser):
         super().__init__()
         self.parts = []
         self.anchor = False
+        self.caps = False
 
     def handle_starttag(self, tag, attrs):
-        if tag in ("h3", "strong", "b"):
+        if tag == "h3":
+            self.parts.append("<b>")
+            self.caps = True
+        elif tag in ("strong", "b"):
             self.parts.append("<b>")
         elif tag in ("em", "i"):
             self.parts.append("<i>")
-        elif tag == "li":
-            self.parts.append("• ")
+        elif tag == "hr":
+            self.parts.append("\u2501" * 13)
         elif tag == "a":
             url = dict(attrs).get("href", "")
             self.anchor = urlparse(url).scheme in ("http", "https")
@@ -71,7 +96,10 @@ class TelegramHTML(HTMLParser):
                 )
 
     def handle_endtag(self, tag):
-        if tag in ("h3", "strong", "b"):
+        if tag == "h3":
+            self.parts.append("</b>")
+            self.caps = False
+        elif tag in ("strong", "b"):
             self.parts.append("</b>")
         elif tag in ("em", "i"):
             self.parts.append("</i>")
@@ -80,7 +108,7 @@ class TelegramHTML(HTMLParser):
             self.anchor = False
 
     def handle_data(self, data):
-        self.parts.append(html.escape(data))
+        self.parts.append(html.escape(data.upper() if self.caps else data))
 
 
 def post(token, payload):
@@ -178,6 +206,8 @@ def main():
         text = "".join(parser.parts).strip()
 
         if text:
+            if lines and is_heading(text) and lines[-1].strip():
+                lines.append("")
             if visible_length(text) > LIMIT:
                 # Unusually long entry: direct reader
                 # to the full permanent brief instead.
@@ -195,6 +225,8 @@ def main():
 
     if current:
         chunks.append(current)
+
+    chunks = unorphan(chunks)
 
     if not chunks:
         chunks.append("No headlines available.")

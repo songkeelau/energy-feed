@@ -474,6 +474,7 @@ def digest_html(items) -> str:
     out = []
     for region in REGION_ORDER:
         here = [(i, b) for i, b in rows if i["region"] == region]
+        out.append("<hr>")
         out.append(f"<h3>{html.escape(region)}</h3>")
         if not here:
             out.append("<p><em>No entries available.</em></p>")
@@ -483,23 +484,28 @@ def digest_html(items) -> str:
             if not sub:
                 continue
             sub.sort(key=lambda m: m["dt"])
-            out.append(f"<p><strong>{html.escape(prod)}</strong></p>")
-            # Within a product, group by calendar day (SGT) so each
-            # day carries its own heading and the clock time sits
-            # with the source at the end of the line.
+            # The first day rides on the product heading; later days
+            # get a heading of their own, so a product covering one
+            # day costs no extra line.
             day = None
             for i in sub:
                 today = i["sgt"].strftime("%d %b")
                 if today != day:
                     if day is not None:
                         out.append("</ul>")
-                    out.append(f"<p><em>{html.escape(today)}</em></p><ul>")
+                    label = (
+                        f"<strong>{html.escape(prod)}</strong> &middot; "
+                        f"<em>{html.escape(today)}</em>"
+                        if day is None
+                        else f"<em>{html.escape(today)}</em>"
+                    )
+                    out.append(f"<p>{label}</p><ul>")
                     day = today
                 out.append(
-                    f'<li><a href="{html.escape(i["link"])}">'
-                    f'{html.escape(i["title"])}</a> | '
-                    f'{html.escape(i["source"])} '
-                    f'{i["sgt"].strftime("%H:%M")}</li>'
+                    f'<li>{i["sgt"].strftime("%H:%M")} | '
+                    f'<a href="{html.escape(i["link"])}">'
+                    f'{html.escape(i["title"])}</a> - '
+                    f'{html.escape(i["source"])}</li>'
                 )
             if day is not None:
                 out.append("</ul>")
