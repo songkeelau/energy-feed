@@ -1,5 +1,6 @@
 
 import os
+import re
 import json
 import html
 import subprocess
@@ -10,7 +11,16 @@ from urllib.error import HTTPError, URLError
 from urllib.parse import urlparse
 
 FEED = "docs/brief.xml"
-LIMIT = 3500
+
+# Telegram caps a message at 4096 characters of VISIBLE text.
+# Markup (tags, href URLs) and HTML entities do not count toward
+# it, so chunking is measured with visible_length(), not len().
+LIMIT = 3800
+
+
+def visible_length(markup):
+    """Length of the text Telegram will actually count."""
+    return len(html.unescape(re.sub(r"<[^>]+>", "", markup)))
 
 
 class TelegramHTML(HTMLParser):
@@ -84,7 +94,7 @@ def main():
         text = "".join(parser.parts).strip()
 
         if text:
-            if len(text) > LIMIT:
+            if visible_length(text) > LIMIT:
                 # Unusually long entry: direct reader
                 # to the full permanent brief instead.
                 text = "[Long entry: see full brief below]"
@@ -94,7 +104,9 @@ def main():
     current = ""
 
     for line in lines:
-        if len(current) + len(line) + 2 > LIMIT:
+        if current and (
+            visible_length(current) + visible_length(line) + 2 > LIMIT
+        ):
             chunks.append(current)
             current = ""
         current += line + "\n"
