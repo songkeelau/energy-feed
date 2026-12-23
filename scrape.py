@@ -789,7 +789,7 @@ def publish(state, site_base, archive_mode):
     if left_out:
         tally += f" &middot; {left_out} not shown"
     body.append(f"<p><small>Window {w_start:%d %b %H:%M} to {w_end:%d %b %H:%M}"
-                f" SGT &middot; {tally}</small></p><hr>")
+                f" SGT &middot; {tally}</small></p>")
     body.append(digest)
 
     if BRIEF_ID == "run":
