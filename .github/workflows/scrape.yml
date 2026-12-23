@@ -45,3 +45,11 @@ jobs:
             git commit -m "feed update $(date -u '+%Y-%m-%d %H:%M UTC')"
             git push
           fi
+
+      - name: Send brief to Telegram
+        continue-on-error: true
+        env:
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BEFORE_SHA: ${{ github.sha }}
+        run: python send_telegram.py
