@@ -486,34 +486,33 @@ def digest_html(items) -> str:
             sub.sort(key=lambda m: m["dt"])
             # The first day rides on the product heading; later days
             # get a heading of their own, so a product covering one
-            # day costs no extra line.
+            # day costs no extra line. Entries are plain rows rather
+            # than list items: the leading clock time is the marker,
+            # so a bullet and its indent would only add noise.
             day = None
             for i in sub:
                 today = i["sgt"].strftime("%d %b")
                 if today != day:
-                    if day is not None:
-                        out.append("</ul>")
                     label = (
                         f"<strong>{html.escape(prod)}</strong> &middot; "
                         f"<em>{html.escape(today)}</em>"
                         if day is None
                         else f"<em>{html.escape(today)}</em>"
                     )
-                    out.append(f"<p>{label}</p><ul>")
+                    out.append(f"<p>{label}</p>")
                     day = today
                 out.append(
-                    f'<li>{i["sgt"].strftime("%H:%M")} | '
+                    f'<div class="e">{i["sgt"].strftime("%H:%M")} | '
                     f'<a href="{html.escape(i["link"])}">'
                     f'{html.escape(i["title"])}</a> - '
-                    f'{html.escape(i["source"])}</li>'
+                    f'{html.escape(i["source"])}</div>'
                 )
-            if day is not None:
-                out.append("</ul>")
     return "\n".join(out), len(rows), left_out
 
 
 BRIEF_CSS = ("body{font:16px/1.5 system-ui,sans-serif;max-width:40rem;"
-             "margin:3rem auto;padding:0 1rem}li{margin:.3rem 0}")
+             "margin:3rem auto;padding:0 1rem}li{margin:.3rem 0}"
+             ".e{margin:.3rem 0}")
 
 
 def brief_key_label(key: str) -> str:
