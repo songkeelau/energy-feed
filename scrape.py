@@ -460,6 +460,40 @@ def summary_window(now_sgt):
     return now_sgt - timedelta(hours=hours), now_sgt
 
 
+TWIN_OVERLAP = 0.55
+
+
+def drop_retitled(kept):
+    """Drop a story the same source republished under a new headline.
+
+    Publishers reissue a wire story with the headline reworded, same
+    minute. A shared timestamp alone is not evidence - OilPrice posts
+    unrelated pieces on the hour - so the words have to overlap too.
+    The earliest headline of a pair is the one kept.
+    """
+    out, dropped = [], 0
+    for item in sorted(kept, key=lambda i: i["dt"]):
+        words = set(re.sub(r"[^a-z0-9 ]", "", item["key"]).split())
+        twin = False
+        for earlier in out:
+            if earlier["source"] != item["source"]:
+                continue
+            if earlier["sgt"].strftime("%Y-%m-%d %H:%M") != \
+                    item["sgt"].strftime("%Y-%m-%d %H:%M"):
+                continue
+            prior = set(re.sub(r"[^a-z0-9 ]", "", earlier["key"]).split())
+            if not (words and prior):
+                continue
+            if len(words & prior) / len(words | prior) >= TWIN_OVERLAP:
+                twin = True
+                break
+        if twin:
+            dropped += 1
+        else:
+            out.append(item)
+    return out, dropped
+
+
 def digest_html(items) -> str:
     """the grouped read: Region, then product, oldest first, with links"""
     rows, left_out = [], 0
@@ -724,7 +758,10 @@ def main():
             "source": tidy_source(it["source"], it["link"]),
         })
 
-    print(f"dropped - already seen: {n_seen} | no keyword: {n_kw} | macro: {n_macro} | junk: {n_junk}")
+    kept, n_twin = drop_retitled(kept)
+
+    print(f"dropped - already seen: {n_seen} | no keyword: {n_kw} | "
+          f"macro: {n_macro} | junk: {n_junk} | retitled: {n_twin}")
     print(f"NEW this run: {len(kept)}")
 
     # ---- merge with what is already on the board, then trim -----------------

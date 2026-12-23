@@ -61,6 +61,35 @@ def unorphan(chunks):
     return [c for c in chunks if c.strip()]
 
 
+def breadcrumbs(chunks):
+    """Repeat the region and product a continued message sits under."""
+    region = product = day = None
+    for n, chunk in enumerate(chunks):
+        lines = chunk.splitlines()
+        if n:
+            first = next((l for l in lines if l.strip()), "")
+            trail = []
+            if region and not first.startswith("<b>" + region):
+                trail.append(region)
+            if product and "<b>" not in first:
+                trail.append(product)
+            if day and "<i>" not in first:
+                trail.append(day)
+            if trail:
+                crumb = " \u00b7 ".join(trail)
+                chunks[n] = f"<b>{crumb}</b> (cont.)\n\n{chunk}"
+        for line in lines:
+            t = line.strip()
+            m = re.match(r"<b>([^<]+)</b>(?: \u00b7 <i>([^<]+)</i>)?$", t)
+            if m and m.group(2):
+                product, day = m.group(1), m.group(2)
+            elif m and t.startswith("<b>") and m.group(1).isupper():
+                region, product, day = m.group(1), None, None
+            elif re.fullmatch(r"<i>([^<]+)</i>", t):
+                day = re.fullmatch(r"<i>([^<]+)</i>", t).group(1)
+    return chunks
+
+
 def too_big(current, line):
     """True if adding line to current would overrun any cap."""
     return (
@@ -229,7 +258,7 @@ def main():
     if current:
         chunks.append(current)
 
-    chunks = unorphan(chunks)
+    chunks = breadcrumbs(unorphan(chunks))
 
     if not chunks:
         chunks.append("No headlines available.")
