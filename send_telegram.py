@@ -12,15 +12,41 @@ from urllib.parse import urlparse
 
 FEED = "docs/brief.xml"
 
-# Telegram caps a message at 4096 characters of VISIBLE text.
-# Markup (tags, href URLs) and HTML entities do not count toward
-# it, so chunking is measured with visible_length(), not len().
+# Telegram enforces two separate caps on a message:
+#   * 4096 characters of VISIBLE text - markup and href URLs are free
+#   * a ceiling on total ENTITY size, which the long Google News
+#     wrapper URLs blow through long before the text cap is reached
+#     (the API rejects it with 400 ENTITIES_TOO_LONG)
+# So chunking budgets both, and send_chunk() splits and retries if
+# Telegram rejects a chunk anyway.
 LIMIT = 3800
+ENTITY_LIMIT = 3000
+LINK_LIMIT = 40
+
+SPLIT_ERRORS = ("ENTITIES_TOO_LONG", "MESSAGE_TOO_LONG", "TEXT_TOO_LONG")
 
 
 def visible_length(markup):
     """Length of the text Telegram will actually count."""
     return len(html.unescape(re.sub(r"<[^>]+>", "", markup)))
+
+
+def entity_length(markup):
+    """Size of the markup Telegram turns into entities."""
+    return len(markup) - visible_length(markup)
+
+
+def link_count(markup):
+    return markup.count("<a href=")
+
+
+def too_big(current, line):
+    """True if adding line to current would overrun any cap."""
+    return (
+        visible_length(current) + visible_length(line) + 2 > LIMIT
+        or entity_length(current) + entity_length(line) > ENTITY_LIMIT
+        or link_count(current) + link_count(line) > LINK_LIMIT
+    )
 
 
 class TelegramHTML(HTMLParser):
@@ -55,6 +81,62 @@ class TelegramHTML(HTMLParser):
 
     def handle_data(self, data):
         self.parts.append(html.escape(data))
+
+
+def post(token, payload):
+    """POST to sendMessage. Returns None on success, else the API body."""
+    request = Request(
+        f"https://api.telegram.org/bot{token}/sendMessage",
+        data=json.dumps(payload).encode(),
+        headers={"Content-Type": "application/json"},
+    )
+    try:
+        with urlopen(request, timeout=30) as response:
+            if not json.load(response).get("ok"):
+                raise SystemExit("Telegram rejected message")
+        return None
+    except HTTPError as exc:
+        try:
+            detail = exc.read().decode("utf-8", "replace")[:500]
+        except Exception:
+            detail = ""
+        if exc.code == 400 and any(e in detail for e in SPLIT_ERRORS):
+            return detail
+        raise SystemExit(f"Telegram HTTP error: {exc.code} {detail}")
+    except URLError:
+        raise SystemExit("Telegram connection failed")
+
+
+def send_chunk(token, chat_id, title, label, chunk, footer, depth=0):
+    """Send one chunk, halving it if Telegram says it is still too big."""
+    header = f"\u26a1 <b>{html.escape(title)}</b>"
+    if label:
+        header += f"\n{label}"
+
+    payload = {
+        "chat_id": chat_id,
+        "text": header + "\n\n" + chunk + footer,
+        "parse_mode": "HTML",
+        "link_preview_options": {"is_disabled": True},
+    }
+
+    detail = post(token, payload)
+    if detail is None:
+        return 1
+
+    lines = [l for l in chunk.splitlines() if l.strip()]
+    if depth >= 4 or len(lines) < 2:
+        raise SystemExit(f"Telegram rejected an unsplittable chunk: {detail}")
+
+    print(f"{detail.strip()} - splitting and retrying")
+    half = len(lines) // 2
+    return sum(
+        send_chunk(
+            token, chat_id, title, label,
+            "\n".join(part) + "\n", footer, depth + 1,
+        )
+        for part in (lines[:half], lines[half:])
+    )
 
 
 def main():
@@ -104,9 +186,7 @@ def main():
     current = ""
 
     for line in lines:
-        if current and (
-            visible_length(current) + visible_length(line) + 2 > LIMIT
-        ):
+        if current and too_big(current, line):
             chunks.append(current)
             current = ""
         current += line + "\n"
@@ -117,51 +197,19 @@ def main():
     if not chunks:
         chunks.append("No headlines available.")
 
-    for i, chunk in enumerate(chunks, 1):
-        header = f"⚡ <b>{html.escape(title)}</b>"
-
-        if len(chunks) > 1:
-            header += f"\nPart {i}/{len(chunks)}"
-
-        message = header + "\n\n" + chunk
-
-        if len(link) < 300 and urlparse(link).scheme == "https":
-            message += (
-                f'\n<a href="{html.escape(link, quote=True)}">'
-                "Read full brief</a>"
-            )
-
-        data = json.dumps({
-            "chat_id": chat_id,
-            "text": message,
-            "parse_mode": "HTML",
-            "link_preview_options": {"is_disabled": True},
-        }).encode()
-
-        request = Request(
-            f"https://api.telegram.org/bot{token}/sendMessage",
-            data=data,
-            headers={"Content-Type": "application/json"},
+    footer = ""
+    if len(link) < 300 and urlparse(link).scheme == "https":
+        footer = (
+            f'\n<a href="{html.escape(link, quote=True)}">'
+            "Read full brief</a>"
         )
 
-        try:
-            with urlopen(request, timeout=30) as response:
-                result = json.load(response)
-                if not result.get("ok"):
-                    raise RuntimeError("Telegram rejected message")
-        except HTTPError as exc:
-            detail = ""
-            try:
-                detail = exc.read().decode("utf-8", "replace")[:500]
-            except Exception:
-                pass
-            raise SystemExit(
-                f"Telegram HTTP error: {exc.code} {detail}"
-            )
-        except URLError:
-            raise SystemExit("Telegram connection failed")
+    sent = 0
+    for i, chunk in enumerate(chunks, 1):
+        label = f"Part {i}/{len(chunks)}" if len(chunks) > 1 else ""
+        sent += send_chunk(token, chat_id, title, label, chunk, footer)
 
-        print(f"Sent part {i}/{len(chunks)}")
+    print(f"Sent {sent} message(s) from {len(chunks)} chunk(s)")
 
 
 if __name__ == "__main__":
