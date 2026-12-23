@@ -138,7 +138,14 @@ def main():
                 if not result.get("ok"):
                     raise RuntimeError("Telegram rejected message")
         except HTTPError as exc:
-            raise SystemExit(f"Telegram HTTP error: {exc.code}")
+            detail = ""
+            try:
+                detail = exc.read().decode("utf-8", "replace")[:500]
+            except Exception:
+                pass
+            raise SystemExit(
+                f"Telegram HTTP error: {exc.code} {detail}"
+            )
         except URLError:
             raise SystemExit("Telegram connection failed")
 
