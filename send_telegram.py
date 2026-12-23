@@ -167,12 +167,12 @@ def post(token, payload):
 def send_chunk(token, chat_id, title, label, chunk, footer, link="",
                depth=0):
     """Send one chunk, halving it if Telegram says it is still too big."""
-    # The title rides on the first message only; later parts are
-    # identified by their part label alone.
+    # The dated title rides on every message, so a part of this
+    # brief is never mistaken for a part of the previous one.
     header = f"\u26a1 <b>{html.escape(title)}</b>" if title else ""
     if label:
         header = f"{header}\n{label}" if header else f"<b>{label}</b>"
-    if title and link:
+    if link:
         header += f" \u00b7 {link}"
 
     payload = {
@@ -273,15 +273,15 @@ def main():
     sent = 0
     for i, chunk in enumerate(chunks, 1):
         label = f"Part {i}/{len(chunks)}" if len(chunks) > 1 else ""
-        # The link rides on the first message's header and is
-        # repeated as a footer on the last one only.
+        # The link rides in every header and is repeated as a
+        # footer on the last message only.
         sent += send_chunk(
             token, chat_id,
-            title if i == 1 else "",
+            title,
             label,
             chunk,
             footer if i == len(chunks) else "",
-            footer.strip() if i == 1 else "",
+            footer.strip(),
         )
 
     print(f"Sent {sent} message(s) from {len(chunks)} chunk(s)")
