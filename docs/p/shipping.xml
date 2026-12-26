@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/shipping.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 11:02:10 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 18:14:34 +0000</lastBuildDate>
     <item>
       <title>South Korea battles oil spill in rough seas after tankers collide</title>
       <link>https://news.google.com/rss/articles/CBMiuwFBVV95cUxPc3F3RW5HLXlqdzNnT0Z2TFNTZTJPM0Z6YmladDA3ZU9EdUdNZ2ludlBZdzNrWTQ5MDJtM2ExdS1sYUxzakd3M01lT19jMktzdklKa1lGRzEtM1hNVkpXYWpUaG5kZFpNU3pKakxnaEpicnM2VEd5b21VTHFMRTU5YjgyblBhVnI2QVExZzlFTXlTWTNhbzlHbEhoYUc4NEtKMmhobk1hamZoMTVCSUV4MGRlbGVMU3A5UDFj</link>
@@ -46,14 +46,6 @@
       <pubDate>Wed, 23 Dec 2026 18:49:10 +0000</pubDate>
       <category>Shipping</category>
       <description>Shipping · Middle East · Reuters</description>
-    </item>
-    <item>
-      <title>European Gas Prices Jump as Two LNG Tankers Are Hit Near Hormuz</title>
-      <link>https://news.google.com/rss/articles/CBMisAFBVV95cUxPQ2RFMTJ6ejRNcWFFT2FUR1lLSlNyT2E1NnZFUi1tSHh0aUJQb0gyTmJ2ZHpYamtxUlR0eFJ3U0pSTEd0Y194eUxHUGRSdE84dndOcWptaEtyeXNkc0I5QzRjTWFYZlhKa0NXV0VVRTRoTDNVOFlYOVVyc1k1RFRtdWR1RC03QlJrV2Z1UUlpaUtHdEg5TWhEVmd3Q3ZpZlJUdHc1VnVFTzZiVklJRm5Xb9IBtgFBVV95cUxOTXRxX2NnZ3NDaXhXVW1aVk1FMWlNdmVlUmlmNjBMa3ktRW9weTBBaXlWblJGT0lwT0dHZlRRUWhQSXByTGplRDhGZnJXaDZTNTRaR2c5MG5xWGEtMkJ1VXA4aVdCbVVQUVlmM2dSNmttVFF3bURjb3NBZjN2a292TmY2VEFySDNpSFRTMTNZa3lvSHVfTDg0aldNS0tfTm9PZHNYYVJ4cUhVcXBRZkNHSHhsY09XUQ</link>
-      <guid isPermaLink="false">european gas prices jump as two lng tankers are hit near hormuz</guid>
-      <pubDate>Wed, 23 Dec 2026 12:00:00 +0000</pubDate>
-      <category>Shipping</category>
-      <description>Shipping · Europe · OilPrice</description>
     </item>
   </channel>
 </rss>
