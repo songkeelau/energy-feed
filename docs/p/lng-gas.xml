@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/lng-gas.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:01:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:02:10 +0000</lastBuildDate>
     <item>
       <title>3x Natural Gas ETF</title>
       <link>https://news.google.com/rss/articles/CBMiUEFVX3lxTFBJcjVVaVV2V3BpMmFOWXJnazRtTERvdFhLbXFiQUt1OE5XWEYtMnZZTzBGZ2sxejFtZ1Z2eUFMWkpxOWhHS0pEMlM3UFJLb3Vf</link>
@@ -54,14 +54,6 @@
       <pubDate>Wed, 23 Dec 2026 21:00:00 +0000</pubDate>
       <category>LNG-Gas</category>
       <description>LNG-Gas · Middle East · OilPrice</description>
-    </item>
-    <item>
-      <title>Mideast LNG Export Recovery Hinges on Aging and Vulnerable Fleet</title>
-      <link>https://news.google.com/rss/articles/CBMitgFBVV95cUxNWUVXckxnNVd6X0k4b1BHamtCUkZ4ZThUeFZRLWpJNWR0aWJRLUxnTzlmUFc4R0JLMzJhbHV1Q1h5S2RISHVjMG5rNm0yYUltNS1nTHEwcWVrQ0FCODJXV0p5b3NuWkJhVUtMbWRydU5ZNlJvNWxQTlhncVJZbWNTazFKY2g1amFjU0RFYi03TGtBUWMwOXhzNDlyMjRXTkRHdUZmUjFUVV8tTDdjRHZxeHYxaDRiUQ</link>
-      <guid isPermaLink="false">mideast lng export recovery hinges on aging and vulnerable fleet</guid>
-      <pubDate>Wed, 23 Dec 2026 10:52:52 +0000</pubDate>
-      <category>LNG-Gas</category>
-      <description>LNG-Gas · Middle East · Bloomberg</description>
     </item>
   </channel>
 </rss>

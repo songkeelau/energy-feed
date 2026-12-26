@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/crude.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sat, 26 Dec 2026 01:01:54 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 26 Dec 2026 11:02:10 +0000</lastBuildDate>
     <item>
       <title>Japan&#x27;s Eneos conducts unplanned shutdown of Negishi crude distillation unit</title>
       <link>https://news.google.com/rss/articles/CBMixgFBVV95cUxPSjhwZkR6WHd3cGh5V0hiSFNCQW9xZEdLRUhXV0dwUklvMzhsTW1mSkxpZER0YVRYM1RDbk0tRzB2Q3FQSGFxMk42Y0VkRmFzT1N2MHZYYVliM2owNTRZaXV4NHdXa1JFY20wTWM3OXc0MThFUGVURm1WMnRiMXhoUlFCd2JEeXNUTHZSclZGS1NSMTVydGhKMjhIM1JUcENLS2lXaFdHV2VkNUZQMWVmR3FNV05feUZzN3BMTHp2ZGplVXFYS3c</link>
@@ -70,30 +70,6 @@
       <pubDate>Wed, 23 Dec 2026 19:00:00 +0000</pubDate>
       <category>Crude</category>
       <description>Crude · Russia · OilPrice</description>
-    </item>
-    <item>
-      <title>Oil prices fall after Trump says no immediate plan on Iran</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw</link>
-      <guid isPermaLink="false">oil prices fall after trump says no immediate plan on iran</guid>
-      <pubDate>Wed, 23 Dec 2026 06:10:29 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Middle East · Reuters</description>
-    </item>
-    <item>
-      <title>Oil Prices Fall as Trump Signals No Immediate Strikes on Iran</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNU3FkN3FCWkZSZEYxUVVFTGYxcnVPcncza0JlUDB3aUJaWjZVbHJoZnJNaERXYzZQamtBa3NVcEZ5OTgzVGZjZlJnTVdzUmhIQnM2ZUM5WHN5dTB5SndJR3NJcGVBOWI5UDE5YWJyb0lYdzZXNFJGdDNqR2R0U1lSeVVNV29sVXI2RWdVMnliaFhnYk9PRFNfZUtncTJ5Q2lWS1duSFlqOEpRaUduSWtYUXEwYy1PV2ZE</link>
-      <guid isPermaLink="false">oil prices fall as trump signals no immediate strikes on iran</guid>
-      <pubDate>Wed, 23 Dec 2026 05:38:00 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Middle East · OilPrice</description>
-    </item>
-    <item>
-      <title>Oil prices fall slightly after Trump says no Iran attack plan</title>
-      <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxOSm03RGZUdlRybC1fcC0tMmJPMzc4eTBkN1o5NFFWMlpXUHZKdncxQXdCcDRXWldyM2NkNmJjMFVPcmVCU0hhV1B5N09FNTFlOFpZZWtDcVFVTElDRGx4WGVaajZwcFFhYld3VG92TEVWblFfM2xNMUw1VURsVVQyYTNBc2p1ZmViMHlFY0ZCbXMzajZuNl9fU0lPWlFwQzNJaVdFMzkwc2xxbEN3d0JYRGE5dw</link>
-      <guid isPermaLink="false">oil prices fall slightly after trump says no iran attack plan</guid>
-      <pubDate>Wed, 23 Dec 2026 01:58:06 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Middle East · Reuters</description>
     </item>
   </channel>
 </rss>
