@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/diesel.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Sun, 27 Dec 2026 01:01:45 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 27 Dec 2026 11:01:53 +0000</lastBuildDate>
     <item>
       <title>Dominican Republic Says it Seized Diesel Fuel Headed for Cuba</title>
       <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxQZDJaTW12YzFGZ1pYNTNKcG85bEE4bGxucVpuTlhEZFFWV1d0Q3pXZWhYT1JkdllaYjViUXAxQ2FXSHZ5Z2d5bU5PUlBiZHZFWUN1eVltNHg2RGszYWY1UW00QjNDczRWOGpYZ0ZyRUktaWViTFU3QTd2ZWZNbUVaNGU4R0MxbFk3YW40QXhOaEt0Q0NybjVUYmpGVDJ1MkhPTjFvUGVfSi1UT1BQVHlXQTRR</link>
@@ -14,14 +14,6 @@
       <pubDate>Sat, 26 Dec 2026 23:00:39 +0000</pubDate>
       <category>Diesel</category>
       <description>Diesel · Global · Bloomberg</description>
-    </item>
-    <item>
-      <title>US Diesel Falls Below $5 a Gallon for First Time Since July</title>
-      <link>https://news.google.com/rss/articles/CBMirgFBVV95cUxQRUlOVXl3UVBtdWdzajZWcXczb3p4QTY5ckFjR2x3bXdoaHlXT3M3eVRrZGlsZUhKUnhuS0hxMXJ5MzJLX0Z4WlBLYUdSTWZ5eHBiWFh2Z3haLTlhRDVoS3ZxNHptNGplazlSdXZjSXEzOTRmNU9LZDNzd3IwSFAyMHBHTDJ2SUxlZExLaFNLMVY0dV9CWHNvRkhGVGZzTkRxT1gzaFppanpZa3F2S0E</link>
-      <guid isPermaLink="false">us diesel falls below 5 a gallon for first time since july</guid>
-      <pubDate>Thu, 24 Dec 2026 08:59:40 +0000</pubDate>
-      <category>Diesel</category>
-      <description>Diesel · Americas · Bloomberg</description>
     </item>
   </channel>
 </rss>
