@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/refining.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Thu, 31 Dec 2026 01:01:51 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 31 Dec 2026 11:02:03 +0000</lastBuildDate>
     <item>
       <title>Pain at the pump: Russian drivers count cost of refinery attacks</title>
       <link>https://news.google.com/rss/articles/CBMigwFBVV95cUxNaXRUd3pSXzU0RnRwR2NhVTFYWF9ROTEwaC1OcHh5Sk95SkhGaF9qUWNTajk4bkR0X2ZVWjRRaW9NMEVJbnlsdFlXWkJpNFVtWmRqZVE0UUFHdG1ESVNGNHl6dXZ4bXNYVE44M19GMWVWa0J6WDNIU1hMUk5kVXgtYWIwbw</link>
@@ -14,6 +14,14 @@
       <pubDate>Wed, 30 Dec 2026 13:55:57 +0000</pubDate>
       <category>Refining</category>
       <description>Refining · Russia · Reuters</description>
+    </item>
+    <item>
+      <title>Indian state oil refiners shift bulk of dollar purchases back to open market, sources say</title>
+      <link>https://news.google.com/rss/articles/CBMiygFBVV95cUxNYjY5WXdQaExjOEg3ZV8yOF9acFZmRm5mUUJHbkhmcGpHRGtRRTBBWVhOMzhEQ2pOanRaRkVnQlZBRU5JRVR3d212RkxwWmJYTGN6RTltdU9GR0dvM3BpaDh2SWVQTGdBblFidndtVUNDWXdZQUNjUXV3YkliM3RQdHRBbEhIZ0lTbU5ycEp0ZlMwVUYycDI2ZGhYNkRRd3BFNUpXME9BbUlJc214Y3BrV0U4aThHVDFXalV2alA3dTAtNEpnWFNjSGNn</link>
+      <guid isPermaLink="false">indian state oil refiners shift bulk of dollar purchases back to open market sources say</guid>
+      <pubDate>Wed, 30 Dec 2026 08:21:12 +0000</pubDate>
+      <category>Refining</category>
+      <description>Refining · Asia · Reuters</description>
     </item>
     <item>
       <title>Top India State Refiners Shift All Dollar Buying to Open Market</title>
@@ -38,22 +46,6 @@
       <pubDate>Tue, 29 Dec 2026 16:22:52 +0000</pubDate>
       <category>Refining</category>
       <description>Refining · Russia · Bloomberg</description>
-    </item>
-    <item>
-      <title>Asia Refiners in Talks to Bolster Oil-Supply Deals as 2027 Looms</title>
-      <link>https://news.google.com/rss/articles/CBMipAFBVV95cUxNZ0ZVa2hqeE8wQkwtQ1hzRWk1UnlLUldKTHBSWGxxNmFZTDlpa1lPRkxrX1FPeXZtb1NuTnFRMWtMdG9TUmE0TENjNU4temRWaHQ3LVRfLU9WdlhiQXI1U1hVdlgwX0tYUXQ4X25kanh4V3o2SXdmck1ERmp2QWxiaEg3eU5wR1BuLWtRcGtnMkhkUzdEamEteVVQY3htaXZsN2FzOQ</link>
-      <guid isPermaLink="false">asia refiners in talks to bolster oil supply deals as 2027 looms</guid>
-      <pubDate>Mon, 28 Dec 2026 05:36:00 +0000</pubDate>
-      <category>Refining</category>
-      <description>Refining · Asia · Bloomberg</description>
-    </item>
-    <item>
-      <title>Petroecuador resumes crude oil exports from Esmeraldas refinery after emergency</title>
-      <link>https://news.google.com/rss/articles/CBMixAFBVV95cUxQNGNhQ2pHdk5fWExFcDdmUjFGT3BOLXlSYjdXRTFnZEM3Z2l3SWZIdE1nelUtbVdJVTJpVjRZRF9CWVVWREpEb2xLZC1fcjFzbFdJdTFHWEFWSTJ5UXNxdzBpeVVXdDI0c3VEMnMzSHE2WUEyTDlNLTNVQ2N6bk5NaUxxSWx3eUpoRWZiVWgweWJqTW5DWXp2d3R3VUwxdjRNamZpTTZhUUZqT0FTdlNLbVdiU3dOU3ZDOFRBOHVKb245R3Nt</link>
-      <guid isPermaLink="false">petroecuador resumes crude oil exports from esmeraldas refinery after emergency</guid>
-      <pubDate>Mon, 28 Dec 2026 02:33:51 +0000</pubDate>
-      <category>Refining</category>
-      <description>Refining · Global · Reuters</description>
     </item>
   </channel>
 </rss>
