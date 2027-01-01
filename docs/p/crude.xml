@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/crude.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:01:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:01:43 +0000</lastBuildDate>
     <item>
       <title>Oil surges 7% as Trump weighs resuming Iran strikes</title>
       <link>https://news.google.com/rss/articles/CBMiswFBVV95cUxNMkF0elRIakw4V0NmeFFla2VLbmR5REJwSEl5RTVkem9jTDZvRUxRMUJaczZwNlE5TWhFUUFoNXpKam1hczNZQTlpS1JLWmg2NGgyU1JIcXUwRjJMeWNxTUN0bU5ld09UcERENTFmanNiRGM2TVljcTZCZ0cwUER3Y3h1SWFyOXRlYmlZclRxQUlSZC1jZks1NEJDQmU3dGdTNXBFb29ORUdaVmpjZGQxNDFKSQ</link>
@@ -46,6 +46,14 @@
       <pubDate>Thu, 31 Dec 2026 10:53:16 +0000</pubDate>
       <category>Crude</category>
       <description>Crude · Middle East · Reuters</description>
+    </item>
+    <item>
+      <title>Oil Prices Jump 5.7% as Trump Weighs New Iran Strikes</title>
+      <link>https://news.google.com/rss/articles/CBMiqwFBVV95cUxPV203TFRDTS02VUFvcDZ6UG5GZFJwdUFwZUd0Rjg4d3ZBSFZOZnJNVGoxcjZpbWM4XzZxSk03RDNwTjBQcDlDNFVnVWdtdm5GMzlyTGV1MGItTERsSW9MajhZZ1A0NGxCSjM0ZHp4NE51OXFBZmZNeFZrTkZ4aTlWdEdITGRFSmg0bjRxcFdVczJWWF90RnhNUWs1MGdKTThlck9OS2N0cWRPMEHSAbABQVVfeXFMTjdkUy10QnVOcDBQV1Q0MzNfSllnRkxuQmJ1MFg0Ylg5SDBOd1pvaG1LMGRlUkt5RV9wVUlhaXBxSVpEd1dQWkpBRnJFLVdBN3M5d2xCY3B6NC1HZm5iaVEwTGo4enAtZVlObVZhWG9GY1VmMmdOYWxmdkJCSTgtNHdKRVZBTnNBQURzUDI3VWx1RHFNWE5MUjNtWTFFbWw4SGR5QmprR2s5TzRJVVM4Nmw</link>
+      <guid isPermaLink="false">oil prices jump 5 7 as trump weighs new iran strikes</guid>
+      <pubDate>Thu, 31 Dec 2026 07:48:32 +0000</pubDate>
+      <category>Crude</category>
+      <description>Crude · Middle East · OilPrice</description>
     </item>
     <item>
       <title>Oil Prices Jump 4.5% as Trump Weighs New Iran Strikes</title>
@@ -174,38 +182,6 @@
       <pubDate>Tue, 29 Dec 2026 11:57:18 +0000</pubDate>
       <category>Crude</category>
       <description>Crude · Russia · Bloomberg</description>
-    </item>
-    <item>
-      <title>Banks lead losses in Indian shares; elevated oil prices dent sentiment</title>
-      <link>https://news.google.com/rss/articles/CBMitwFBVV95cUxPZFlhZEdTYTNhRTlxc1VoajRrb2JnZk9Uc1F4TmRTZzVoVzlzbVJfWS1PVzNEZmpkcFI5YXVzTUp5dGdOWUZEaEdvZkZ1UHdFZjNxbzRycF9UMVU3X3pFVjY5V21VRmQ2Qzd6RTVkeFE5Zm5nSnRCNl9UWENkRmNqUUs5UlhOcXRha0FBZi05SFpaZ2pSeGRTM01yQVJtOFZyd3l1U09OY3hRcWhPdF9QelV0eW4tOTA</link>
-      <guid isPermaLink="false">banks lead losses in indian shares elevated oil prices dent sentiment</guid>
-      <pubDate>Tue, 29 Dec 2026 10:18:34 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Asia · Reuters</description>
-    </item>
-    <item>
-      <title>Oil prices rise as Hormuz tanker attacks revive supply concerns</title>
-      <link>https://news.google.com/rss/articles/CBMiogFBVV95cUxPc2lIcTZLdTJpUDFtQ2JUTlp0LThNbUVjZ094RHE1X2ZmSmJ1LS16ZFNoYkFRZjFIelpYaEpMYmlIVkxsZ2RVLUNuazFSc0FWRDdrYnpTMDBTQ2dSMWFrc3NHY0tSNjNwQ0RLZGdyLXZONkJsV3dHX1NQdU1LSU5Gd2w1SFQyWTdBREs0OVBGX0I0VjJZVFNZYkhyVmljYTZ5ZEE</link>
-      <guid isPermaLink="false">oil prices rise as hormuz tanker attacks revive supply concerns</guid>
-      <pubDate>Tue, 29 Dec 2026 09:21:13 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Middle East · Reuters</description>
-    </item>
-    <item>
-      <title>Argentina Set to Resume Oil Imports Despite Record Production</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxOOTV0YlkzR3JsVnZIaHBPM2JweFBKZE5OdzVHU3lIYmVsYnBGSFFLZ3ktOG1PWU9ZM1FWdjZKcGFmNzFnVWlfQzhZb3BEaC1NcEN4V3h2Nk5lM2U5TERZekk0UFg5NjJMUE1fTHk2V2NpcEN3T1VZTlV6aVl1T3lkM3J5YnU3QzB4WU5hQmh4R2NfSVRTeThjLWRKcGRTYzRoUWgzZVNiUHNqZWFJaFNndXVXa2RVeVNq0gG-AUFVX3lxTFBCSGFDWnhaZ2V1am9ETlI1M0kydWxxSkZoczhPemJhcElYS3h4aUVrTFRFSm5yMmhsZVoyc2dvd0hfM25OeXVIME9qdXE5NjBzWktPWjJuaUFJSDFpbWx0ZFNpUGpNV2g2X1FOQkx2YjllMFhPTWgwYXVTWnRLdzhKRzA1MGV6Q3htbjBVOXhPM19XNURYREZTUUI5bU45MFB5eTBoMFdTdkU0N3V4Z0cwa2gyMVhmVGJQeGRxZ0E</link>
-      <guid isPermaLink="false">argentina set to resume oil imports despite record production</guid>
-      <pubDate>Tue, 29 Dec 2026 08:30:00 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Americas · OilPrice</description>
-    </item>
-    <item>
-      <title>Oil Prices Rise as Fresh Tanker Attacks Rock the Strait of Hormuz</title>
-      <link>https://news.google.com/rss/articles/CBMivgFBVV95cUxPM19iT2Q5akVsd0JTaHZYYVB4dEFSejJiQnNUcEdPZE9mMlBra1lIWlVsOTR6T3NCNHhsUzJESklFVEkyX2hJaU9MajFRM3BiVDVQYWJLMV9LeEtHSW1XQUk0X0M2RWM1NFNoeFRiaEp0cWxyUzI5RGZ1LWNYY2phSUxhSWt6SnpKT00tNE9YUFBlN0Q2QWFWbGxobXNrVjR6T2FpSHZYcHNjS2x6V05DQnMzVVA2QTA1T1ROc1l30gHDAUFVX3lxTFA1WUhkZ1k5b0g4WjlhVGgxX2hqYi1iMEJKc0RvcWxqRDEybmtxb3RjaGVHN3ByaGIxSU9sQTBXWDI2UXFITXBFZy1FSDVkR2FMbUpULURaanFzZGc4Y2tqRUFrcHVTc1RHOExJOGNWR0FTVFBNSzhJREhDeVFjNV9NcjJqNENfNHBjR1pLYmd0Nk1KbERqLTFYSmZ1b1RmWVJNaTBsNDFyc1BHY09aa1dYaHNha2lyVjNob2lyUzJYN2RDZw</link>
-      <guid isPermaLink="false">oil prices rise as fresh tanker attacks rock the strait of hormuz</guid>
-      <pubDate>Tue, 29 Dec 2026 06:30:00 +0000</pubDate>
-      <category>Crude</category>
-      <description>Crude · Middle East · OilPrice</description>
     </item>
   </channel>
 </rss>

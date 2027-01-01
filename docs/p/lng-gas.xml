@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/lng-gas.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 01:01:56 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 11:01:43 +0000</lastBuildDate>
     <item>
       <title>Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain</title>
       <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVg5eFlOR1FiT3MzVzdVN0U3Q0ZuMlpxdERSZmt3Wng3S01FVkJPck5SSlFHMWdIeE90X21FcjlWRkgxMDdzbXBWSGZvWE5sT1R6MmlGY2JzTXQ3ZVh6OTRPdUtJVTFWWFVvUHZXLUN0blU4U1dpVDZrcnl1aHdycGYyWm9RYkFwcWN2R2hYbEkzNEFnSlp2SDN1TTVQYm0ta09FZk00bDYta1E2UVNHYWd3</link>
@@ -70,14 +70,6 @@
       <pubDate>Tue, 29 Dec 2026 12:02:22 +0000</pubDate>
       <category>LNG-Gas</category>
       <description>LNG-Gas · Russia · Bloomberg</description>
-    </item>
-    <item>
-      <title>Singapore&#x27;s Seatrium bags over $2.3 billion contract for Mexico LNG project</title>
-      <link>https://news.google.com/rss/articles/CBMiuAFBVV95cUxNLXB0V2ptY2p4elJyOERqdE9ETXJYYmY5TVoySWEyLS1GMldJQ0NnZnNEQmdWTjA2Z1JLNVFQYzhWQm9KMWhqR1Q0bm8wR2UybWpIaVJPbzN4dC1ZWnU4cC1PdVQ0cDgyYjYxcHVSaU9GMHNPVFFJSUVIVGxyVGh3cmVzU19wbVMyMW1pMWtRSTZSZEFiY2VuNWVSVVFlV3hMMHhlRTZUOVNRcVVhWjg5d1FnUnhMc3Jf</link>
-      <guid isPermaLink="false">singapore s seatrium bags over 2 3 billion contract for mexico lng project</guid>
-      <pubDate>Tue, 29 Dec 2026 10:10:40 +0000</pubDate>
-      <category>LNG-Gas</category>
-      <description>LNG-Gas · Asia · Reuters</description>
     </item>
   </channel>
 </rss>
