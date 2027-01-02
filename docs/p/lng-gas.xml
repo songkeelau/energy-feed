@@ -6,7 +6,7 @@
     <atom:link href="https://songkeelau.github.io/energy-feed/p/lng-gas.xml" rel="self" type="application/rss+xml"/>
     <description>Filtered energy headlines</description>
     <language>en</language>
-    <lastBuildDate>Fri, 01 Jan 2027 11:01:43 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 02 Jan 2027 01:01:56 +0000</lastBuildDate>
     <item>
       <title>Petronet Renews Force Majeure as Qatar LNG Supplies Uncertain</title>
       <link>https://news.google.com/rss/articles/CBMisgFBVV95cUxQUVg5eFlOR1FiT3MzVzdVN0U3Q0ZuMlpxdERSZmt3Wng3S01FVkJPck5SSlFHMWdIeE90X21FcjlWRkgxMDdzbXBWSGZvWE5sT1R6MmlGY2JzTXQ3ZVh6OTRPdUtJVTFWWFVvUHZXLUN0blU4U1dpVDZrcnl1aHdycGYyWm9RYkFwcWN2R2hYbEkzNEFnSlp2SDN1TTVQYm0ta09FZk00bDYta1E2UVNHYWd3</link>
@@ -54,22 +54,6 @@
       <pubDate>Wed, 30 Dec 2026 13:06:25 +0000</pubDate>
       <category>LNG-Gas</category>
       <description>LNG-Gas · Europe · Bloomberg</description>
-    </item>
-    <item>
-      <title>Colombia Turns to More Imported LNG as Domestic Production Falls</title>
-      <link>https://news.google.com/rss/articles/CBMivAFBVV95cUxNMWpsYXNQMmZnSGYwWEE1SmVMZC16Ujk3bC00VVBPRTNQQzlIS3QyTmQ3UVdROUU1VHlUZ3pvcUppM05UTUJNMldLSXhoSkhhMWl4VTBBLUlxbjFwc0hwWGFzUmVtMGdkZW5iTWQtUF9FWUwtM2x1QUJQaElsQmp6azR0Qk93d1U2TXo1bE9MVmZkVDZpazJqZi1neENxLWtXVDEyZUd4dVUtMDdXdERPNW1QMEtyUXM1d045UtIBwgFBVV95cUxNTmJZQnMyZzdxTUw0Q1ByN29NMEd6ck9CdExPRTBHSDItbmduZ2hmRm1iNFN3WXMtQnBfZExSaGYyZERsM2FHUlpCX0MtZzl4S2ZiWUN2TVUyQUVwTzV1NkZQUE5YVjRnRXdDODl1VkM1WHZBVjd3VWN1VHkteXJmN0xzN1A2R1FsOVBjMGJxYndvTzZvbjRWNEU4TWJGeGN3X1pHZU5TZHZTM0dyRElvNjZnYlpQNTU4R1V5NEE4NHY1dw</link>
-      <guid isPermaLink="false">colombia turns to more imported lng as domestic production falls</guid>
-      <pubDate>Tue, 29 Dec 2026 20:30:00 +0000</pubDate>
-      <category>LNG-Gas</category>
-      <description>LNG-Gas · Americas · OilPrice</description>
-    </item>
-    <item>
-      <title>Russia Sends LNG Ship Across Arctic East as EU Import Ban Nears</title>
-      <link>https://news.google.com/rss/articles/CBMitAFBVV95cUxNWEp6R2lwbGxwOXAyQVoyUlhsbWFQdGQ3UWFzY0l6bmUwMDhDX29US29uZEY2REZOOXFZUWEyMVRaNlBrZzF6aU5WeG1xT2YxZUVVbW1ScC0wU0hpUzZRLTUxVTRSSV83eW5RNG1YQ0pXcmlmNnFfUkIwQWJVODRiMTMzMHZQdzhEWlMyMmZhekdwNU90OFNHYTBndERJUU94WjNweTJTbl82NWhoYV9JRDZIZ0M</link>
-      <guid isPermaLink="false">russia sends lng ship across arctic east as eu import ban nears</guid>
-      <pubDate>Tue, 29 Dec 2026 12:02:22 +0000</pubDate>
-      <category>LNG-Gas</category>
-      <description>LNG-Gas · Russia · Bloomberg</description>
     </item>
   </channel>
 </rss>
